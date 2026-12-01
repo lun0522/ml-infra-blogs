@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T21:37:06Z",
-  "last_new_count": 9,
+  "generated_at": "2026-12-01T04:32:00Z",
+  "last_new_count": 17,
   "sources": [
     {
       "id": "vllm",
@@ -11,9 +11,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 0,
+      "new_count": 1,
       "total_count": 50,
-      "last_checked": "2026-11-29T21:37:06Z"
+      "last_checked": "2026-12-01T04:32:00Z"
     },
     {
       "id": "lmsys",
@@ -24,9 +24,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 0,
+      "new_count": 1,
       "total_count": 50,
-      "last_checked": "2026-11-29T21:37:06Z"
+      "last_checked": "2026-12-01T04:32:00Z"
     },
     {
       "id": "modal",
@@ -39,7 +39,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-11-29T21:37:06Z"
+      "last_checked": "2026-12-01T04:32:00Z"
     },
     {
       "id": "baseten",
@@ -52,7 +52,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 20,
-      "last_checked": "2026-11-29T21:37:06Z"
+      "last_checked": "2026-12-01T04:32:00Z"
     },
     {
       "id": "fireworks",
@@ -63,9 +63,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 15,
-      "new_count": 0,
-      "total_count": 18,
-      "last_checked": "2026-11-29T21:37:06Z"
+      "new_count": 1,
+      "total_count": 19,
+      "last_checked": "2026-12-01T04:32:00Z"
     },
     {
       "id": "together",
@@ -78,7 +78,7 @@
       "fetched_count": 50,
       "new_count": 9,
       "total_count": 50,
-      "last_checked": "2026-11-29T21:37:06Z"
+      "last_checked": "2026-12-01T04:32:00Z"
     },
     {
       "id": "anyscale",
@@ -91,7 +91,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-11-29T21:37:06Z"
+      "last_checked": "2026-12-01T04:32:00Z"
     },
     {
       "id": "skypilot",
@@ -104,7 +104,7 @@
       "fetched_count": 12,
       "new_count": 0,
       "total_count": 12,
-      "last_checked": "2026-11-29T21:37:06Z"
+      "last_checked": "2026-12-01T04:32:00Z"
     },
     {
       "id": "crusoe",
@@ -115,9 +115,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 12,
-      "new_count": 0,
-      "total_count": 17,
-      "last_checked": "2026-11-29T21:37:06Z"
+      "new_count": 1,
+      "total_count": 18,
+      "last_checked": "2026-12-01T04:32:00Z"
     },
     {
       "id": "pytorch",
@@ -130,7 +130,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 15,
-      "last_checked": "2026-11-29T21:37:06Z"
+      "last_checked": "2026-12-01T04:32:00Z"
     },
     {
       "id": "nvidia",
@@ -143,7 +143,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-11-29T21:37:06Z"
+      "last_checked": "2026-12-01T04:32:00Z"
     },
     {
       "id": "modular",
@@ -156,7 +156,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-11-29T21:37:06Z"
+      "last_checked": "2026-12-01T04:32:00Z"
     },
     {
       "id": "timdettmers",
@@ -169,7 +169,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 10,
-      "last_checked": "2026-11-29T21:37:06Z"
+      "last_checked": "2026-12-01T04:32:00Z"
     },
     {
       "id": "thinkingmachines-blog",
@@ -182,7 +182,7 @@
       "fetched_count": 8,
       "new_count": 0,
       "total_count": 8,
-      "last_checked": "2026-11-29T21:37:06Z"
+      "last_checked": "2026-12-01T04:32:00Z"
     },
     {
       "id": "humansand",
@@ -195,7 +195,7 @@
       "fetched_count": 3,
       "new_count": 0,
       "total_count": 3,
-      "last_checked": "2026-11-29T21:37:06Z"
+      "last_checked": "2026-12-01T04:32:00Z"
     },
     {
       "id": "anthropic-eng",
@@ -208,7 +208,7 @@
       "fetched_count": 24,
       "new_count": 0,
       "total_count": 25,
-      "last_checked": "2026-11-29T21:37:06Z"
+      "last_checked": "2026-12-01T04:32:00Z"
     },
     {
       "id": "lilianweng",
@@ -221,7 +221,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-11-29T21:37:06Z"
+      "last_checked": "2026-12-01T04:32:00Z"
     },
     {
       "id": "aleksagordic",
@@ -234,7 +234,7 @@
       "fetched_count": 15,
       "new_count": 0,
       "total_count": 15,
-      "last_checked": "2026-11-29T21:37:06Z"
+      "last_checked": "2026-12-01T04:32:00Z"
     },
     {
       "id": "semianalysis",
@@ -245,9 +245,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 20,
-      "new_count": 0,
-      "total_count": 22,
-      "last_checked": "2026-11-29T21:37:06Z"
+      "new_count": 1,
+      "total_count": 23,
+      "last_checked": "2026-12-01T04:32:00Z"
     },
     {
       "id": "cloudflare",
@@ -258,9 +258,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 20,
-      "new_count": 0,
-      "total_count": 28,
-      "last_checked": "2026-11-29T21:37:06Z"
+      "new_count": 1,
+      "total_count": 29,
+      "last_checked": "2026-12-01T04:32:00Z"
     },
     {
       "id": "netpreme",
@@ -273,7 +273,7 @@
       "fetched_count": 5,
       "new_count": 0,
       "total_count": 5,
-      "last_checked": "2026-11-29T21:37:06Z"
+      "last_checked": "2026-12-01T04:32:00Z"
     },
     {
       "id": "periodic",
@@ -286,7 +286,7 @@
       "fetched_count": 4,
       "new_count": 0,
       "total_count": 4,
-      "last_checked": "2026-11-29T21:37:06Z"
+      "last_checked": "2026-12-01T04:32:00Z"
     },
     {
       "id": "flashinfer",
@@ -299,7 +299,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 10,
-      "last_checked": "2026-11-29T21:37:06Z"
+      "last_checked": "2026-12-01T04:32:00Z"
     },
     {
       "id": "primeintellect",
@@ -312,7 +312,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-11-29T21:37:06Z"
+      "last_checked": "2026-12-01T04:32:00Z"
     },
     {
       "id": "openai-eng",
@@ -325,7 +325,7 @@
       "fetched_count": 25,
       "new_count": 0,
       "total_count": 25,
-      "last_checked": "2026-11-29T21:37:06Z"
+      "last_checked": "2026-12-01T04:32:00Z"
     },
     {
       "id": "gimlet",
@@ -338,7 +338,7 @@
       "fetched_count": 16,
       "new_count": 0,
       "total_count": 16,
-      "last_checked": "2026-11-29T21:37:06Z"
+      "last_checked": "2026-12-01T04:32:00Z"
     },
     {
       "id": "cerebras",
@@ -351,7 +351,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-11-29T21:37:06Z"
+      "last_checked": "2026-12-01T04:32:00Z"
     },
     {
       "id": "turbopuffer",
@@ -364,7 +364,7 @@
       "fetched_count": 17,
       "new_count": 0,
       "total_count": 17,
-      "last_checked": "2026-11-29T21:37:06Z"
+      "last_checked": "2026-12-01T04:32:00Z"
     },
     {
       "id": "friendli",
@@ -377,7 +377,7 @@
       "fetched_count": 13,
       "new_count": 0,
       "total_count": 13,
-      "last_checked": "2026-11-29T21:37:06Z"
+      "last_checked": "2026-12-01T04:32:00Z"
     },
     {
       "id": "fal",
@@ -390,7 +390,7 @@
       "fetched_count": 15,
       "new_count": 0,
       "total_count": 15,
-      "last_checked": "2026-11-29T21:37:06Z"
+      "last_checked": "2026-12-01T04:32:00Z"
     },
     {
       "id": "nebius",
@@ -401,9 +401,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 12,
-      "new_count": 0,
-      "total_count": 17,
-      "last_checked": "2026-11-29T21:37:06Z"
+      "new_count": 1,
+      "total_count": 18,
+      "last_checked": "2026-12-01T04:32:00Z"
     },
     {
       "id": "lambda",
@@ -416,7 +416,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 11,
-      "last_checked": "2026-11-29T21:37:06Z"
+      "last_checked": "2026-12-01T04:32:00Z"
     },
     {
       "id": "e2b",
@@ -427,12 +427,122 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 0,
+      "new_count": 1,
       "total_count": 50,
-      "last_checked": "2026-11-29T21:37:06Z"
+      "last_checked": "2026-12-01T04:32:00Z"
     }
   ],
   "posts": [
+    {
+      "id": "ca5d3e830d7812c0",
+      "source_id": "cloudflare",
+      "source_name": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+      "title": "Post-quantum cryptography is still safe",
+      "summary": "Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than the life of the galaxy. Your encrypted data and Internet connections are still safe. Here's what the research shows.",
+      "published_at": "2026-12-01T01:04:14Z",
+      "first_seen": "2026-12-01T04:32:00Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: The main result: theoretical quantum solvers of lattice problems | Understanding the impact of AI on cryptography | An exciting future for lattice cryptography research On November 30, Anthropic published several math papers about lattice-based cryptography . The main paper uncovers new strategies that may help tackle the lattice-based math problems that underpin widely used post-quantum cryptography algorithms, ML-DSA and ML-KEM. This research is purely theoretical, and does not impact the security of deployed cryptosystems. Your encrypted data and Internet connections are still safe, and so is your infrastructure protected by Cloudflare. We remain committed to swiftly upgrading the Internet to post-quantum cryptography: we began our migration in 2019… Anthropic’s research comes amidst a flurry of rumors around the reliability of virtually all cryptography we depend on, from RSA to elliptic curve cryptography to lattices. However, nothing indicates a practical threat. Anthropic's cryptanalysis work is part of a longstanding tradition of research that strengthens confidence in cryptographic systems. AI-assisted research accelerates the rate at which we find attacks. New, AI-assisted methods in cryptographic research, when paired with responsible disclosure, helps the industry find and address potential risks faster than malicious actors. In today’s post, we’ll dig into what we know so far about the results and explain why we remain confident that the core mathematical techniques behind lattice-based, post-quantum cryptography standards remain robust. Anthropic's…"
+    },
+    {
+      "id": "5e7fd271a9bc4b2a",
+      "source_id": "crusoe",
+      "source_name": "Crusoe Blog",
+      "url": "https://www.crusoe.ai/resources/blog/multi-lora-compare-fine-tuned-checkpoints-on-one-deployment",
+      "title": "Multi-LoRA: Compare Fine-Tuned Checkpoints on One Deployment",
+      "summary": "Multi-LoRA for Self-Serve Deployments in Crusoe Intelligence Foundry runs multiple LoRA adapters on one base model and one endpoint, with no per-adapter charge.",
+      "published_at": "2026-12-01T00:00:00Z",
+      "first_seen": "2026-12-01T04:32:00Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: What multi-LoRA does | Multi-LoRA in Self-Serve Deployments | The problems we are solving | The pricing story | What it looks like end to end | Capacity and supported models | Which deployment type should you choose? | Get started Comparing fine-tuned checkpoints usually means one deployment per checkpoint. Multi-LoRA for Self-Serve Deployments loads a base model once and attaches multiple LoRA adapters on one OpenAI-compatible endpoint, with no deployment restarts and no per-adapter charge. You fine-tuned a model, and then you fine-tuned it again. Now you have five checkpoints, and one question: which one is actually better? Answering that question is harder than it should be. The usual path is to stand up a separate deployment for every checkpoint, wait for each one to load, and pay for GPUs that sit mostly idle while you compare outputs. Every new experiment means another deployment, and the cost grows with each one. Multi-LoRA for Self-Serve Deployments in Crusoe Intelligence Foundry changes that. You deploy a base model once, then attach multiple LoRA (low-rank adaptation) adapters to it while it runs. To create a multi-LoRA inference deployment, you pick a supported base model and add customized adapters whenever you are ready. Each adapter gets its own model ID on the same OpenAI-compatible endpoint. The base model and every adapter run side by side on the same GPUs. Any OpenAI-compatible client works, so there is nothing new to learn and no SDK to swap. To compare a fine-tuned adapter against the base model, or against another fine-tuned adapter, you…"
+    },
+    {
+      "id": "1d35184a8077efcb",
+      "source_id": "semianalysis",
+      "source_name": "SemiAnalysis",
+      "url": "https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment",
+      "title": "Cybersecurity Monday: The COVID Moment Is Here",
+      "summary": "On November 17, the Lattice Frontier Workshop at MIT held a session at noon called “Understanding the Anthropic results.” On November 29, the organizers changed the name of that session on their website to “Discussion,” and the attendees announced the Cryptography Incident Review Group (CIRG). Their website states that they are preparing a forthcoming statement. Every member attended that workshop two weeks ago.",
+      "published_at": "2026-11-30T13:22:31Z",
+      "first_seen": "2026-12-01T04:32:00Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: Roman Candles and the Chain Of Trust | Contact Tracing for Prompts | PHP2Shell | Don’t Be An *sshole | PwnEscape On November 17, the Lattice Frontier Workshop at MIT held a session at noon called “Understanding the Anthropic results.” On November 29, the organizers changed the name of that session on their website to “Discussion,” and the attendees announced the Cryptography Incident Review Group (CIRG). Their website states that they are preparing a forthcoming statement. Every member attended that workshop two weeks ago. Tension is building. The WHO of Cryptography has assembled. Do you remember where you were the night the NBA shut down and Tom Hanks tested positive? This time, get stocked up on toilet paper and hand sanitizer early. Elliptic curve algorithms, like X25519, secure your traffic on the internet today. RSA comes in when asking for ID, as it is the signature that proves an actor is who they say they are. To see why people will freak out, look at what RSA is responsible for today: Websites : a TLS certificate proves that a website belongs to its real owner. With RSA cracked, an attacker on your network can answer as the owner and real all of the sensitive information passed along, like your banking details. Microsoft, Amazon, Apple, Chase, and the IRS all use RSA certificates, as do 40% of new certificates tracked by Cloudflare. Software : code signing is how your computer validates an app or update came from the developer. RSA is currently the industry standard for code signing. Supply chain attacks will mutate into a new form with RSA cracked…"
+    },
+    {
+      "id": "486ae346d80e6be3",
+      "source_id": "lmsys",
+      "source_name": "LMSYS / SGLang",
+      "url": "https://www.lmsys.org/blog/2026-11-30-project-iris",
+      "title": "Safety monitoring in SGLang: Reflection's AI safety tools add activation monitors and per-token content classification",
+      "summary": "SGLang is adding opt-in safety monitoring to the inference engine, starting with a partnership with Reflection. Reflection has published Iris Safety Evaluations (ISE) as an open-source benchmark and released two safeguards: Iris Cyber Probe (ICP) and Iris Content Guard (ICG).",
+      "published_at": "2026-11-30T00:00:00Z",
+      "first_seen": "2026-12-01T04:32:00Z",
+      "label": "infra",
+      "topics": [
+        "inference"
+      ],
+      "excerpt": "Sections: Highlights | Two safety layers in one serving stack | Activation monitors | Stateless and stateful probes | Engine integration | Supported setups and extensibility | Iris Content Guard | Extending /v1/classify for multi-label token classifiers SGLang is adding opt-in safety monitoring to the inference engine, starting with a partnership with Reflection. Reflection has published Iris Safety Evaluations (ISE) as an open-source benchmark and released two safeguards: Iris Cyber Probe (ICP) and Iris Content Guard (ICG). These tools help the AI community detect and address harm during and after inference. Learn more here . Iris Cyber Probe (ICP) gives deployers a way to catch and stop misuse in real time during model inference. Unlike text monitors that must read complete inputs and outputs, ICP reads a model’s internal activations directly as tokens generate. Deployers can use the system to steer the model toward a safe response or halt generation entirely. Learn more here . Iris Content Guard (ICG) is an open-weight safety classifier (28.7B total parameters, 3.2B active) for monitoring user requests and assistant responses in conversation context. ICG runs on a single 80 GB H100 GPU for lightweight standalone deployment. Learn more here . SGLang runs stateless linear and MLP activation monitors on the serving GPU. For more accurate stateful sequence probes, it streams per-token features to a separate scoring process so probe history stays out of the KV cache. For standalone content classification, we extended /v1/classify to multi-label per-token models and added…"
+    },
+    {
+      "id": "222abe03b3cd9517",
+      "source_id": "vllm",
+      "source_name": "vLLM Blog",
+      "url": "https://vllm.ai/blog/2026-11-30-suffix-decoding-mrv2",
+      "title": "Suffix Decoding on the GPU: Draft-Model-Free Speculation in vLLM's Model Runner V2",
+      "summary": "vLLM v0.34.0 runs suffix decoding on the GPU in Model Runner V2: a hash-indexed corpus of past responses, frequency voting, no host sync and adaptive verification. Architecture, trade-offs, benchmarks and usage.",
+      "published_at": "2026-11-30T00:00:00Z",
+      "first_seen": "2026-12-01T04:32:00Z",
+      "label": "infra",
+      "topics": [
+        "inference"
+      ],
+      "excerpt": "Sections: Suffix decoding in one paragraph | Why a new implementation | Architecture | Design trade-offs | Performance | How to use it vLLM v0.34.0 ships a new implementation of suffix decoding: a speculator that runs entirely on the GPU inside Model Runner V2 (MRV2), works with async scheduling, and no longer depends on the Arctic Inference package. With adaptive verification it beats the previous implementation at every concurrency we measured, by 1.05–1.22× in offline throughput up to 64 concurrent requests and 1.19–1.33× at 128–256 on the same attention backend. At high load it stays faster than running without speculation, where the previous implementation fell behind it. This post explains how it works, the trade-offs we made, how it performs, and how to use it. Speculative decoding proposes several tokens ahead and lets the target model verify them in a single forward pass. Most speculators need a draft model. SuffixDecoding needs none: it looks for the longest earlier occurrence of the text the model just produced, both in the request's own prompt and output and in responses to earlier requests, and proposes what followed it, choosing the continuation by how often each next token appears across matches. That is cheap, and very effective whenever outputs repeat: agent loops, code editing, RL rollouts, structured JSON, templated reports. The… vLLM's previous suffix decoding called Arctic Inference's suffix tree on the CPU for every request at every step. That needs the latest sampled tokens on the host each step, so it only ran on the V1 model runner, with async…"
+    },
+    {
+      "id": "96a8f6359e8dc712",
+      "source_id": "nebius",
+      "source_name": "Nebius",
+      "url": "https://nebius.com/blog/posts/gpu-preflight-container-image-compatibility",
+      "title": "Nebius GPU Preflight: Validate your container image GPU compatibility in 5–10 minutes without GPUs",
+      "summary": "GPU Preflight is a tool we built at Nebius that reads a container image without starting it and reports whether it is ready for a target such as an NVIDIA H100, HGX B300, GB300 NVL72, or NVIDIA Vera Rubin NVL72. It runs in 5–10 minutes on any Linux machine with no GPU. In one scan of NGC PyTorch 25.04 for GB300, it found NCCL 2.26.3 where the target needs 2.27.5.",
+      "published_at": "2026-11-30T00:00:00Z",
+      "first_seen": "2026-12-01T04:32:00Z",
+      "label": "infra",
+      "topics": [
+        "hardware"
+      ],
+      "excerpt": "Sections: Migration failures on new GPUs are rarely about your model Migration failures on new GPUs are… | GPU Preflight reads the image statically on any Linux machine without GPUs GPU Preflight reads the… | What it checks beyond the CUDA version What it checks beyond the CUDA version | How it works: GPU Preflight exports the image filesystem and never starts it How it works: GPU… | Get started Get started | Or just ask your coding agent Or just ask your coding agent | Reading the result: Check coverage before you trust the compatibility label Reading the result… | Two real runs Two real runs Nebius GPU Preflight checks container image GPU compatibility without starting the image: in 5–10 minutes on any Linux machine with no GPU, it reports whether the image is ready for a target such as NVIDIA GB300 NVL72 or NVIDIA HGX B300. In one scan of the NVIDIA GPU Cloud (NGC) PyTorch 25.04 image for GB300 NVL72 it found NCCL 2.26.3 where the target needs 2.27.5 before anyone touched a GPU. Run it on your own image from GPU Preflight in the ML cookbook . You have a training or inference image that runs fine today. Now you want to move it to newer hardware: from NVIDIA HGX H200 to GB300 NVL72 or from NVIDIA HGX H100 to HGX B300. Will it run? Until now, the honest answer has usually been “we’ll find out when we get the GPUs.” And the failures that show up then are rarely about your model. They are things like: Each of these can be found by reading the image carefully but this a laborious undertaking. Few teams have the time to do that by hand for every library and the image often…"
+    },
+    {
+      "id": "e0f6ece62946bb82",
+      "source_id": "fireworks",
+      "source_name": "Fireworks AI",
+      "url": "https://fireworks.ai/blog/hidden-cost-of-one-default-ai-model/",
+      "title": "The hidden cost of one default AI model",
+      "summary": "On 93% of tasks GPT-6 Astra completed, another model did the same work for less. See when to keep your default model, switch, or mix open and closed models.",
+      "published_at": "2026-11-30T00:00:00Z",
+      "first_seen": "2026-12-01T04:32:00Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: When does a higher-cost model earn its price? | Rankings can hide capabilities available beyond the leading model | A strong domain score can hide weaknesses within your workload | When to keep, switch, or combine models | Model choice should evolve with the work | Methodology A strong default model is an appealing choice for an AI application: one model that can handle a wide range of work. But could other models complete tasks it misses, or handle the same work at lower cost? We analyzed 1,259 tasks across eight practitioner-built benchmarks in the Specialized Intelligence Index (SII). GPT-6 Astra completed 52%, more than any other model. Yet other models completed 255 tasks Astra missed. Open models completed about four in five of those. Even when leading models completed a task, other models often completed it at a lower average inference cost per attempt. That was true for 93% of the tasks Astra completed and 99% of those Claude Opus 5.5 completed across the six benchmarks where we tested it. These results show the opportunity, but teams still need a way to act on it. We tested whether choosing models by task type could reduce costs or improve completion. A successful result doesn’t tell you whether the model’s cost was necessary. On 421 of the 653 tasks Astra completed, nearly two-thirds, at least one other model completed the same task at an average inference cost per attempt at least 90% lower than Astra’s. That overlap accounted for a substantial share of Astra’s spending. Running Astra across all evaluated tasks cost $3,920 in inference. Of that total…"
+    },
+    {
+      "id": "8e6115d8ae686a74",
+      "source_id": "e2b",
+      "source_name": "E2B",
+      "url": "https://e2b.dev/resources/introducing-sso-for-e2b-workspaces",
+      "title": "Introducing SSO for E2B Workspaces",
+      "summary": "E2B workspace owners can now set up single sign-on (SSO) from the E2B console, so signing in runs through the identity provider your organization already uses.",
+      "published_at": "2026-11-30T00:00:00Z",
+      "first_seen": "2026-12-01T04:32:00Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: How SSO works | Availability and pricing | SCIM for Enterprise | Getting started Starting Monday, November 30, E2B workspace owners can set up single sign-on (SSO) directly from the E2B console. Teams running agents on E2B in production often need console access to follow the same rules as the rest of their stack. With SSO, signing in to the E2B console runs through the same identity provider an organization already uses to manage access to its other tools. E2B organizes work into workspaces. A workspace contains projects, and each project has its own plan. SSO is an add-on for the whole workspace. Once a workspace owner verifies the company's email domain and connects an OIDC identity provider, sign-in works as follows. People whose email addresses are not on the verified domain keep signing in the way they do today. SSO is a workspace add-on that costs $300 per month per workspace , plus tax. One add-on covers every project and every member in the workspace, with no per-seat fee. SCIM provisioning remains exclusive to Enterprise. A workspace with only Hobby projects needs at least one Pro project before it can purchase the add-on. Enterprise workspaces can also use SCIM (System for Cross-domain Identity Management). SSO controls how members sign in, while SCIM controls who is a member and with which role. With SCIM, the identity provider keeps the workspace's member list in sync. Okta, Microsoft Entra ID, and any other SCIM 2.0 provider are supported. SCIM is not part of the SSO add-on. Contact us to turn it on. SSO is available to workspace owners from…"
+    },
     {
       "id": "e7792bf08cf97349",
       "source_id": "semianalysis",
@@ -6994,22 +7104,6 @@
       "excerpt": "Sections: Day 1 keynote | Building a scaled verifier for science at Lila Sciences | Building AV 3.0 at Torc Robotics | Inferact and the vLLM community | Day 2 keynote | Building and post-training open models with Ray: lessons from NVIDIA Nemotron | Advanced autonomy for the built world at Bedrock Robotics | Closing the loop: building an AI Scientist at Periodic Labs Ray Summit 2026 on August 24-26 brought together more than 2,000 attendees at the San Francisco Marriott Marquis for two days of keynotes, breakout sessions, and hands-on training built around a single through-line: reinforcement learning has graduated from a research topic into a production engineering problem, and the infrastructure that holds RL pipelines together is now as consequential as the models it trains. Robert Nishihara, co-creator of Ray and co-founder of Anyscale, opened Day 1 by anchoring the conference in that premise. The workloads driving frontier AI today involve continuous RL training loops, agentic rollouts, and physical simulation at scale, all of which require compute environments that span heterogeneous hardware, coordinate between CPU workers and GPU pools, and recover from failures without forcing researchers to rebuild the orchestration layer from scratch. Andrew Beam opened around the verifier problem at the heart of scientific RL. RLVR has worked in coding and math because those domains have cheap, automatic verifiers, but only about 5% of bio, chem, and materials literature contains claims that can be settled fully in silico. The answer Lila has built is an AI Science Factory: a…"
     },
     {
-      "id": "62cb3648670097f1",
-      "source_id": "vllm",
-      "source_name": "vLLM Blog",
-      "url": "https://vllm.ai/blog/2026-09-07-vllm-tt-plugin",
-      "title": "Serving LLMs on Tenstorrent Hardware: Inside the vLLM TT Plugin",
-      "summary": "Tenstorrent accelerators join vLLM as an out-of-tree platform plugin, driven by mesh-architecture choices: phase-based scheduling, single-process data parallelism on Galaxy, on-device sampling with host fallback, and async decode overlap.",
-      "published_at": "2026-09-07T00:00:00Z",
-      "first_seen": "2026-11-15T07:22:28Z",
-      "label": "infra",
-      "topics": [
-        "inference",
-        "hardware"
-      ],
-      "excerpt": "Sections: Supported models | Why a Tenstorrent backend looks different | Plugging in, not forking | Phase-based scheduling: prefill-only or decode-only steps | Single-process lane data parallelism on Galaxy | On-device sampling, with a fallback that nobody configures | Decode overlap is asynchronous readback, not an async execution model | Current limitations Today we are introducing vLLM TT Plugin , which brings Tenstorrent accelerators to vLLM through the standard out-of-tree platform plugin mechanism. Install it alongside vLLM and, whenever ttnn from TT-Metal is importable, Tenstorrent hardware is discovered and registered as a vLLM platform automatically. The serving surface does not change: the same OpenAI-compatible API, the same request format, the same client code. The more interesting part of this project is not that the backend exists. It is that a Tenstorrent device does not look much like a GPU, and vLLM's plugin interfaces turned out to be general enough that we could express those differences - a phase-constrained scheduler, a different data-parallel topology, a sampling path that partly lives on device - entirely outside vLLM core. The plugin registers Tenstorrent-backed architectures under a TT -prefixed convention, so a checkpoint is picked up by the architecture it declares rather than by name: The classes behind those names ship in TT-Metal , alongside the runtime itself: each is a vLLM-facing generator wrapped around a hand-written TTNN implementation of the model. The plugin carries no model code - it registers the names, and tt-metal provides what…"
-    },
-    {
       "id": "a626da3c3531a822",
       "source_id": "turbopuffer",
       "source_name": "Turbopuffer",
@@ -8095,19 +8189,6 @@
         "agents"
       ],
       "excerpt": "Sections: Open-weight models carry misuse risks | A safe path to open-weight models | Is the model safe? | Is the ecosystem ready? | How we assessed Inkling | Decoupling dangerous capabilities from general intelligence | Supporting the safety ecosystem with staged releases | Building the safety ecosystem together Abstract: Safe open-weight models are public goods, as they put AI development and safety work in many hands and make training choices inspectable. Open models also carry real misuse risks, and release is irreversible. To release safely, we must consider both the model and the ecosystem it enters. For the model, we conduct robust safety testing and research whether dangerous capabilities can be decoupled from general intelligence. For the ecosystem, we invest in its readiness through staged releases, supporting defenders, and collaboration with safety researchers. By iteratively choosing the… The mission of Thinking Machines is to build AI that extends human will and judgment. In pursuit of that mission, we recently released Inkling and Inkling-Small , two open-weight language models that anyone can own, run, and customize. Strong open-weight models put AI development in many hands. We believe that this is a good thing: the knowledge of what AI should do lives with the people doing the work, so they should be able to shape their models directly. All models, including our own, carry the assumptions and biases of those who trained it; open weights make those choices inspectable and revisable. Without strong open models, training and deployment expertise risks…"
-    },
-    {
-      "id": "071f7e647b41f8f8",
-      "source_id": "lmsys",
-      "source_name": "LMSYS / SGLang",
-      "url": "https://www.lmsys.org/blog/2026-07-30-sglang-google-tpu",
-      "title": "RadixArk Joins Forces with Google to Bring Full SGLang Features to TPUs",
-      "summary": "RadixArk and Google Cloud are partnering to bring SGLang to TPUs, giving developers ultimate flexibility for running workloads on their choice of hardware.",
-      "published_at": "2026-07-30T00:00:00Z",
-      "first_seen": "2026-11-15T07:22:28Z",
-      "label": "drop",
-      "topics": [],
-      "excerpt": "RadixArk and Google Cloud are partnering to bring SGLang to TPUs, giving developers ultimate flexibility for running workloads on their choice of hardware. SGLang is an open source inference framework built for high throughput and low latency at production scale. With more than 30,000 GitHub stars and over 1,700 contributors, it runs on hundreds of thousands of GPUs worldwide and generates trillions of tokens in production every day. RadixArk is a maintainer of the SGLang project. Currently, developers can run SGLang on the latest TPU generations through SGL-JAX , with support for major large language model and multimodal families including Gemma, Qwen, DeepSeek, GLM, Mimo, Kimi, Ling, MiniMax, and Grok, as well as diffusion models for video and image generation including Wan and Flux. Later this year, RadixArk will roll out SGL-torchtpu as an additional PyTorch-native TPU backend , featuring eager execution, PyTorch ecosystem compatibility, and MPMD support. It will let any AI researcher or engineer in the industry run LLMs with SGLang on Google’s TPUs using standard… Going forward, SGLang will enable new open models to run on TPU the same day they run on GPU, with that Day 0 support extending to every new TPU generation. These make TPUs a drop-in, cost-efficient path to frontier inference. Teams run the same SGLang API and features they use on GPUs, with the freedom to choose hardware based on workload needs and price-performance. “RadixArk’s mission is to make frontier AI infrastructure open and accessible to every builder. SGLang embodies that, and we’re excited to…"
     },
     {
       "id": "ec14793a355e3457",
@@ -12266,19 +12347,6 @@
       "label": "drop",
       "topics": [],
       "excerpt": "Sections: Approaches to run code with Llama 3.1 | 1. Built-in function calling support | 2. Manual approach with Markdown | Guide: Code interpreting with Llama 3.1 and E2B Code Interpreter SDK | Key links | Outline | Setup | 1. Prerequisites Llama 3.1, the latest open-source model by Meta, features multi-step reasoning, integrated tool search, and a code interpreter. The LLM comes in three sizes: 8B, 70B, and 405B. Especially in the 405B version, Llama 3.1 challenges top LLMs in areas like general knowledge, math, tool use, and multilingual translation. In this post, we will look closer at the code generation and code execution capabilities of Llama 3.1. We will give a step-by-step tutorial for securely running the LLM-generated code with E2B, in a Python or JavaScript/TypeScript version. Similar to other LLMs (e.g., GPT or Claude), there are two different options to generate code with Llama 3.1. You can utilize the built-in function calling support (if your LLM provider supports that), or you can add your own way to handle code generation. This approach is native to Llama 3.1 and easy to use. The function calling means that you are allowed to add “tools” that the LLM can decide to call. The tools are usually defined in JSON, detailing their name, description, and the necessary input schema required to execute Python code in a Jupyter notebook environment. It is recommended to pick 70B or 405B if you want to have a full conversation with function calling. Function calling doesn't necessarily imply code execution capabilities. Llama 3.1 models are trained to identify…"
-    },
-    {
-      "id": "6907294718777b85",
-      "source_id": "e2b",
-      "source_name": "E2B",
-      "url": "https://e2b.dev/resources/earning-enterprises-trust-with-your-ai-product",
-      "title": "Athena Intelligence: Earning enterprises' trust with your AI product",
-      "summary": "Read interview with Ben Reilly, the founding platform engineer of Athena Intelligence, AI data analyst for enterprises.",
-      "published_at": "2024-07-09T00:00:00Z",
-      "first_seen": "2026-11-22T00:12:34Z",
-      "label": "drop",
-      "topics": [],
-      "excerpt": "Sections: Learn more When people talk about AI agents, one particular thing they ask very often is the option to analyze their own data, like PDF, Web, or Excel. That’s exactly what Athena Intelligence is great at. Athena is the first artificial data analyst, which automates time-consuming tasks so that analysts can focus on strategic work. Recently, they announced the code execution feature. This is a major next step for code generation — you can now let the AI assistant write code to enable complex analytics without leaving the chat interface. I talked to Ben Reilly , the founding platform engineer about building a trustworthy AI product, what is going on “behind the scenes” of Athena, and what enterprises care about the most. The story starts with the founder Brendan Geils . The idea behind Athena is a one-stop shop for enterprise data analytics. We aim to be the place where enterprise data teams, whether that means analysts or engineers, go to help understand their data. As LLMs have gotten better and better, we've seen a very obvious use case in our platform. Athena harnesses LLMs to provide enterprise analytics teams with everything they need out of the box to move fast and get productive answers to the business as fast as possible. Athena offers many interfaces. The original is chat, but we now offer AI-powered reports, spreadsheets, and other interfaces. Currently, users can leverage a variety of tools within the chat, including accessing information from PDFs and spreadsheets in your workspace. Athena can use this information to answer questions about your…"
     },
     {
       "id": "dcb1e8212944d932",
