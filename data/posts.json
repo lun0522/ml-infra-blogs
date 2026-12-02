@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T04:32:00Z",
-  "last_new_count": 17,
+  "generated_at": "2026-12-02T12:20:07Z",
+  "last_new_count": 21,
   "sources": [
     {
       "id": "vllm",
@@ -11,9 +11,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 1,
+      "new_count": 2,
       "total_count": 50,
-      "last_checked": "2026-12-01T04:32:00Z"
+      "last_checked": "2026-12-02T12:20:07Z"
     },
     {
       "id": "lmsys",
@@ -26,7 +26,7 @@
       "fetched_count": 50,
       "new_count": 1,
       "total_count": 50,
-      "last_checked": "2026-12-01T04:32:00Z"
+      "last_checked": "2026-12-02T12:20:07Z"
     },
     {
       "id": "modal",
@@ -39,7 +39,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-01T04:32:00Z"
+      "last_checked": "2026-12-02T12:20:07Z"
     },
     {
       "id": "baseten",
@@ -52,7 +52,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 20,
-      "last_checked": "2026-12-01T04:32:00Z"
+      "last_checked": "2026-12-02T12:20:07Z"
     },
     {
       "id": "fireworks",
@@ -63,9 +63,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 15,
-      "new_count": 1,
+      "new_count": 0,
       "total_count": 19,
-      "last_checked": "2026-12-01T04:32:00Z"
+      "last_checked": "2026-12-02T12:20:07Z"
     },
     {
       "id": "together",
@@ -78,7 +78,7 @@
       "fetched_count": 50,
       "new_count": 9,
       "total_count": 50,
-      "last_checked": "2026-12-01T04:32:00Z"
+      "last_checked": "2026-12-02T12:20:07Z"
     },
     {
       "id": "anyscale",
@@ -91,7 +91,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-01T04:32:00Z"
+      "last_checked": "2026-12-02T12:20:07Z"
     },
     {
       "id": "skypilot",
@@ -104,7 +104,7 @@
       "fetched_count": 12,
       "new_count": 0,
       "total_count": 12,
-      "last_checked": "2026-12-01T04:32:00Z"
+      "last_checked": "2026-12-02T12:20:07Z"
     },
     {
       "id": "crusoe",
@@ -115,9 +115,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 12,
-      "new_count": 1,
+      "new_count": 0,
       "total_count": 18,
-      "last_checked": "2026-12-01T04:32:00Z"
+      "last_checked": "2026-12-02T12:20:07Z"
     },
     {
       "id": "pytorch",
@@ -128,9 +128,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 10,
-      "new_count": 0,
-      "total_count": 15,
-      "last_checked": "2026-12-01T04:32:00Z"
+      "new_count": 2,
+      "total_count": 17,
+      "last_checked": "2026-12-02T12:20:07Z"
     },
     {
       "id": "nvidia",
@@ -141,9 +141,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 0,
+      "new_count": 3,
       "total_count": 50,
-      "last_checked": "2026-12-01T04:32:00Z"
+      "last_checked": "2026-12-02T12:20:07Z"
     },
     {
       "id": "modular",
@@ -156,7 +156,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-01T04:32:00Z"
+      "last_checked": "2026-12-02T12:20:07Z"
     },
     {
       "id": "timdettmers",
@@ -169,7 +169,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 10,
-      "last_checked": "2026-12-01T04:32:00Z"
+      "last_checked": "2026-12-02T12:20:07Z"
     },
     {
       "id": "thinkingmachines-blog",
@@ -182,7 +182,7 @@
       "fetched_count": 8,
       "new_count": 0,
       "total_count": 8,
-      "last_checked": "2026-12-01T04:32:00Z"
+      "last_checked": "2026-12-02T12:20:07Z"
     },
     {
       "id": "humansand",
@@ -195,7 +195,7 @@
       "fetched_count": 3,
       "new_count": 0,
       "total_count": 3,
-      "last_checked": "2026-12-01T04:32:00Z"
+      "last_checked": "2026-12-02T12:20:07Z"
     },
     {
       "id": "anthropic-eng",
@@ -208,7 +208,7 @@
       "fetched_count": 24,
       "new_count": 0,
       "total_count": 25,
-      "last_checked": "2026-12-01T04:32:00Z"
+      "last_checked": "2026-12-02T12:20:07Z"
     },
     {
       "id": "lilianweng",
@@ -221,7 +221,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-01T04:32:00Z"
+      "last_checked": "2026-12-02T12:20:07Z"
     },
     {
       "id": "aleksagordic",
@@ -234,7 +234,7 @@
       "fetched_count": 15,
       "new_count": 0,
       "total_count": 15,
-      "last_checked": "2026-12-01T04:32:00Z"
+      "last_checked": "2026-12-02T12:20:07Z"
     },
     {
       "id": "semianalysis",
@@ -245,9 +245,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 20,
-      "new_count": 1,
+      "new_count": 0,
       "total_count": 23,
-      "last_checked": "2026-12-01T04:32:00Z"
+      "last_checked": "2026-12-02T12:20:07Z"
     },
     {
       "id": "cloudflare",
@@ -258,9 +258,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 20,
-      "new_count": 1,
+      "new_count": 0,
       "total_count": 29,
-      "last_checked": "2026-12-01T04:32:00Z"
+      "last_checked": "2026-12-02T12:20:07Z"
     },
     {
       "id": "netpreme",
@@ -273,7 +273,7 @@
       "fetched_count": 5,
       "new_count": 0,
       "total_count": 5,
-      "last_checked": "2026-12-01T04:32:00Z"
+      "last_checked": "2026-12-02T12:20:07Z"
     },
     {
       "id": "periodic",
@@ -286,7 +286,7 @@
       "fetched_count": 4,
       "new_count": 0,
       "total_count": 4,
-      "last_checked": "2026-12-01T04:32:00Z"
+      "last_checked": "2026-12-02T12:20:07Z"
     },
     {
       "id": "flashinfer",
@@ -299,7 +299,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 10,
-      "last_checked": "2026-12-01T04:32:00Z"
+      "last_checked": "2026-12-02T12:20:07Z"
     },
     {
       "id": "primeintellect",
@@ -310,9 +310,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 0,
+      "new_count": 1,
       "total_count": 50,
-      "last_checked": "2026-12-01T04:32:00Z"
+      "last_checked": "2026-12-02T12:20:07Z"
     },
     {
       "id": "openai-eng",
@@ -325,7 +325,7 @@
       "fetched_count": 25,
       "new_count": 0,
       "total_count": 25,
-      "last_checked": "2026-12-01T04:32:00Z"
+      "last_checked": "2026-12-02T12:20:07Z"
     },
     {
       "id": "gimlet",
@@ -335,10 +335,10 @@
       "monitor_url": "https://gimletlabs.ai/blog",
       "status": "ok",
       "error": null,
-      "fetched_count": 16,
-      "new_count": 0,
-      "total_count": 16,
-      "last_checked": "2026-12-01T04:32:00Z"
+      "fetched_count": 17,
+      "new_count": 1,
+      "total_count": 17,
+      "last_checked": "2026-12-02T12:20:07Z"
     },
     {
       "id": "cerebras",
@@ -351,7 +351,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-01T04:32:00Z"
+      "last_checked": "2026-12-02T12:20:07Z"
     },
     {
       "id": "turbopuffer",
@@ -364,7 +364,7 @@
       "fetched_count": 17,
       "new_count": 0,
       "total_count": 17,
-      "last_checked": "2026-12-01T04:32:00Z"
+      "last_checked": "2026-12-02T12:20:07Z"
     },
     {
       "id": "friendli",
@@ -377,7 +377,7 @@
       "fetched_count": 13,
       "new_count": 0,
       "total_count": 13,
-      "last_checked": "2026-12-01T04:32:00Z"
+      "last_checked": "2026-12-02T12:20:07Z"
     },
     {
       "id": "fal",
@@ -390,7 +390,7 @@
       "fetched_count": 15,
       "new_count": 0,
       "total_count": 15,
-      "last_checked": "2026-12-01T04:32:00Z"
+      "last_checked": "2026-12-02T12:20:07Z"
     },
     {
       "id": "nebius",
@@ -402,8 +402,8 @@
       "error": null,
       "fetched_count": 12,
       "new_count": 1,
-      "total_count": 18,
-      "last_checked": "2026-12-01T04:32:00Z"
+      "total_count": 19,
+      "last_checked": "2026-12-02T12:20:07Z"
     },
     {
       "id": "lambda",
@@ -414,9 +414,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 10,
-      "new_count": 0,
-      "total_count": 11,
-      "last_checked": "2026-12-01T04:32:00Z"
+      "new_count": 1,
+      "total_count": 12,
+      "last_checked": "2026-12-02T12:20:07Z"
     },
     {
       "id": "e2b",
@@ -427,12 +427,105 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 1,
+      "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-01T04:32:00Z"
+      "last_checked": "2026-12-02T12:20:07Z"
     }
   ],
   "posts": [
+    {
+      "id": "64e2f71e4f7c6f61",
+      "source_id": "lambda",
+      "source_name": "Lambda",
+      "url": "https://lambda.com/blog/llm-unlearning-data-retrieval",
+      "title": "Making LLMs forget what they shouldn’t know",
+      "summary": "Say a deployed model starts repeating something it shouldn't: a private detail, a copyrighted passage, instructions it was never meant to give. The fix sounds simple. Make the model forget that one thing and leave everything else alone.",
+      "published_at": "2026-12-01T20:16:50Z",
+      "first_seen": "2026-12-02T12:20:07Z",
+      "label": "infra",
+      "topics": [
+        "training"
+      ],
+      "excerpt": "Sections: Retrieval shapes how well a model forgets | How RASLIK finds the data | What the results show | Why it matters for AI safety Say a deployed model starts repeating something it shouldn't: a private detail, a copyrighted passage, instructions it was never meant to give. The fix sounds simple. Make the model forget that one thing and leave everything else alone. That's machine unlearning, and it's become part of how teams keep models safe after release. Most methods work the same way. You give the optimizer a forget set (the data behind the bad behavior) and a retain set (the knowledge to protect), and it adjusts the weights until the first fades and the second holds. In practice, those sets rarely exist. Unlearning usually starts with a single bad output, and the data that caused it is buried somewhere in billions of training tokens. In a paper accepted at ICLR 2026, researchers from Rice University, Rochester Institute of Technology, Stevens Institute of Technology, and Lambda tackle that missing step. Their method, RASLIK, starts from the bad output and retrieves the forget and retain data for you. Every unlearning run trades forgetting against retention. Push harder to erase the target, and the model loses some of what it should keep. Protect more, and the target lingers. The authors call a retrieval method a data Pareto improvement when it moves that trade-off in your favor: more forgetting at the same retention cost, or more retention at the same level of forgetting. Seen that way, the data you feed the optimizer matters as much as the optimizer itself. RASLIK…"
+    },
+    {
+      "id": "f8eab44f349a7a11",
+      "source_id": "nvidia",
+      "source_name": "NVIDIA Data Center & Cloud",
+      "url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/",
+      "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+      "summary": "Agentic AI is now doing real work across business functions, from coding agents that have transformed software engineering to agents that conduct deep research,...",
+      "published_at": "2026-12-01T19:58:05Z",
+      "first_seen": "2026-12-02T12:20:07Z",
+      "label": "infra",
+      "topics": [
+        "agents"
+      ],
+      "excerpt": "Sections: How decision models can be incorporated into workflows | How LPX lets the Vera Rubin platform accelerate decision models | LPX accelerates decision models by up to 20x | Learn more | Tags | About the Authors Agentic AI is now doing real work across business functions, from coding agents that have transformed software engineering to agents that conduct deep research, build spreadsheets, and draft documents. As these agents take on more responsibility, the prompts, responses and tool calls they handle create potential points of attack. Checking these interactions for security risks becomes a workload in its own right. NVIDIA Vera Rubin is the platform for the AI factories that run these agents, bringing together Vera CPUs, Rubin GPUs, ConnectX SuperNICs, BlueField-4 DPUs, Spectrum-X Ethernet, and NVIDIA Groq 3 LPX into a five rack, seven chip system designed to address every component of agentic workloads, including the security checks needed to protect them. To help secure agents, an ideal system would run safety checks every time an agent sends, receives, or acts on something potentially risky. Such a system would need to check prompts users send to the agent. It would also check requests that agents and subagents may make to third-party LLMs, along with the responses those LLMs return. Any tool calls requested by those LLMs would need to be checked before execution in an enterprise’s environment. In this post, we’ll call such a system an “agent watchdog”: One component of such a watchdog system is a secure agent runtime; NVIDIA offers an open source agent…"
+    },
+    {
+      "id": "48ae4939b3d82d10",
+      "source_id": "nvidia",
+      "source_name": "NVIDIA Data Center & Cloud",
+      "url": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/",
+      "title": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+      "summary": "Full-stack platform expands AI computing capacity beyond Earth and accelerates satellite-to-insight workflows that help protect our planet. The global space economy is projected to reach $1.8 trillion by 2035, according to McKinsey & Company. As space-based applications and services expand, growing satellite constellations collect more imagery, radar, and other sensor data.",
+      "published_at": "2026-12-01T19:40:00Z",
+      "first_seen": "2026-12-02T12:20:07Z",
+      "label": "infra",
+      "topics": [
+        "hardware"
+      ],
+      "excerpt": "Sections: NVIDIA Kyber Galaxy: Infrastructure for orbital data centers | Kyber Galaxy technology breakthroughs | Space- q ualified d esign | Cableless NVLink m idplane | One CUDA platform: Earth to orbit | Fully solar-powered supercomputer | Radiative cooling | NVIDIA GeoNeMo: An open toolkit for geospatial AI and agents Full-stack platform expands AI computing capacity beyond Earth and accelerates satellite-to-insight workflows that help protect our planet. The global space economy is projected to reach $1.8 trillion by 2035 , according to McKinsey & Company. As space-based applications and services expand, growing satellite constellations collect more imagery, radar, and other sensor data. This creates new opportunities for accelerated computing and geospatial AI agents to turn that data into intelligence for environmental monitoring, agriculture, disaster response, and other initiatives to help protect our planet. In addition, token consumption is up more than 35x this year, and meeting that agentic inference demand requires additional computing capacity. Orbital data centers offer an opportunity to expand that capacity beyond the power and cooling requirements of Earth-based infrastructure and bring accelerated computing closer to where satellite sensor data is collected. NVIDIA Space Computing is a full-stack accelerated computing platform built for these workloads. NVIDIA Kyber Galaxy and NVIDIA GeoNeMo are part of this stack. Kyber Galaxy is an accelerated computing platform designed to bring the performance of NVIDIA Vera Rubin NVL72 rack-scale computing to orbital…"
+    },
+    {
+      "id": "bc03e88ddc9c60d5",
+      "source_id": "nvidia",
+      "source_name": "NVIDIA Data Center & Cloud",
+      "url": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/",
+      "title": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
+      "summary": "To do useful work, AI agents need access to company knowledge and the tools to act on it. Proprietary data distributed across enterprise applications, databases, and data lakehouses powers both capabilities—supporting every retrieval, query, and prediction an agent makes. However, agentic workload demand is placing growing pressure on enterprise data platforms—bringing larger data volumes…",
+      "published_at": "2026-12-01T19:00:00Z",
+      "first_seen": "2026-12-02T12:20:07Z",
+      "label": "infra",
+      "topics": [
+        "systems",
+        "agents"
+      ],
+      "excerpt": "Sections: Why data processing needs a reference architecture | Where traditional deployments fall short | Bridging the bandwidth gap | Purpose-built for data processing | Efficient data movement with compute and storage on scale-out network | High-performance, co-designed storage that scales with AI | Two compute options for diverse data processing workloads | How is the NVIDIA Reference Architecture for Data Processing co-designed with the ecosystem? To do useful work, AI agents need access to company knowledge and the tools to act on it. Proprietary data distributed across enterprise applications, databases, and data lakehouses powers both capabilities—supporting every retrieval, query, and prediction an agent makes. However, agentic workload demand is placing growing pressure on enterprise data platforms—bringing larger data volumes, higher concurrency, rising costs, and performance requirements that traditional data architectures were never engineered to support. Faster compute is only helpful if the broader system keeps up, especially the storage systems, and today’s deployments leave significant performance on the table. This post introduces the NVIDIA Reference Architecture for Data Processing , a purpose-built design for enterprise adoption using NVIDIA Vera RTX PRO Servers and NVIDIA Vera CPU systems that optimizes the whole path. It’s designed to support the agentic data processing demand at scale, with widespread support from the ecosystem. Traditional enterprise data processing systems were designed as monolithic platforms, where a small number of systems were…"
+    },
+    {
+      "id": "fc3763c09aae364a",
+      "source_id": "pytorch",
+      "source_name": "PyTorch Blog",
+      "url": "https://pytorch.org/blog/torchtlx/",
+      "title": "TorchTLX",
+      "summary": "TL;DR TorchTLX brings architecture-specific TLX kernels and richer fusion capabilities into TorchInductor across NVIDIA (Hopper/Blackwell) and AMD (Instinct MI300X/MI350X/MI450X) GPUs. Integration: TorchTLX extends TorchInductor’s kernel selection and fusion capabilities, providing... The post TorchTLX appeared first on PyTorch .",
+      "published_at": "2026-12-01T16:45:17Z",
+      "first_seen": "2026-12-02T12:20:07Z",
+      "label": "infra",
+      "topics": [
+        "hardware",
+        "inference"
+      ],
+      "excerpt": "Sections: TL;DR | Why TorchTLX | Where TorchTLX Fits | Topic 1. Hardware-specific vs Hardware-agnostic | Topic 2. TorchTLX vs Triton Compiler | Topic 3. Agentic Kernel Optimization vs ML Compiler Optimization | How to Get Started | Integration with Inductor Getting the most out of modern GPUs increasingly requires architecture-specific execution strategies. TLX lets us quickly expose new hardware capabilities and optimize specialized kernels, but incorporating those optimizations into PT2 requires deeper integration with TorchInductor. PT2 has traditionally focused on graph-level optimization while relying on Triton to provide competitive kernels underneath. As we push further on performance, the default kernel performance is no longer always enough. TLX, as a low-level extension of Triton, gives us a way to introduce architecture-specific optimizations without giving up the higher-level PT2 compiler stack. TorchTLX explores this middle ground: keeping most of PT2 hardware-agnostic while allowing performance-critical GEMM kernels and surrounding fusion patterns to specialize for each GPU architecture. It not only integrates architecture-specific TLX kernels as Inductor templates, but also extends fusion around them to capture more surrounding computation. We believe PT2 should remain hardware-agnostic where it can, but high-performance GPU execution cannot be hardware-agnostic everywhere. Our design philosophy for TorchTLX is therefore to keep hardware specialization within a relatively narrow boundary behind ML compiler abstractions . TorchTLX and the Triton compiler…"
+    },
+    {
+      "id": "1c7c0fcbfce07a62",
+      "source_id": "pytorch",
+      "source_name": "PyTorch Blog",
+      "url": "https://pytorch.org/blog/tlx-ops-bridging-kernel-research-and-real-world-performance/",
+      "title": "TLX.ops: Bridging Kernel Research and Real-World Performance",
+      "summary": "High-performance GPU kernels are rarely one-size-fits-all. Their optimization strategies are impacted by GPU architectures, tensor shapes and evolving real-world workload demand. Even SOTA kernels optimized for specific cases can be... The post TLX.ops: Bridging Kernel Research and Real-World Performance appeared first on PyTorch .",
+      "published_at": "2026-12-01T13:45:53Z",
+      "first_seen": "2026-12-02T12:20:07Z",
+      "label": "infra",
+      "topics": [
+        "hardware",
+        "inference"
+      ],
+      "excerpt": "Sections: Workload-Driven Performance Contract | Kernel Deep Dives: Architecture-Specific Optimizations | Example 1. NVIDIA Blackwell GEMM | Example 2. AMD MI350x GEMM MXFP8 | Example 3. NVIDIA Hopper GEMM | Example 4. AMD MI300x GEMM | Example 5. NVIDIA Blackwell Layer Norm | Benchmarking Results High-performance GPU kernels are rarely one-size-fits-all. Their optimization strategies are impacted by GPU architectures, tensor shapes and evolving real-world workload demand. Even SOTA kernels optimized for specific cases can be difficult to generalize and keep performant as hardware and workload requirements change. TLX.ops bridges this gap by turning SOTA, architecture-specific TLX kernels into reusable implementations. Its catalog spans GEMM (including low-precision and grouped variants), attention, MoE, normalization and fused operators. TLX.ops maintains rigorous correctness, performance and compile-time validation against shape lists derived from real-world workloads. In this blog, we provide detailed, first-principles walkthroughs of representative TLX.ops kernels, explaining how architecture capabilities and workload demands shape those kernels. The demonstrated GEMM kernels achieve up to 1.4x… Rather than treating benchmark shapes as a static showcase of performance, TLX.ops maintains them as evolving optimization targets. This established an ongoing commitment to correctness, performance, and compile-time quality, guiding kernel optimization, validation, and regression detection. In this section, we walk through five kernels, four GEMMs and one LayerNorm, targeted…"
+    },
     {
       "id": "ca5d3e830d7812c0",
       "source_id": "cloudflare",
@@ -444,7 +537,97 @@
       "first_seen": "2026-12-01T04:32:00Z",
       "label": "drop",
       "topics": [],
-      "excerpt": "Sections: The main result: theoretical quantum solvers of lattice problems | Understanding the impact of AI on cryptography | An exciting future for lattice cryptography research On November 30, Anthropic published several math papers about lattice-based cryptography . The main paper uncovers new strategies that may help tackle the lattice-based math problems that underpin widely used post-quantum cryptography algorithms, ML-DSA and ML-KEM. This research is purely theoretical, and does not impact the security of deployed cryptosystems. Your encrypted data and Internet connections are still safe, and so is your infrastructure protected by Cloudflare. We remain committed to swiftly upgrading the Internet to post-quantum cryptography: we began our migration in 2019… Anthropic’s research comes amidst a flurry of rumors around the reliability of virtually all cryptography we depend on, from RSA to elliptic curve cryptography to lattices. However, nothing indicates a practical threat. Anthropic's cryptanalysis work is part of a longstanding tradition of research that strengthens confidence in cryptographic systems. AI-assisted research accelerates the rate at which we find attacks. New, AI-assisted methods in cryptographic research, when paired with responsible disclosure, helps the industry find and address potential risks faster than malicious actors. In today’s post, we’ll dig into what we know so far about the results and explain why we remain confident that the core mathematical techniques behind lattice-based, post-quantum cryptography standards remain robust. Anthropic's…"
+      "excerpt": "Sections: The main result: theoretical quantum solvers of lattice problems | Understanding the impact of AI on cryptography On November 30, Anthropic published four math papers about lattice-based cryptography , along with their Lean formalization. The main paper uncovers new strategies that may help tackle the lattice-based math problems that underpin widely used post-quantum cryptography algorithms, ML-DSA and ML-KEM. This research is purely theoretical, and does not impact the security of deployed cryptosystems. Your encrypted data and Internet connections are still safe, and so is your infrastructure protected by Cloudflare. We remain committed to swiftly upgrading the Internet to post-quantum cryptography: we… Anthropic’s research comes amidst a flurry of rumors around the reliability of virtually all cryptography we depend on, from RSA to elliptic curve cryptography to lattices. However, nothing indicates a practical threat. Anthropic's cryptanalysis work is part of a longstanding tradition of research that strengthens confidence in cryptographic systems. AI-assisted research accelerates the rate at which we find attacks. New, AI-assisted methods in cryptographic research, when paired with responsible disclosure, helps the industry find and address potential risks faster than malicious actors. In today’s post, we’ll dig into what we know so far about the results and explain why we remain confident that the core mathematical techniques behind lattice-based, post-quantum cryptography standards remain robust. Anthropic's research describes quantum algorithms for solving…"
+    },
+    {
+      "id": "f9294f6478cfdc69",
+      "source_id": "primeintellect",
+      "source_name": "Prime Intellect",
+      "url": "https://www.primeintellect.ai/blog/fused-load-balancing-mega-moe",
+      "title": "Fusing Distributed Load Balancing Inside Mega MoE Kernel",
+      "summary": "Load balancing fused into the Mega MoE kernel: the plan is computed on the GPU, and expert weights stream to idle GPUs while every GPU keeps computing. Up to 6× faster MoE layers under skew and 1.2-1.6× on real DeepSeek-V4 routing, with bit-for-bit identical results.",
+      "published_at": "2026-12-01T00:00:00Z",
+      "first_seen": "2026-12-02T12:20:07Z",
+      "label": "infra",
+      "topics": [
+        "inference",
+        "hardware"
+      ],
+      "excerpt": "Sections: Introduction | The Straggler Problem | Dynamically Replicating Hot Experts on Idle Ranks | Step 1: Constructing the Routing Plan on the GPU | Step 2: Stream Weights Inside the Kernel | Step 3: An Exact Backward | Smaller Buffers | Across Nodes In our previous post , we made MoE training fast by fusing routing, communication, expert compute, and the return trip into one overlapping kernel. That kernel inherits a problem every expert-parallel system has: GPUs wait for the busiest GPU. Real routers don't spread tokens evenly. A few popular experts pull in far more tokens than average, and whichever GPU hosts them becomes the straggler that sets the pace for the entire layer. So we went one step further and put load balancing inside the fused kernel . The Prime Mega MoE kernel now plans the balancing on the GPU, copies the weights of overloaded experts to idle GPUs while it computes, and gives every GPU an equal share of the work, without changing a single bit of the result. In expert parallelism, each GPU owns a fixed slice of the experts. When the router sends 3× the average traffic to one GPU's experts, that GPU computes 3× longer, and the seven other GPUs sit idle until it finishes. Faster kernels make every GPU faster, but they don't remove the wait. This isn't a corner case. In a DeepSeek-V4-Flash training run, the busiest GPU of a layer carries 1.3-1.6× the average load on typical steps, and up to 1.9× on the most skewed layers. The imbalance grows with the expert-parallel size, and every data-parallel replica waits for its slowest group. With fused load…"
+    },
+    {
+      "id": "9ae51bc8d328543a",
+      "source_id": "lmsys",
+      "source_name": "LMSYS / SGLang",
+      "url": "https://www.lmsys.org/blog/2026-12-01-amazon-ergo",
+      "title": "SGLang and Miles Add Day-0 Support for Amazon Ergo",
+      "summary": "We are excited to announce Day-0 support for Amazon Ergo in SGLang and Miles. Ergo is the first open-weights release from Amazon Frontier Model Research (FMR), announced today at the AWS re:Invent keynote. It is a mixture-of-experts (MoE) model built for agentic coding and professional work.",
+      "published_at": "2026-12-01T00:00:00Z",
+      "first_seen": "2026-12-02T12:20:07Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: Highlights | Ergo at a glance | Hybrid attention | Sparse experts | Serving Ergo in SGLang | Long context and hybrid KV caching | MoE execution, parallelism, and precision | Speculative decoding with DSpark We are excited to announce Day-0 support for Amazon Ergo in SGLang and Miles. Ergo is the first open-weights release from Amazon Frontier Model Research (FMR), announced today at the AWS re:Invent keynote. It is a mixture-of-experts (MoE) model built for agentic coding and professional work. In collaboration with Amazon FMR and NVIDIA, SGLang serves Ergo on launch day on NVIDIA Vera Rubin, GB300, B300 and B200. Miles supports RL post-training from day one. For full model details, benchmark results and license information, see Amazon’s Ergo announcement on About Amazon and the Ergo model card on Hugging Face. Ergo is a text-only MoE model from Amazon Frontier Model Research (FMR), built for agentic coding and professional work. It pairs sparse experts with a mostly sliding-window attention stack, which keeps long-context serving affordable. Amazon releases the target weights in three precisions alongside the DSpark speculative decoding draft checkpoint: Only the global layers attend over the full sequence. The sliding-window layers see only the most recent window. With an FP8 KV cache, the global layers store 32 KiB per token, so one 1M-token sequence needs about 32 GiB of KV across the model, a quarter of the 128 GiB an all-global stack would need. The sliding-window layers add a fixed ~48 MiB per sequence at any length. Each MoE layer routes a token to its…"
+    },
+    {
+      "id": "22b64bcc42a784c1",
+      "source_id": "vllm",
+      "source_name": "vLLM Blog",
+      "url": "https://vllm.ai/blog/2026-12-01-inferact-redhat-speculative-decoding",
+      "title": "Inferact and Red Hat AI bring speculative decoding to Kimi K3.1 Pro and Muse Spark Open",
+      "summary": "Inferact and Red Hat AI release DSpark and DFlash2 draft models for Kimi K3.1 Pro and Muse Spark Open, with evaluation results and vLLM KV cache improvements that enable independent draft attention architectures.",
+      "published_at": "2026-12-01T00:00:00Z",
+      "first_seen": "2026-12-02T12:20:07Z",
+      "label": "infra",
+      "topics": [
+        "inference"
+      ],
+      "excerpt": "Large language models generate their responses token by token, and this means they can spend millions of decoding steps in a single session. For giant models like Kimi K3.1 and Muse Spark Open this means millions of forward passes going through all trillions of parameters. Speculative decoding helps speed up this process by training a very small model to draft several tokens in advance and the big model would verify them in a single forward pass in parallel and hence saves time. Since the tokens accepted are guaranteed to come from the same distribution, this technique is completely lossless. Inferact and the Red Hat AI Speculators team have worked together on two draft models designed to accelerate that process: Kimi K3.1 Pro DSpark and Muse Spark Open DFlash2 . The collaboration brings model development, vLLM serving, and evaluation together through the open-source Speculators project. The two releases explore different ways to improve those proposals. DSpark combines a parallel drafting backbone with a Markov head that captures dependencies between proposed tokens and a confidence head that predicts their likelihood of acceptance. DFlash2 adds local dynamic convolutions and a candidate selector to its drafting backbone. Both build on the DFlash family of methods. For Kimi K3.1 Pro, the DSpark checkpoint uses five dense decoder layers and proposes seven tokens per forward pass. Its draft attention uses a 2,048-token sliding window in every layer, limiting the history each draft layer attends to as the target context grows. Unlike our preview draft, it does not reuse the…"
+    },
+    {
+      "id": "e3f509ce9981a5b8",
+      "source_id": "vllm",
+      "source_name": "vLLM Blog",
+      "url": "https://vllm.ai/blog/2026-12-01-amazon-ergo",
+      "title": "Day 0 support for Amazon Ergo on vLLM",
+      "summary": "vLLM supports Amazon Ergo (1.1T MoE, 55B active, 1M context) on day 0 across GB300, GB200, B300, and H200 with DeepGEMM MegaMoE, selective FP8 KV cache, DSpark speculative decoding, and Day-0 LoRA RL.",
+      "published_at": "2026-12-01T00:00:00Z",
+      "first_seen": "2026-12-02T12:20:07Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: Highlights | Usage | Supported hardware configurations | Implementation details | Model architecture | Optimizations | DSpark | Reinforcement learning in vLLM Prebuilt multi-arch ( x86_64 and arm64 ) image available on day 0: The Rust frontend ( VLLM_USE_RUST_FRONTEND=1 ) is enabled by default across all recipes. Run the minimal single-node 8× B300 (TP8, EP8) command below inside the vllm/vllm-openai:amazon-fmr-ergo container; see the Amazon Ergo recipe for multi-tray GB300/GB200, H200, and full tuning flags: Send a chat completion request (when running multiple DP ranks behind vllm-router , pass X-Session-ID to pin each multi-turn session to one DP rank for prefix-cache reuse): Amazon Ergo is a 64-layer sparse MoE decoder ( d_model = 8192 , vocab = 262,144 ) with 1,105.6B total parameters (~55B active). Layer 0 is a dense ReLU² MLP; layers 1–63 are MoE layers with 256 routed experts (top-8) and one shared expert: Sandwich norms and gated FP32 residuals. Every attention and FFN block applies pre- and post-RMSNorm in FP32 and updates the FP32 residual stream through a learned per-channel gate s : h <- sigmoid(s) * post_norm(x) + sqrt(1 - sigmoid(s)^2) * h , keeping residual variance stable across all 64 layers. 3:1 hybrid SWA-512 / global NoPE attention. Three of every four layers use 512-token sliding-window attention with FP32 RoPE; every fourth layer (16 total) attends over the full 1M context with no positional encoding, with per-head Q/K RMSNorm across all layers. Because only 16 layers store long-range KV, 1M-context KV storage is 4× smaller than an…"
+    },
+    {
+      "id": "0dff570bb87caf8b",
+      "source_id": "nebius",
+      "source_name": "Nebius",
+      "url": "https://nebius.com/blog/posts/nebius-achieves-nvidia-vera-rubin",
+      "title": "Nebius achieves up to 13× higher throughput per MW on NVIDIA Vera Rubin NVL72",
+      "summary": "Nebius Applied AI optimized Kimi K3.1 Pro on NVIDIA Vera Rubin NVL72 for Nebius Token Factory, achieving 12.6× the total throughput per megawatt of provisioned power of the published NVIDIA GB200 NVL72 frontier at matched P90 interactivity. In this article, we explore the optimizations behind these results and how different serving configurations balance throughput and responsiveness.",
+      "published_at": "2026-12-01T00:00:00Z",
+      "first_seen": "2026-12-02T12:20:07Z",
+      "label": "infra",
+      "topics": [
+        "inference",
+        "hardware",
+        "agents"
+      ],
+      "excerpt": "Sections: Why we optimized on Vera Rubin for long-context inference Why we optimized on Vera Rubin for… | What we measured What we measured | How throughput and responsiveness change with concurrency How throughput and responsiveness change… | How Nebius optimized the serving stack How Nebius optimized the serving stack | What the curve means for customers with different workloads What the curve means for customers with… | Run inference on Nebius Token Factory Run inference on Nebius Token Factory | Explore Nebius AI Cloud | Explore Nebius Token Factory Serving Kimi K3.1 Pro, Nebius exceeded 1,000 tokens per second per user in a separate benchmark run. On SemiAnalysis’ AgentX benchmark, Nebius Applied AI optimized Kimi K3.1 Pro on NVIDIA Vera Rubin NVL72 and reached 12.6× total throughput per megawatt of provisioned power over NVIDIA GB200 NVL72 frontier at the same interactivity. In a separate setup, the stack reached 1,062 tokens per second per user. Nebius Applied AI tuned the serving stack for Nebius Token Factory and tested it for different workload characteristics. When users are waiting for a response, per-user speed matters. When a batch has a deadline, what matters is how much work finishes in time. The AgentX benchmark uses a… As more agents run at once, the serving stack has to process more long prompts while keeping individual requests responsive. For teams working within a fixed power budget, the question is how much work the system can handle at the per-user response speed they need. Vera Rubin NVL72 connects 72 NVIDIA Rubin GPUs over NVIDIA NVLink 6 . Rubin…"
+    },
+    {
+      "id": "f314ba7722b3bbd2",
+      "source_id": "gimlet",
+      "source_name": "Gimlet Labs",
+      "url": "https://gimletlabs.ai/blog/more-tokens-not-just-more-megawatts",
+      "title": "More Tokens, Not Just More Megawatts",
+      "summary": "Building a great chip is hard; turning it into a product at scale is harder. Gimlet orchestrates inference across different architectures so we get far more tokens from every dollar and watt we deploy.",
+      "published_at": "2026-12-01T00:00:00Z",
+      "first_seen": "2026-12-02T12:20:07Z",
+      "label": "infra",
+      "topics": [
+        "inference",
+        "hardware"
+      ],
+      "excerpt": "One lesson I learned at Groq and NVIDIA: building a great chip is hard. Turning it into a successful product at scale is harder. That's the challenge we're taking on at Gimlet. Not simply adding more types of silicon, but figuring out how different architectures can work together to deliver better inference. My focus is building the hardware partnerships that make this possible, from early technical collaboration through to production and scale. We're seeing extraordinary innovation in silicon, with fundamentally different approaches to compute, memory and networking. GPUs, SRAM-centric accelerators, dataflow processors and emerging 3D-stacked designs each tackle different bottlenecks. Zain explored the forces behind this renewed specialization in Why Hardware Specialization Is Back . For me, the harder question is what comes next: how we turn these architectural advances into faster, more efficient inference systems that can actually be deployed and run economically at scale. The urgency is growing. Capital is becoming more selective, power is constrained, and as we saw in the US midterm elections, communities are increasingly questioning the impact of data center expansion. These are legitimate challenges for an industry building infrastructure at unprecedented scale. We'll undoubtedly need more capacity. But simply building more cannot be our only answer. We need to get substantially more from every dollar and watt we deploy. Inference isn't a single, uniform workload. Processing a prompt and generating tokens place very different demands on hardware. So do…"
     },
     {
       "id": "5e7fd271a9bc4b2a",
@@ -6701,23 +6884,6 @@
       "excerpt": "Sections: Dense models vs. MoE models | How parameters differ | How MoE routing works | MoE variants | Which is faster: Dense or MoE models? | Key model performance differences | Example comparison | When should you use a dense or MoE model? How can a 30B-parameter model activate only 3B parameters per token, and still use the capacity of the larger model? Nemotron 3.5 Lightning illustrates the answer: It uses a Mixture-of-Experts ( MoE ) architecture that selects only a subset of its parameters for each token . There are two dominant model architectures: Dense model and MoE. How a model organizes its parameters matters as much as how many it has. The right choice affects throughput, memory cost, and serving complexity more than raw parameter count does. Therefore, choosing between them comes down to your deployment constraints. Think of the difference like two engines with the same total displacement. One fires every cylinder on every cycle; the other activates only the cylinders it needs. In simple terms, dense and MoE models differ in how they use their parameters. A dense model activates all its parameters for every token. An MoE model stores multiple expert networks but routes each token through only a selected subset. Dense models typically favor simpler, more predictable deployment, while MoE models can deliver greater capacity and throughput when memory and serving complexity are manageable. In a dense model every parameter participates in every forward pass. All 27B parameters of a 27B model fire for every token, through a single shared feed-forward network (FFN)…"
     },
     {
-      "id": "83dee616ae3762cf",
-      "source_id": "nvidia",
-      "source_name": "NVIDIA Data Center & Cloud",
-      "url": "https://developer.nvidia.com/blog/how-nvidia-nvlink-6-delivers-multi-layer-resiliency-for-ai-factories/",
-      "title": "How NVIDIA NVLink 6 Delivers Multi-Layer Resiliency for AI Factories",
-      "summary": "For operators of large-scale AI factories, maximizing continuous output is essential for productivity. In massive-scale AI training, every GPU in the cluster...",
-      "published_at": "2026-09-15T16:55:00Z",
-      "first_seen": "2026-11-15T07:22:28Z",
-      "label": "infra",
-      "topics": [
-        "inference",
-        "hardware",
-        "systems"
-      ],
-      "excerpt": "Sections: Why multi-layer resiliency is the only path | Mitigating errors at the source via the Physical Layer | Ensuring lossless delivery at the Link Layers | Isolating faults via Application Layer software recovery | NCCL software-Level resiliency with Shadow Engine Recovery | NCCL software-level resiliency with CUDA checkpointing | Sustaining uptime through rack serviceability | Extending multi-layer resiliency to custom XPUs with NVLink Fusion For operators of large-scale AI factories, maximizing continuous output is essential for productivity. In massive-scale AI training, every GPU in the cluster must synchronize gradients across thousands of collective operations per second. Similarly, during inference, unplanned downtime directly reduces the total volume of requests served, strictly limiting revenue generation. As AI models grow exponentially, the network infrastructure required to train and serve them must scale in tandem. However, in massive deployments, transient errors, link degradations, and node interruptions are mathematical certainties. To sustain optimal cluster utilization, the network must guarantee that these tightly coupled workloads progress without interruption. A single dropped packet cannot be allowed to spike inference latency or disrupt a training collective. At scale, even rare packet loss can compound into significant goodput degradation. This is why a truly lossless fabric is a prerequisite for production AI infrastructure. NVIDIA Vera Rubin is a full stack AI factory platform with fungible compute across all AI and accelerated compute…"
-    },
-    {
       "id": "af97d326108c765f",
       "source_id": "periodic",
       "source_name": "Periodic Labs",
@@ -6899,21 +7065,6 @@
       "excerpt": "Sections: New models | Experiment tracking | More controls over training | Expert LoRA | Early stopping | Arbitrary batch size support | Price reductions | Case study: How Adaption automates training for open models up to 1T on Together Turning an open-weight model into a high-performing model for your task takes a sequence of well-measured experiments. Teams need to understand what the model will train on, follow how each run is progressing, adjust the training recipe, and identify which checkpoint performs best. Today, we're expanding Together Fine-Tuning across that workflow. This release adds support for the latest open-weight models, live experiment tracking, finer controls over training and data processing, and lower prices on selected models. You can also inspect and validate a dataset before training, compare runs while they are in flight, and stop when validation loss plateaus. New open-weight models are arriving at an unprecedented pace, with nearly every release raising the bar for quality, efficiency, or both. Teams want to bring these advances into production quickly, without spending weeks on the technical challenges of each new architecture. For tasks that need frontier performance, you can turn to the largest and strongest models such as GLM-5.3 and Kimi K2.7. For example, GLM-5.3 scores 88.2 on Terminal-Bench 2.1, within one point of the leading proprietary models. Other teams prioritize performance and costs, choosing models such as Qwen 3.8-27B or Gemma 4. For local and on-device applications, the Qwen 3.5 family offers options ranging from 0.8B to 9B…"
     },
     {
-      "id": "9fea26445f75de98",
-      "source_id": "nvidia",
-      "source_name": "NVIDIA Data Center & Cloud",
-      "url": "https://developer.nvidia.com/blog/high-throughput-structure-prediction-with-bionemo-inference-runtime/",
-      "title": "High-Throughput Structure Prediction with BioNeMo Inference Runtime",
-      "summary": "Biomolecular structure prediction is now often run at proteome scale, where the goal is to move an entire worklist through the pipeline efficiently. NVIDIA BioNeMo Inference Runtime (BioIR) helps accelerate supported biomolecular structure-prediction models on NVIDIA GPUs while keeping the familiar PyTorch workflow. It uses optimized kernels and, where applicable, CUDA Graphs to speed model…",
-      "published_at": "2026-09-10T15:00:00Z",
-      "first_seen": "2026-11-15T07:22:28Z",
-      "label": "infra",
-      "topics": [
-        "inference"
-      ],
-      "excerpt": "Sections: Prerequisites | Step 1. Choose a supported structure-prediction workflow | Step 2. Validate one prediction with the serial processor | Step 3. Scale independent inputs with Ray replicas | Step 4. Balance the five processor stages | Step 5. Separate per-replica acceleration from pipeline scaling | Step 6. Benchmark folding-stage efficiency and end-to-end delivery: AFDB – A Case Study | Troubleshooting Biomolecular structure prediction is now often run at proteome scale, where the goal is to move an entire worklist through the pipeline efficiently. NVIDIA BioNeMo Inference Runtime (BioIR) helps accelerate supported biomolecular structure-prediction models on NVIDIA GPUs while keeping the familiar PyTorch workflow. It uses optimized kernels and, where applicable, CUDA Graphs to speed model execution. For large batches of independent inputs, Ray can run a complete model replica on each GPU in a single node to increase overall throughput. BioIR has also been used in real proteome-scale work, including the recent expansion of the AlphaFold Database (AFDB), accelerating the generation of protein-complex structures across 4,777 proteomes, about 31 million candidate complexes in total, with 1.81 million released as high-confidence predictions. You can use it in two ways (see Figure 1, below): This tutorial walks through BioIR’s end-to-end processor, from input preparation to GPU inference and PDB or mmCIF output, and shows how to track structures per hour and resource efficiency. The wheel contains precompiled CUBINs, so runtime use does not require nvcc , CUDA source…"
-    },
-    {
       "id": "3b7ebbd69aeb07b1",
       "source_id": "skypilot",
       "source_name": "SkyPilot Blog",
@@ -7059,38 +7210,6 @@
       "excerpt": "Sections: Can You Tell Which Model Built Each App? | Higher Accuracy at a Lower Cost per Task | Efficient Agent Trajectories Reduce Cost per Task | What You May Have Missed | Evaluate Coding Models by Cost per Task | General FAQ | What is FriendliAI? | How does FriendliAI reduce inference costs? GLM-5.3 and GLM-5.3-Flash both achieve higher accuracy than GLM-5.2 while reducing the average cost per task across three agentic software benchmarks. However, their savings arise from different mechanisms. GLM-5.3-Flash benefits primarily from lower token prices, whereas GLM-5.3 achieves lower task-level costs at the same token prices as GLM-5.2 by completing tasks through shorter agent trajectories. We compare benchmark accuracy, token usage, and problem-solving trajectories to distinguish these two sources of cost reduction. Because actual cost combines token prices with trajectory behavior, it does not directly reveal how efficiently a model uses those tokens. We therefore also report a normalized cost: what each task would have cost if every model charged the same price per input token. Under this normalization, GLM-5.3 becomes the lowest-cost model, replacing GLM-5.3-Flash at the top of the ranking. This reversal reveals two distinct paths to lower agent cost: GLM-5.3-Flash benefits primarily from cheaper tokens, whereas GLM-5.3 reduces the cost of the trajectory itself. Before diving into the benchmark results, compare the models yourself. We gave GLM-5.2, GLM-5.3, and GLM-5.3-Flash the same one-shot prompts to build three different applications: Explore the applications…"
     },
     {
-      "id": "17a985a894408798",
-      "source_id": "vllm",
-      "source_name": "vLLM Blog",
-      "url": "https://vllm.ai/blog/2026-09-08-vllm-agentx",
-      "title": "vLLM x AgentX: Optimizing for Real-World Agentic Serving",
-      "summary": "How vLLM optimizes KV cache management, parallelism, scheduling, and P/D disaggregation for agentic workloads, validated on SemiAnalysis AgentX with up to 130K tokens per GPU-second and a 14.6x-106x serving-cost advantage over Opus 5.",
-      "published_at": "2026-09-08T00:00:00Z",
-      "first_seen": "2026-11-15T07:22:28Z",
-      "label": "infra",
-      "topics": [
-        "inference",
-        "agents"
-      ],
-      "excerpt": "Sections: Characterizing agentic workloads: a second look | Challenges in serving agentic workloads | The vLLM approach: optimizations across the stack | Data plane: keep KV caches warm and close to compute | Execution plane: generate tokens fast | Scaling with optimal P/D disaggregation configurations | Closing the loop: model-specific kernels and community contributions | Performance: agentic-first and openly verifiable TL;DR: Agentic workloads are becoming a major source of vLLM traffic. Their multi-turn sessions, long contexts, and extensive prefix reuse demand optimizations across the serving stack. This post walks through vLLM's coordinated approach: KV cache management, parallelism and engine optimizations, and methodologies for prefill/decode disaggregation. Measured on AgentX , SemiAnalysis's public agentic benchmark, vLLM achieves up to 130K total tokens per GPU-second on DeepSeek V4 Pro, and an interactivity of up to 376 tokens per second on MiniMax M3. Across DeepSeek V4 Pro, MiniMax M3, and Kimi K3, vLLM delivers a 14.6×–106× serving-cost advantage over Opus 5 API pricing (see Performance ). Interactive version of Figure 1. Hover over a point to see its configuration, or open it full-screen . Since our first post on serving agentic workloads in May, the share of agentic traffic has continued to grow. As of June 2026, OpenAI reported that Codex generated 64% of combined Codex and ChatGPT output tokens among enterprise customers. This growing token consumption stresses serving infrastructure along two axes: cost and latency. Cost efficiency determines how many…"
-    },
-    {
-      "id": "c7df51b40dba3375",
-      "source_id": "vllm",
-      "source_name": "vLLM Blog",
-      "url": "https://vllm.ai/blog/2026-09-08-glm53-part1-hybrid-sparse-offloading",
-      "title": "GLM 5.3 Optimizations, Part 1: Hybrid HiSparse Offloading in vLLM",
-      "summary": "vLLM integrates HiSparse as a pressure-driven memory tier that composes with the Hybrid Memory Allocator and KV offloading, letting GLM 5.3 requests keep decoding when their KV no longer fits in GPU memory, so concurrency stays high.",
-      "published_at": "2026-09-08T00:00:00Z",
-      "first_seen": "2026-11-15T07:22:28Z",
-      "label": "infra",
-      "topics": [
-        "inference",
-        "hardware"
-      ],
-      "excerpt": "Sections: Exploiting sparsity when we need to | How it works | Composing with the rest of vLLM | The numbers | Offloading only where we need it | Estimate the benefit for your configuration | Part 2 | Appendix: Reproducing our results TL;DR: vLLM is on a mission to make inference faster and cheaper to serve. In this two-part series we cover new optimizations we've introduced for GLM 5.3 in pursuit of that goal: in Part 1 we demonstrate how Hybrid HiSparse assists with an aggregated deployment on a single 8× H200 node, which is tight on memory for a model of this size. Hybrid HiSparse enables running GLM 5.3 at full 1 million context length—previously impossible on this hardware—and achieves substantially higher concurrency across context lengths. Agentic workloads are characterized by many concurrent requests, each with a long context that keeps growing. Because the GPU block pool is fixed, the KV cache will eventually run out of room for concurrent requests to allocate new blocks. So far there have been two main options for addressing this issue, each with its own tradeoffs: For sparse-MLA KV cache, the indexer selects top-K tokens and attends only to these. HiSparse exploits this behaviour by offloading all KV cache—except these selected tokens—to the CPU, which yields an effective upper bound for the GPU memory each request needs. The indexer KV stays GPU-resident and still grows with context length, but it is much smaller overall, and GLM 5.3's IndexShare means there is only one indexer layer per four sparse-MLA layers. We introduce Hybrid HiSparse, which additionally…"
-    },
-    {
       "id": "a0b7bcf2f3383760",
       "source_id": "anyscale",
       "source_name": "Anyscale / Ray",
@@ -7144,21 +7263,6 @@
       "label": "drop",
       "topics": [],
       "excerpt": "Sections: Preparing hundreds of terabytes for training | Reaching maximum research velocity | Unlocking remote inference | Empowering agents with Modal’s code-first approach | Speeding towards general dexterity Markov Robotics was founded on the belief that robotics has an intelligence problem rather than a hardware problem. The company's long-term goal is abundant physical automation, on the reasoning that scaling humanity beyond Earth will require robots capable of real physical work. Its first act is zero-shot general-purpose dexterity: a single policy that performs any task on any robot body. To do that, Markov is training a world model, and taking a new approach to get there. Their bet is that video already contains most of the physical reality a robot needs in order to act, and that conditioning the model on high-fidelity modalities like pressure and proprioception gives the policy a detailed internal representation of how the world changes over time. Fewer than ten hours of robot data is enough for Markov's models to perform a wide range of complex manipulation tasks, in a field where comparable results need thousands of hours of collection. Getting there, however, requires infrastructure that could support a complex pipeline of compute, from processing massive amounts of data, to handling parallel training runs, to serving low-latency inference. Before any training begins, Markov ingests hundreds of terabytes of video from robot episodes, human demonstration providers, and footage the team collects itself. All of it needs to get processed—segmenting videos…"
-    },
-    {
-      "id": "76a8a16ac5c47d3f",
-      "source_id": "nvidia",
-      "source_name": "NVIDIA Data Center & Cloud",
-      "url": "https://developer.nvidia.com/blog/how-to-carry-user-identity-across-federated-kubernetes-and-ai-platforms/",
-      "title": "How to Carry User Identity Across Federated Kubernetes and AI Platforms",
-      "summary": "Modern AI platforms are no longer a single application behind one login screen. A user may start in a central portal, open a governed dataset, launch a notebook...",
-      "published_at": "2026-09-03T22:36:02Z",
-      "first_seen": "2026-11-15T07:22:28Z",
-      "label": "infra",
-      "topics": [
-        "systems"
-      ],
-      "excerpt": "Sections: Where SSO ends and data-plane identity begins | Comparing two identity patterns | The central identity gateway pattern | Request flow | Login | Per-request validation | Token refresh and logout | What developers can reuse Modern AI platforms are no longer a single application behind one login screen. A user may start in a central portal, open a governed dataset, launch a notebook where that data resides, and invoke an assistant that calls services in another cluster. The workflow feels unified, but identity crosses control-plane and data-plane boundaries at every step. That is where conventional single sign-on (SSO) stops being enough. SSO proves the user at the front door. Platform teams who manage a federated data or AI platform across multiple clusters still need a reliable way to carry that user context into distributed execution environments without handing raw tokens to every application, weakening revocation, or forcing each cluster to reimplement identity-provider logic. This challenge is especially important for AI and data platforms, where data and compute often stay close to where they are produced, stored, or governed. Workloads may run in regional clusters, separate cloud accounts, on-premises environments, or specialized execution planes. Users still expect one platform experience across notebooks, catalogs, query tools, dashboards, and AI assistants. This post describes a central identity gateway pattern for propagating user identity across those federated data planes. A central gateway owns the platform session. Data-plane gateways validate that…"
     },
     {
       "id": "1ca0d8537b324d86",
@@ -8158,22 +8262,6 @@
         "inference"
       ],
       "excerpt": "Sections: Over- and under-provisioning are both expensive | How it works | Under the hood: metrics to autoscale on | Idle shutdown and cold starts | Edge cases | Autoscaling the same load with various policies | Try it yourself! With Dedicated Model Inference on the Together AI platform y ou can get your deployments to autoscale on metrics the inference engine actually understands, such as in-flight requests, TTFT, GPU utilization, token throughput. You can set replica bounds, pick a metric and target, and then tune two windows that control how eagerly it scales up and how patiently it scales down. Understanding and choosing the right metric is important because it determines how your deployment will behave under peaky traffic and impacts the latency your users will see. Below we'll cover how to choose the right… With dedicated inference you pay per replica-minute, which makes capacity planning a balance between two failure modes: \"Just autoscale it\" is the obvious answer, and for stateless web services it mostly works. But LLM serving is a different beast and it breaks the two assumptions that classic autoscaling leans on: Due to these nuances and the varying requirements of each customer our platform gives you a catalog of inference-native metrics and allows you to choose how your deployment scales. This post helps you choose well! Each deployment carries an autoscaling policy: replica bounds, one or more scaling metrics with targets, and timing windows. The control loop goes as follows: observed metric → desired replicas ( ceil(N × observed/target) ) → timing windows…"
-    },
-    {
-      "id": "33a033a6ad3d1b77",
-      "source_id": "lmsys",
-      "source_name": "LMSYS / SGLang",
-      "url": "https://www.lmsys.org/blog/2026-07-31-cleaner-quantization-stack",
-      "title": "Toward a Cleaner Quantization Stack in SGLang",
-      "summary": "Quantization has moved from an advanced feature to an essential part of high-throughput LLM serving. As the number of checkpoint formats, model architectures, and hardware backends grows, the quantization stack becomes increasingly difficult to maintain.",
-      "published_at": "2026-07-31T00:00:00Z",
-      "first_seen": "2026-11-15T07:22:28Z",
-      "label": "infra",
-      "topics": [
-        "inference",
-        "hardware"
-      ],
-      "excerpt": "Sections: 1. Why This Matters? | 2. A Scheme-Based Quantization Architecture | 3. Benefits: Faster Development and Broader Reuse | 4. Future Work | 5. Acknowledgements | 6. Appendix Quantization has moved from an advanced feature to an essential part of high-throughput LLM serving . As the number of checkpoint formats, model architectures, and hardware backends grows, the quantization stack becomes increasingly difficult to maintain. This post explains the architectural changes proposed in SGLang issue #15194 . The new design separates checkpoint interpretation, parameter registration, weight loading, post-processing, and kernel execution into focused, reusable components. Production serving engines can no longer rely on a single low-bit kernel. They must handle diverse checkpoint formats such as AWQ, GPTQ, Compressed-Tensors, ModelSlim, and Quark; dense and MoE weights; KV cache formats; attention kernels; and hardware-specific execution across CUDA GPUs, Ascend NPUs, CPUs, and other backends. When format parsing, parameter registration, weight loading, post-processing, platform checks, and kernel execution are all placed in one class, each new format or backend increases coupling. The result becomes harder to review, test, reuse, and extend. In the old design, a single quantization method often owned the entire path: defining parameters, loading weights, transforming layouts, selecting a backend, and launching the kernel. Supporting another platform meant adding more branches to the same format-facing class, even when much of the hardware logic could have been reused…"
     },
     {
       "id": "219f0cc28bb19e1a",
@@ -12211,21 +12299,6 @@
         "hardware"
       ],
       "excerpt": "Sections: FlashAttention-3 Template with Block/Vector-Sparsity | Flexible Block-Sparsity and Vector-Sparsity | Performance Benchmark | JIT Compilation for Attention Customization | Fused Multi-head Latent Attention (MLA) Decoding Kernel | CUDAGraph Compatibility for Variable-Length Inputs | torch.compile Compatibility | Packaging and CI/CD After four months of development, we are thrilled to announce the release of FlashInfer 0.2 . This major update introduces performance improvements, enhanced flexibility, and critical bug fixes. Key highlights of this release include: FlashAttention-3 brings a breakthrough optimization for Hopper GPUs by cleverly overlapping softmax and matrix multiplication. FlashInfer 0.2 integrates FA-3 templates, achieving significant improvements in prefill attention performance on Hopper architecture. FlashInfer’s standout feature is its highly flexible block-sparse FlashAttention implementation, supporting any block size configuration . Our PageAttention operators are implemented as block-sparse attention kernels , where page_size specifies the block’s column count. At its finest granularity, FlashInfer supports vector-sparsity 1 ( page_size=1 ), allowing for precise memory management (used in sglang ) and efficient KV-Cache token pruning. By leveraging CuTe ’s CustomStride and ComposedLayout abstractions, we have extended vector-sparsity to FlashAttention-3. Inspired by CUTLASS’s gather/scatter convolution , this was achieved through a simple modification to the producer’s memory loading module. We compared two attention implementations…"
-    },
-    {
-      "id": "468b2c18c6a39e85",
-      "source_id": "primeintellect",
-      "source_name": "Prime Intellect",
-      "url": "https://www.primeintellect.ai/blog/intellect-1-release",
-      "title": "INTELLECT-1 Release The First Globally Trained 10B Parameter Model",
-      "summary": "We're excited to release INTELLECT-1, the first 10B parameter language model collaboratively trained across the globe. This represents a 10× scale-up from our previous research and demonstrates that large-scale model training is no longer confined to large corporations but can be achieved through distributed, community-driven approaches. The next step is scaling this even further to frontier model sizes and…",
-      "published_at": "2024-11-29T00:00:00Z",
-      "first_seen": "2026-11-22T00:12:34Z",
-      "label": "infra",
-      "topics": [
-        "training"
-      ],
-      "excerpt": "Sections: Scaling Globally-Distributed Training | Technical Progress | Training Details and Datasets | Compute Efficiency | Post-Training | Conclusion and Next Steps: Scaling to the Frontier We're excited to release INTELLECT-1, the first 10B parameter language model collaboratively trained across the globe. This represents a 10× scale-up from our previous research and demonstrates that large-scale model training is no longer confined to large corporations but can be achieved through distributed, community-driven approaches. The next step is scaling this even further to frontier model sizes and ultimately open source AGI. We present the first large-scale experiment collaboratively training a 10 billion parameter model over 1 trillion tokens across five countries and three continents on up to 112 H100 GPUs simultaneously. We achieve an overall compute utilization of 83% across continents and 96% when training exclusively on nodes distributed across the entire United States, introducing minimal overhead compared to centralized training approaches. Our results show that INTELLECT-1 can maintain training convergence and high compute utilization despite severe bandwidth constraints and node volatility, opening new possibilities for distributed, community-driven training of frontier foundation models. Our research and engineering work on PRIME helped us achieve this milestone. Key innovations in PRIME include the ElasticDeviceMesh , which manages dynamicglobal process groups for fault-tolerant communication across the internet andlocal process groups for communication within a…"
     },
     {
       "id": "d6a564474cc27030",
