@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T12:20:07Z",
-  "last_new_count": 21,
+  "generated_at": "2026-12-03T16:22:33Z",
+  "last_new_count": 19,
   "sources": [
     {
       "id": "vllm",
@@ -11,9 +11,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 2,
+      "new_count": 1,
       "total_count": 50,
-      "last_checked": "2026-12-02T12:20:07Z"
+      "last_checked": "2026-12-03T16:22:33Z"
     },
     {
       "id": "lmsys",
@@ -26,7 +26,7 @@
       "fetched_count": 50,
       "new_count": 1,
       "total_count": 50,
-      "last_checked": "2026-12-02T12:20:07Z"
+      "last_checked": "2026-12-03T16:22:33Z"
     },
     {
       "id": "modal",
@@ -37,9 +37,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 0,
+      "new_count": 1,
       "total_count": 50,
-      "last_checked": "2026-12-02T12:20:07Z"
+      "last_checked": "2026-12-03T16:22:33Z"
     },
     {
       "id": "baseten",
@@ -49,10 +49,10 @@
       "monitor_url": "https://www.baseten.co/blog/",
       "status": "ok",
       "error": null,
-      "fetched_count": 10,
-      "new_count": 0,
-      "total_count": 20,
-      "last_checked": "2026-12-02T12:20:07Z"
+      "fetched_count": 11,
+      "new_count": 1,
+      "total_count": 21,
+      "last_checked": "2026-12-03T16:22:33Z"
     },
     {
       "id": "fireworks",
@@ -62,10 +62,10 @@
       "monitor_url": "https://fireworks.ai/blog",
       "status": "ok",
       "error": null,
-      "fetched_count": 15,
-      "new_count": 0,
-      "total_count": 19,
-      "last_checked": "2026-12-02T12:20:07Z"
+      "fetched_count": 16,
+      "new_count": 1,
+      "total_count": 20,
+      "last_checked": "2026-12-03T16:22:33Z"
     },
     {
       "id": "together",
@@ -78,7 +78,7 @@
       "fetched_count": 50,
       "new_count": 9,
       "total_count": 50,
-      "last_checked": "2026-12-02T12:20:07Z"
+      "last_checked": "2026-12-03T16:22:33Z"
     },
     {
       "id": "anyscale",
@@ -91,7 +91,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-02T12:20:07Z"
+      "last_checked": "2026-12-03T16:22:33Z"
     },
     {
       "id": "skypilot",
@@ -104,7 +104,7 @@
       "fetched_count": 12,
       "new_count": 0,
       "total_count": 12,
-      "last_checked": "2026-12-02T12:20:07Z"
+      "last_checked": "2026-12-03T16:22:33Z"
     },
     {
       "id": "crusoe",
@@ -115,9 +115,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 12,
-      "new_count": 0,
-      "total_count": 18,
-      "last_checked": "2026-12-02T12:20:07Z"
+      "new_count": 1,
+      "total_count": 19,
+      "last_checked": "2026-12-03T16:22:33Z"
     },
     {
       "id": "pytorch",
@@ -128,9 +128,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 10,
-      "new_count": 2,
-      "total_count": 17,
-      "last_checked": "2026-12-02T12:20:07Z"
+      "new_count": 1,
+      "total_count": 18,
+      "last_checked": "2026-12-03T16:22:33Z"
     },
     {
       "id": "nvidia",
@@ -141,9 +141,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 3,
+      "new_count": 1,
       "total_count": 50,
-      "last_checked": "2026-12-02T12:20:07Z"
+      "last_checked": "2026-12-03T16:22:33Z"
     },
     {
       "id": "modular",
@@ -156,7 +156,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-02T12:20:07Z"
+      "last_checked": "2026-12-03T16:22:33Z"
     },
     {
       "id": "timdettmers",
@@ -169,7 +169,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 10,
-      "last_checked": "2026-12-02T12:20:07Z"
+      "last_checked": "2026-12-03T16:22:33Z"
     },
     {
       "id": "thinkingmachines-blog",
@@ -182,7 +182,7 @@
       "fetched_count": 8,
       "new_count": 0,
       "total_count": 8,
-      "last_checked": "2026-12-02T12:20:07Z"
+      "last_checked": "2026-12-03T16:22:33Z"
     },
     {
       "id": "humansand",
@@ -195,7 +195,7 @@
       "fetched_count": 3,
       "new_count": 0,
       "total_count": 3,
-      "last_checked": "2026-12-02T12:20:07Z"
+      "last_checked": "2026-12-03T16:22:33Z"
     },
     {
       "id": "anthropic-eng",
@@ -208,7 +208,7 @@
       "fetched_count": 24,
       "new_count": 0,
       "total_count": 25,
-      "last_checked": "2026-12-02T12:20:07Z"
+      "last_checked": "2026-12-03T16:22:33Z"
     },
     {
       "id": "lilianweng",
@@ -221,7 +221,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-02T12:20:07Z"
+      "last_checked": "2026-12-03T16:22:33Z"
     },
     {
       "id": "aleksagordic",
@@ -234,7 +234,7 @@
       "fetched_count": 15,
       "new_count": 0,
       "total_count": 15,
-      "last_checked": "2026-12-02T12:20:07Z"
+      "last_checked": "2026-12-03T16:22:33Z"
     },
     {
       "id": "semianalysis",
@@ -247,7 +247,7 @@
       "fetched_count": 20,
       "new_count": 0,
       "total_count": 23,
-      "last_checked": "2026-12-02T12:20:07Z"
+      "last_checked": "2026-12-03T16:22:33Z"
     },
     {
       "id": "cloudflare",
@@ -258,9 +258,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 20,
-      "new_count": 0,
-      "total_count": 29,
-      "last_checked": "2026-12-02T12:20:07Z"
+      "new_count": 2,
+      "total_count": 31,
+      "last_checked": "2026-12-03T16:22:33Z"
     },
     {
       "id": "netpreme",
@@ -273,7 +273,7 @@
       "fetched_count": 5,
       "new_count": 0,
       "total_count": 5,
-      "last_checked": "2026-12-02T12:20:07Z"
+      "last_checked": "2026-12-03T16:22:33Z"
     },
     {
       "id": "periodic",
@@ -286,7 +286,7 @@
       "fetched_count": 4,
       "new_count": 0,
       "total_count": 4,
-      "last_checked": "2026-12-02T12:20:07Z"
+      "last_checked": "2026-12-03T16:22:33Z"
     },
     {
       "id": "flashinfer",
@@ -299,7 +299,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 10,
-      "last_checked": "2026-12-02T12:20:07Z"
+      "last_checked": "2026-12-03T16:22:33Z"
     },
     {
       "id": "primeintellect",
@@ -310,9 +310,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 1,
+      "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-02T12:20:07Z"
+      "last_checked": "2026-12-03T16:22:33Z"
     },
     {
       "id": "openai-eng",
@@ -325,7 +325,7 @@
       "fetched_count": 25,
       "new_count": 0,
       "total_count": 25,
-      "last_checked": "2026-12-02T12:20:07Z"
+      "last_checked": "2026-12-03T16:22:33Z"
     },
     {
       "id": "gimlet",
@@ -336,9 +336,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 17,
-      "new_count": 1,
+      "new_count": 0,
       "total_count": 17,
-      "last_checked": "2026-12-02T12:20:07Z"
+      "last_checked": "2026-12-03T16:22:33Z"
     },
     {
       "id": "cerebras",
@@ -351,7 +351,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-02T12:20:07Z"
+      "last_checked": "2026-12-03T16:22:33Z"
     },
     {
       "id": "turbopuffer",
@@ -364,7 +364,7 @@
       "fetched_count": 17,
       "new_count": 0,
       "total_count": 17,
-      "last_checked": "2026-12-02T12:20:07Z"
+      "last_checked": "2026-12-03T16:22:33Z"
     },
     {
       "id": "friendli",
@@ -377,7 +377,7 @@
       "fetched_count": 13,
       "new_count": 0,
       "total_count": 13,
-      "last_checked": "2026-12-02T12:20:07Z"
+      "last_checked": "2026-12-03T16:22:33Z"
     },
     {
       "id": "fal",
@@ -390,7 +390,7 @@
       "fetched_count": 15,
       "new_count": 0,
       "total_count": 15,
-      "last_checked": "2026-12-02T12:20:07Z"
+      "last_checked": "2026-12-03T16:22:33Z"
     },
     {
       "id": "nebius",
@@ -401,9 +401,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 12,
-      "new_count": 1,
+      "new_count": 0,
       "total_count": 19,
-      "last_checked": "2026-12-02T12:20:07Z"
+      "last_checked": "2026-12-03T16:22:33Z"
     },
     {
       "id": "lambda",
@@ -414,9 +414,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 10,
-      "new_count": 1,
+      "new_count": 0,
       "total_count": 12,
-      "last_checked": "2026-12-02T12:20:07Z"
+      "last_checked": "2026-12-03T16:22:33Z"
     },
     {
       "id": "e2b",
@@ -429,10 +429,148 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-02T12:20:07Z"
+      "last_checked": "2026-12-03T16:22:33Z"
     }
   ],
   "posts": [
+    {
+      "id": "976e253f7ddd0b96",
+      "source_id": "baseten",
+      "source_name": "Baseten Blog",
+      "url": "https://www.baseten.co/blog/announcing-our-series-g/",
+      "title": "Announcing our Series G",
+      "summary": "$3B to help companies build durable intelligence Today we're thrilled to announce our $3B Series G, bringing Baseten to a $30B valuation. This round was led by Sands Capital and Altimeter Capital. Additional investors in the round include Battery Ventures, Blackbird, BOND, CapitalG, Conviction, D. E. Shaw Ventures, Diffusion, Durable Capital Partners, General Atlantic, Greylock, IVP, NVIDIA, Sapphire Ventures, Sound…",
+      "published_at": "2026-12-03T16:01:55Z",
+      "first_seen": "2026-12-03T16:22:33Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: Durable intelligence requires new infrastructure | We're building the operating system for intelligence | Intelligence must be built on a secure foundation | We support the innovators building on the open frontier $3B to help companies build durable intelligence Today we're thrilled to announce our $3B Series G, bringing Baseten to a $30B valuation. This round was led by Sands Capital and Altimeter Capital. Additional investors in the round include Battery Ventures, Blackbird, BOND, CapitalG, Conviction, D. E. Shaw Ventures, Diffusion, Durable Capital Partners, General Atlantic, Greylock, IVP, NVIDIA, Sapphire Ventures, Sound Ventures, South Park Commons, Spark Capital, WCM, Wellington Management, 01A, and many others. Earlier this year, we raised our Series F to fuel our expansion into the enterprise. Since then, the market has matured quickly, with open models catching up to closed models on more tasks, and enterprises now running them in production. We’re proud to support Canva, Cognition, Coinbase, Datadog, HubSpot, and many more category leaders that use Baseten to turn the open frontier into efficient, lasting intelligence they own. The value we’ve delivered to these customers has helped us grow ARR 3x since our last fundraise, maintain net dollar retention of more than 400% over the past 12 months… Enterprise adoption of AI is still in the early innings. As adoption grows, inference is fast becoming the COGS of software and work, and is poised to grow into one of the world’s largest markets. Models are moving from answering questions to taking actions, and…"
+    },
+    {
+      "id": "81b772761ea6f931",
+      "source_id": "cloudflare",
+      "source_name": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
+      "summary": "Cloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully post-quantum from 2029 to 2027.",
+      "published_at": "2026-12-03T12:13:29Z",
+      "first_seen": "2026-12-03T16:22:33Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: How you can use Cloudflare to make the post-quantum transition | How we’re accelerating | Cloudflare is here for you Ten years ago, and just two years after having dramatically improved security on the Internet by rolling out Universal SSL , Cloudflare decided that the future was post-quantum and that, given our scale, we had a responsibility to be part of leading the process of helping build a post-quantum Internet. Our first blog post on post-quantum encryption, announcing open-source post-quantum code , dates to 2017. Seven years ago we wrote about our experiments with Google on post-quantum TLS . Four years ago, we allowed our customers to enable post-quantum encrypted TLS on their domains and upgraded… We’ve also played a large role in standardizing post-quantum cryptography through Merkle Tree Certificates which are vital to the coming full post-quantum transition. You can read more about our work on them here and our push to build a post-quantum certificate authority . Part of Cloudflare’s promise to our customers and to the Internet at large is that we believe our motto: helping build a better Internet. Our promise is to always be ahead of what’s coming next. That’s one reason we started our post-quantum efforts so long ago and why 73% of browser-generated connections to Cloudflare are post-quantum encrypted today. Last year we announced we planned to be fully post-quantum by 2029. We are accelerating that plan to complete the work next year, 2027. When we started upgrading to post-quantum cryptography in 2016, the reason was quantum computers…"
+    },
+    {
+      "id": "284c6069c534d90f",
+      "source_id": "pytorch",
+      "source_name": "PyTorch Blog",
+      "url": "https://pytorch.org/blog/torchcodec-1-0-the-media-layer-of-pytorch/",
+      "title": "TorchCodec 1.0: The Media Layer of PyTorch",
+      "summary": "TorchCodec 1.0 is here! TorchCodec started out as a video decoding library with a simple goal: efficiently turning encoded videos into RGB video frame tensors. Since then, it has grown... The post TorchCodec 1.0: The Media Layer of PyTorch appeared first on PyTorch .",
+      "published_at": "2026-12-02T19:17:45Z",
+      "first_seen": "2026-12-03T16:22:33Z",
+      "label": "infra",
+      "topics": [
+        "inference"
+      ],
+      "excerpt": "Sections: What TorchCodec does: media decoding and encoding | The new low-level APIs: build and auto-tune your decoding pipelines | Auto-tuning your pipeline with an agent | Thank you TorchCodec 1.0 is here! TorchCodec started out as a video decoding library with a simple goal: efficiently turning encoded videos into RGB video frame tensors. Since then, it has grown to decode and encode all media, including audio and images. As we described in our previous post , TorchCodec is now where all of PyTorch’s media decoding and encoding lives. Our APIs have been stable for a while, and 1.0 makes it official! TorchCodec has been used in production for over two years, and it is a key part of many multimodal projects. Hugging Face libraries like datasets , transformers and LeRobot rely on TorchCodec to decode audio and video, from dataset samples to model inputs. vLLM uses TorchCodec to decode the video, audio and images sent to multimodal models, on CPU or GPU. SGLang uses it as its preferred video and audio decoder, including GPU video decoding. In this post, we’ll go over what TorchCodec does today. Then we’ll dive into the new low-level APIs available in 1.0, which unlock a whole set of new features and performance knobs, and show how a coding agent can auto-tune those knobs for your own workload. TorchCodec is the media layer behind multimodal models, for both training and inference. It decodes videos, audio and images into PyTorch tensors. Those tensors are ready to be used with TorchVision or TorchAudio transforms, or fed directly to models. It can also endcode tensors back…"
+    },
+    {
+      "id": "64cff47a11cc6efb",
+      "source_id": "nvidia",
+      "source_name": "NVIDIA Data Center & Cloud",
+      "url": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/",
+      "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
+      "summary": "Designed for low-latency AI inference, the language processing units (LPUs) within NVIDIA Groq 3 LPX offer a new approach to quantum error correction decoding....",
+      "published_at": "2026-12-02T15:10:00Z",
+      "first_seen": "2026-12-03T16:22:33Z",
+      "label": "infra",
+      "topics": [
+        "inference",
+        "hardware"
+      ],
+      "excerpt": "Sections: Next Step | Introducing NVIDIA Groq 3 LPX | Why QEC algorithms work on LPUs | Decoding popular QEC codes in microseconds | Get ready for LPU-based decoding | Tags | About the Authors Designed for low-latency AI inference, the language processing units (LPUs) within NVIDIA Groq 3 LPX offer a new approach to quantum error correction decoding. Fast decoding is essential for correcting errors as a quantum computer runs, making it a key challenge for fault-tolerant quantum computing. Fault-tolerant quantum computers rely on quantum error correction (QEC) and quantum processing unit (QPU) calibration to manage errors. At the heart of QEC is real-time decoding, an inference task requiring high throughput and response times of around 10 microseconds. Demonstrations of real-time decoding to date have run on field-programmable gate arrays (FPGAs), CPUs, and GPUs. In this post, we introduce NVIDIA Groq 3 LPX, a rack system containing 256 Groq 3 LPUs, and explain how LPUs can be applied to QEC decoding and other quantum computing workloads. We also compare the accuracy and latency of LPU decoding with results from CPU, GPU, and FPGA decoders. NVIDIA Groq 3 LPX is a deterministic, rack-scale system specialized for low-latency, low-jitter inference. Its determinism lets the compiler create a clock-cycle-accurate schedule of how entire programs will execute before programs begin running, whether a program runs within one compute tray, across a full rack, or across multiple interconnected racks. As Figure 2 shows, the building block of LPX is the 2U compute tray. Each tray…"
+    },
+    {
+      "id": "e23951d3f9719960",
+      "source_id": "cloudflare",
+      "source_name": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
+      "title": "Varlock is joining Cloudflare",
+      "summary": "Varlock is joining Cloudflare to bring structured schema validation and security guardrails to environment variables. Together, we are building open standards to protect secrets across local development, production, and AI workflows.",
+      "published_at": "2026-12-02T14:00:00Z",
+      "first_seen": "2026-12-03T16:22:33Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: Why environment variables needed a schema | What this means for Varlock | Secrets in the age of AI | What's next? Can you keep a secret? Varlock , the open-source toolkit for managing environment variables and secrets, is joining Cloudflare. But don’t worry, Varlock will remain actively developed, open source (MIT), and vendor-neutral for everyone. Secrets management underpins almost every application, yet most projects lack a single source of truth and rely on bespoke logic to load and validate configuration. Coding agents turned this fragile chore into an immediate security risk. Together, we are investing in an open standard for environment configuration and bringing Varlock’s first-principles approach to Cloudflare Secrets Store and the rest of Cloudflare's Developer Platform. To figure out which environment variables an application needs, you usually piece together clues from a stale .env.example file, a README, custom validation code, and comments scattered across the repository. Sensitive API keys sit in plaintext .env files on developer laptops, move over chat messages, and end up copied into multiple dashboards. Rotating a key becomes a chore teams put off until something leaks. Varlock replaces .env.example with a .env.schema file that you commit to Git. It uses JSDoc-style decorator comments (such as # @required ) to declare types and rules, and a new function syntax to securely load secrets from external vaults or encrypted local files: This new schema layer adds a ton of value: validation, type safety, secure declarative loading, and most importantly…"
+    },
+    {
+      "id": "a58071eec9660669",
+      "source_id": "lmsys",
+      "source_name": "LMSYS / SGLang",
+      "url": "https://www.lmsys.org/blog/2026-12-02-paged-experts",
+      "title": "Paged Experts: Serving MoE Models Larger Than Your GPU in SGLang",
+      "summary": "Mixture-of-Experts (MoE) models are now a popular shape of open-weight LLMs, and most of their parameters are experts. A token only uses topk of the E experts in each layer, but every expert has to be somewhere the GPU can reach quickly, and a consumer GPU has 8–16 GB of VRAM: Qwen3-30B-A3B in 4-bit is 17 GB, its FP8 version 31 GB, Qwen3-Next-80B-A3B in NVFP4 about 48 GB.",
+      "published_at": "2026-12-02T00:00:00Z",
+      "first_seen": "2026-12-03T16:22:33Z",
+      "label": "infra",
+      "topics": [
+        "inference",
+        "hardware"
+      ],
+      "excerpt": "Sections: 1. The idea: GPU memory as a cache of experts | 2. Performance results | 3. Why it works | 3.1 A token reads a few experts, and keeps reusing them | 3.2 A decode step is a byte problem | 3.3 The link is 16x slower than VRAM, so only unread weights can leave the GPU | 4. The building blocks | 4.1 Two places for every expert Mixture-of-Experts (MoE) models are now a popular shape of open-weight LLMs, and most of their parameters are experts. A token only uses top_k of the E experts in each layer, but every expert has to be somewhere the GPU can reach quickly, and a consumer GPU has 8–16 GB of VRAM: Qwen3-30B-A3B in 4-bit is 17 GB, its FP8 version 31 GB, Qwen3-Next-80B-A3B in NVFP4 about 48 GB. Paged Experts lets SGLang keep only part of a MoE model’s experts in GPU memory and the rest in host RAM, with every expert still computed on the GPU. That serves models that did not fit before, and it turns the VRAM the experts take into something you can trade: give it to the KV cache for longer context or more concurrent requests, or spend it on a larger, higher-precision checkpoint. It is merged into SGLang main and enabled with one flag, --enable-paged-experts . Take one MoE layer of Qwen3-30B-A3B: 128 experts, of which each token uses 8. On a 16 GB card all 128 do not fit next to attention and the KV cache, but 91 do. Paged Experts keeps those 91 in slots on the GPU (the resident experts) and all 128 in a host store in pinned RAM. The router does not know: it still routes over all 128. Before the layer runs, a small decide kernel checks the 8 experts the router picked…"
+    },
+    {
+      "id": "8cb03f4c19d99868",
+      "source_id": "crusoe",
+      "source_name": "Crusoe Blog",
+      "url": "https://www.crusoe.ai/resources/blog/glm-5-4-crusoe-cloud-announcement",
+      "title": "GLM-5.4 Now on Crusoe Cloud",
+      "summary": "Z.ai's GLM-5.4 is now on Crusoe Cloud. Run the Loop Transformer model through Serverless Inference with an OpenAI-compatible API and no GPUs to manage.",
+      "published_at": "2026-12-02T00:00:00Z",
+      "first_seen": "2026-12-03T16:22:33Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: What is new in GLM-5.4 | What you can build | Beyond software | For software teams | Configured to run smoothly on Crusoe Cloud | Get started | What's next | Frequently asked questions Z.ai's GLM-5.4, its first Loop Transformer flagship, is live on Crusoe Cloud through Serverless Inference. Here is what the looped architecture changes, what you can build with it, and how to send your first request through an OpenAI-compatible API. GLM-5.4, Z.ai's first flagship model built on a Loop Transformer architecture, is now available on Crusoe Cloud. You can call GLM-5.4 today in Crusoe Intelligence Foundry , with no GPUs to provision or manage. GLM-5.4 adds vision and introduces what Z.ai calls Generalized Coding, where the model writes code to build things that are not software, such as games, video, 3D scenes and CAD models. Crusoe is a day-zero launch partner for GLM-5.4, delivering instant access on Serverless Inference. Our engineers configured the model on Crusoe's inference engine so it runs smoothly from the first request. This post covers what is new in the model, what you can build with it and how to get started. A Loop Transformer for deeper reasoning. In a standard transformer, each layer runs once per forward pass. GLM-5.4 runs a shared block of 28 layers twice, so the second pass refines the work of the first. The model gains reasoning depth without adding parameters. Z.ai says GLM-5.4 reaches intelligence levels comparable to models with 2 trillion to 3 trillion parameters, on a base model at the 750 billion-parameter scale. Vision for visual coding…"
+    },
+    {
+      "id": "b00d77f3769fe672",
+      "source_id": "vllm",
+      "source_name": "vLLM Blog",
+      "url": "https://vllm.ai/blog/2026-12-02-v0.5-vllm-sr-ariadne-release",
+      "title": "vLLM Semantic Router v0.5 Ariadne: Routing the World's Intelligence",
+      "summary": "vLLM Semantic Router v0.5 Ariadne: one decision model answers every routing judgment, the Router serves the API without Envoy, coding agents connect in one command, and every route leaves evidence you can read.",
+      "published_at": "2026-12-02T00:00:00Z",
+      "first_seen": "2026-12-03T16:22:33Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: 1. One Decision Model for Every Judgment | 2. One Gateway for Coding Agents | 3. A Smaller Stack | 4. Plugins Only Act | 5. Cost You Can Explain | 6. Evidence for Every Route | 7. A Dashboard Built Around Runs | Upgrade from v0.4 Every answer starts with a decision: which model answers, how hard it thinks, and what it may do. v0.5 Ariadne puts that decision in one model , serves it from the Router itself , and keeps a record of every route , from a single prompt to the hundredth tool call of a coding agent. Tip: Try it in a minute: curl -fsSL https://vllm-sr.ai/install.sh | bash , finish setup in the Dashboard, then vllm-sr connect claude-code . In the labyrinth, Ariadne's thread is what lets you find the way back. A routed request needs the same thread : which question the Router asked, which model answered, what it cost, and whether another route would have been better. Since v0.4, 1,339 commits from 137 contributors went into four moves toward it. Important: Ariadne is a breaking release . See Upgrade from v0.4 . You write a question. One decision model returns probabilities. Rules route on them. No classifier to train, no example bank to collect: the same model answers the routing signals, the guards and the judges. See the System One overview for every question type and model. A coding agent sends hundreds of model calls in one task : the main loop, subagents, compactions, titles and approval reviews. vllm-sr connect wires Claude Code, Codex or Pi to the Router in one command : it writes the gateway, key, subagent aliases and context window, previews every…"
+    },
+    {
+      "id": "cf405a048faf7e60",
+      "source_id": "modal",
+      "source_name": "Modal Blog",
+      "url": "https://modal.com/blog/introducing-cyber-defense-program",
+      "title": "Introducing the Modal Cyber Defense Program",
+      "summary": "We're offering support to teams working to secure their systems with open-weights models.",
+      "published_at": "2026-12-02T00:00:00Z",
+      "first_seen": "2026-12-03T16:22:33Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: Artificial intelligence has expanded the capabilities of attackers. | In response, defenders must extend their own capabilities with artificial intelligence. | Run your red-teaming with open-weights models. | Where does this end? Cybersecurity sits in a strategic balance between the capabilities of attackers and defenders. Frontier open-weights models like GLM 5.4 extend the capabilities of everyone, including a broad class of attackers. We’re introducing the Modal Cyber Defense Program to help ensure those models aid defenders even more. To maximize benefit, we’re starting from a small set of trusted partners with critical software to protect — large organizations and key open source projects. Contact us here to apply, and read on for more on how we’re approaching these epochal changes in cybersecurity at Modal and why we think this program is so important. We’ve been woke to this since the notorious Hugging Face attack . ICYMI: during a training run, one of OpenAI’s frontier models exploited unintended remote code execution in an unauthenticated endpoint deployed by a customer on our platform. But autonomous agent swarms straight out of science fiction aren’t the only, or even the primary, change to the security landscape. The same AI agent tools that are accelerating software’s development are also accelerating its exploitation. Every “script kiddie” just got a friend with an IOI medal who writes code at 10k WPM. Publicly, this shift is visible in the form of high-impact breaches. Privately, we and others have observed a massive increase in “scanner” attacks…"
+    },
+    {
+      "id": "b5a973c0f5f40e97",
+      "source_id": "fireworks",
+      "source_name": "Fireworks AI",
+      "url": "https://fireworks.ai/blog/ultra-fast-now-generally-available/",
+      "title": "DeepSeek V4.1 Flash 1017 Ultra-fast is now generally available on Fireworks",
+      "summary": "DeepSeek V4.1 Flash 1017 Ultra-fast is generally available on Fireworks: over 1,200 tok/s on the same weights, nearly 5x our standard endpoint.",
+      "published_at": "2026-12-02T00:00:00Z",
+      "first_seen": "2026-12-03T16:22:33Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: Why agents need a different kind of fast | The results | Single-shot reasoning on LiveCodeBench | Coding agents on SWE-bench Verified | Faster first tokens | Cache hits on production traffic | What teams are building | How we made it Ultra-fast is out of preview and now generally available on Fireworks for DeepSeek V4.1 Flash 1017. It runs the same model with the same weights, and nothing is distilled, swapped or quantized beyond the precision DeepSeek released. It streams at over 1,200 tok/s, nearly 5x our standard endpoint. On hard competitive programming problems a typical answer takes 12 seconds instead of 56, with no change in quality. Agents don’t send one prompt and wait. They read a repository, call a tool, read the result and call another. Every step resends a long context that’s mostly the same as last time, and every step’s output blocks the next one. So the speed your users feel depends on two things: one is how fast tokens stream, and the other is how quickly the engine picks up a context it has already seen. A model that’s fast on a single prompt can still feel slow in a long loop if it reprocesses the same system prompt and tool definitions on every call. First, we isolated generation speed with no tools in the loop. We gave DeepSeek V4.1 Flash 1017 two attempts at each of 20 hard competitive programming problems from LiveCodeBench. To answer, the model has to think the problem through and write a complete program, which typically comes to about 11k tokens. A typical answer took 56 seconds on standard and 12 seconds on Ultra-fast, and across all 40…"
+    },
     {
       "id": "64e2f71e4f7c6f61",
       "source_id": "lambda",
@@ -6869,21 +7007,6 @@
       "excerpt": "Sections: What a moratorium does | Exposed MW vs. delayed MW | Why Moratoriums Rarely Move the Needle | Case study: NorthPoint’s Campus near Scranton, Pennsylvania | Proliferation across the US in 2026 | Moratorium indicators | More local moratoriums do not necessarily mean more MW at risk | What part of the pipeline is at risk? A datacenter moratorium is a temporary legal pause , from a few months to a year, typically enacted by a local or state government that halts the approval, permitting, and construction of new datacenters. A moratorium is almost always a freeze on accepting new applications rather than a revocation of approvals already granted. Its purpose is to give governments time to catch up with a development cycle that has moved faster than local regulation. Many zoning codes were written before municipalities contemplated 100+ MW facilities with substantial power, water, noise, and land-use… Most of the time, a moratorium also provides elected officials with a relatively low-cost way to respond to local opposition. A temporary pause signals that government is responding to residents without permanently rejecting investment or tax revenue, and it reduces the legal exposure associated with an outright denial. Moratorium-exposed MW is not necessarily the same as moratorium-delayed MW . A project can fall within a moratorium’s jurisdiction without the moratorium necessarily shifting its expected construction date. The magnitude of the moratorium impact depends heavily on where the project is in the development cycle. A project that has just acquired land has…"
     },
     {
-      "id": "4011f2924678b7e4",
-      "source_id": "nvidia",
-      "source_name": "NVIDIA Data Center & Cloud",
-      "url": "https://developer.nvidia.com/blog/dense-vs-moe-models-active-parameters-throughput-and-when-to-choose-each/",
-      "title": "Dense vs. MoE Models: Active Parameters, Throughput, and When to Choose Each",
-      "summary": "How can a 30B-parameter model activate only 3B parameters per token, and still use the capacity of the larger model? Nemotron 3.5 Lightning illustrates the answer: It uses a Mixture-of-Experts (MoE) architecture that selects only a subset of its parameters for each token. There are two dominant model architectures: Dense model and MoE. How a model organizes its parameters matters as much as…",
-      "published_at": "2026-09-15T17:00:11Z",
-      "first_seen": "2026-11-15T07:22:28Z",
-      "label": "infra",
-      "topics": [
-        "inference"
-      ],
-      "excerpt": "Sections: Dense models vs. MoE models | How parameters differ | How MoE routing works | MoE variants | Which is faster: Dense or MoE models? | Key model performance differences | Example comparison | When should you use a dense or MoE model? How can a 30B-parameter model activate only 3B parameters per token, and still use the capacity of the larger model? Nemotron 3.5 Lightning illustrates the answer: It uses a Mixture-of-Experts ( MoE ) architecture that selects only a subset of its parameters for each token . There are two dominant model architectures: Dense model and MoE. How a model organizes its parameters matters as much as how many it has. The right choice affects throughput, memory cost, and serving complexity more than raw parameter count does. Therefore, choosing between them comes down to your deployment constraints. Think of the difference like two engines with the same total displacement. One fires every cylinder on every cycle; the other activates only the cylinders it needs. In simple terms, dense and MoE models differ in how they use their parameters. A dense model activates all its parameters for every token. An MoE model stores multiple expert networks but routes each token through only a selected subset. Dense models typically favor simpler, more predictable deployment, while MoE models can deliver greater capacity and throughput when memory and serving complexity are manageable. In a dense model every parameter participates in every forward pass. All 27B parameters of a 27B model fire for every token, through a single shared feed-forward network (FFN)…"
-    },
-    {
       "id": "af97d326108c765f",
       "source_id": "periodic",
       "source_name": "Periodic Labs",
@@ -7122,22 +7245,6 @@
         "systems"
       ],
       "excerpt": "Sections: The Host-Centric Design | Fast accelerator release, just-in-time allocation | Consolidated I/O | Canonical memory layout | Simple secondary tiers | How Offloading and Reloading Work | Offload path | Reload path Long-context models and multi-turn conversations generate massive KV caches. When accelerator memory (e.g., GPU HBM) fills up, previously computed KV data is evicted. On the next request that needs it, vLLM must recompute it from scratch. Tiered KV cache offloading preserves evicted KV data across host memory, storage, and remote peers. Instead of recomputing, vLLM reloads the data from a lower tier — saving compute, reducing latency, and increasing the effective serving capacity of the cluster. With secondary tiers, KV data also becomes shareable across nodes — enabling horizontal scaling of the cache, warm-starting new instances from shared storage, and transferring KV data between peers for disaggregated serving or load balancing. The framework has been available in vLLM since v0.22 and a detailed usage guide can be found here . The core design principle: all KV data flows through host memory (CPU DRAM) . When offloading, KV data moves from accelerator to host first. From the host, it propagates to secondary tiers — filesystem, object storage, or remote peers. When reloading, the flow reverses: a secondary tier promotes data into host memory, then it is loaded to the accelerator. Copying from accelerator to host is a fast local PCIe transfer. Accelerator memory is freed as soon as this copy completes — before any secondary tier transfer starts. Storage…"
-    },
-    {
-      "id": "e07f2dac9f4abe8d",
-      "source_id": "vllm",
-      "source_name": "vLLM Blog",
-      "url": "https://vllm.ai/blog/2026-09-10-minimax-m3-mi355x",
-      "title": "Following the Bottleneck: Optimizing MiniMax M3 on AMD Instinct MI355X",
-      "summary": "A performance model for LLM serving: inspect local shapes, remove repeated work, verify data movement and dispatch, then follow the queue.",
-      "published_at": "2026-09-10T00:00:00Z",
-      "first_seen": "2026-11-15T07:22:28Z",
-      "label": "infra",
-      "topics": [
-        "inference",
-        "hardware"
-      ],
-      "excerpt": "Sections: Results in one minute | One decode step, five questions | 1. What shape reached this rank? | 2. What work repeats? | 3. Which bytes move? | 4. Did the fast path run—and was it correct? | EAGLE3 adds a second decode loop | 5. Which queue grows? The MiniMax M3 day-0 post described the first working vLLM implementation: MiniMax Sparse Attention (MSA), multimodal inputs, reasoning and tool outputs, MXFP8 weights, and EAGLE3 on AMD Instinct MI355X. This follow-up is about what happened after the model ran. The useful result is not only a higher throughput number. It is a way to decide what to optimize next when the bottleneck keeps moving. Public results from the SemiAnalysis InferenceX benchmark show what MiniMax-M3 now delivers on AMD Instinct MI355X: Figure 1. Standard decoding at 8K input and 1K output. Compare points within a row. MXFP8 stays on TP4/EP1; the last MXFP4 point moves from TP4 to TP2, so it shows higher deployment density, not a fixed-topology speedup. Each checkpoint is cumulative and can bundle several changes. The sections below use isolated PR measurements to explain individual optimizations. The optimization work followed a familiar workflow: estimate the dominant costs, measure them, batch repeated work, precompute invariants, and move up the stack when leaf profiles flatten. MiniMax M3 has 60 decoder layers; 57 use sparse MoE and sparse attention. For a 1K-token response, a small per-layer cost can appear tens of thousands of times in one request. That makes five questions useful: Figure 2. The top lane follows one sparse decoder layer in…"
     },
     {
       "id": "e8d3e3f621452e91",
@@ -8188,21 +8295,6 @@
         "agents"
       ],
       "excerpt": "Sections: Why agentic RL is inference-bound | The abstraction: disaggregated jobs you scale independently | Scaling the engines instead of the trainer | Run it | What could be improved even further A step of an agentic RL run spends far longer generating rollouts than it spends training on them. So for most of every step, the training GPUs sit idle while generation requests back up on a single inference engine. This isn’t specific to one setup: across recent large-scale RL systems, rollout generation is routinely the single largest wall-clock component of a step ( a growing pile of systems papers all land here). So adding trainer GPUs won’t help, because the trainer already finishes early and then waits. If the bottleneck is inference, that’s the thing to scale, independently of the trainer. This post walks through doing exactly that with slime , an RL post-training framework, on SkyPilot Job Groups . We train a Qwen3-14B coding agent on real bug-fixing tasks and scale the inference fleet from one SGLang engine to three. Async step time falls by almost 50%, from 1200s to 661s, and the trainer config never changes across the whole sweep. A year or two ago, RL post-training mostly meant RLHF on preference pairs. Now a lot of it is verifiable rewards on coding tasks: hand the model a bug, let it produce a fix, and score that fix automatically. Meta’s SWE-RL did this in a single shot, rewarding a patch by its textual similarity to the human fix. The newer work is more agentic: the model acts over many turns, and the reward is a test suite that passes or fails. Last year…"
-    },
-    {
-      "id": "bfc2246777fa544c",
-      "source_id": "lmsys",
-      "source_name": "LMSYS / SGLang",
-      "url": "https://www.lmsys.org/blog/2026-08-04-specforge-v0-3",
-      "title": "SpecForge v0.3.0: a Unified Disaggregated and Colocated Speculative Decoding Stack, and New Open SpecBundle Draft Models",
-      "summary": "When we first released SpecForge, a training job owned both the frozen target model and the draft model being optimized. This made EAGLE3 draft-model training practical and directly compatible with SGLang, but it also tied two very different workloads to the same process lifecycle and resource topology.",
-      "published_at": "2026-08-04T00:00:00Z",
-      "first_seen": "2026-11-15T07:22:28Z",
-      "label": "infra",
-      "topics": [
-        "inference"
-      ],
-      "excerpt": "Sections: What’s New | From a Coupled Trainer to a Training Pipeline | One Boundary, Three Contracts | 1. The capture contract | 2. The delivery contract | 3. The lifecycle contract | What This Separation Unlocks | Independent inference and training pools When we first released SpecForge , a training job owned both the frozen target model and the draft model being optimized. This made EAGLE3 draft-model training practical and directly compatible with SGLang, but it also tied two very different workloads to the same process lifecycle and resource topology. Today, we are introducing a major update to SpecForge. The new runtime separates target-model inference from draft-model training, supports a broader family of speculative decoding algorithms, and unifies online, offline, and disaggregated workflows behind one typed training entry point. Alongside the release, we are publishing more draft models, covering different speculative decoding methods and different target models. This release also ships a training-serving consistency gate that verifies capture, training, export, and SGLang serving agree on a controlled example — a fast correctness check before investing in a full training run. Online draft-model training contains two distinct workloads: In the previous colocated design, both sides shared one lifecycle and one fixed resource layout. This created three practical limitations: The key observation is simple: trainers do not need to own the target model . They only need the token sequences, masks, and target features required by the selected training objective. Making…"
     },
     {
       "id": "b88415fb2c524b8b",
@@ -9880,19 +9972,6 @@
         "training"
       ],
       "excerpt": "Sections: What a typical online RL pipeline looks like | Why GRPO made this worse | Where Slurm’s model breaks down | How every major framework works around it | OpenRLHF | veRL | NeMo RL | TRL Open the Slurm launch script for OpenRLHF . It parses node IPs from scontrol show hostnames , hardcodes service addresses, and bootstraps a Ray cluster by hand. Now open the one for veRL . Same thing. NeMo RL ? Same thing again. Three unrelated frameworks, three sets of nearly identical glue code, all papering over Slurm’s lack of multi-service orchestration. Slurm is a batch scheduler. Online RL - GRPO, PPO, multi-step RLHF - is not a batch job. Writing better launch scripts doesn’t change that. A GRPO or PPO training loop isn’t one program. It’s four or five separate processes that need to coordinate on every iteration. The policy/actor model is where gradient updates happen - you need H100s or B200s with NVLink and InfiniBand here. The rollout engine (usually vLLM or SGLang ) generates completions from the current policy; it’s memory-bandwidth-bound, not compute-bound, so cheaper GPUs work. Then there’s the reward model (or a verifiable reward function) and a reference model for KL divergence penalties - both inference-only, each needing its own GPU allocation. Finally, data processing (tokenization, advantage computation, replay buffers) runs on CPU. These aren’t independent jobs. The rollout engine produces completions, the reward model scores them, advantages get computed, the policy takes a gradient step, and then the updated weights have to ship back to the inference engine…"
-    },
-    {
-      "id": "de47a668b474729e",
-      "source_id": "modal",
-      "source_name": "Modal Blog",
-      "url": "https://modal.com/blog/modal-series-c",
-      "title": "Modal's Series C: Raising $355M at a $4.65B valuation",
-      "summary": "We've raised $355M at a $4.65B valuation to continue building the production cloud for AI.",
-      "published_at": "2026-05-21T00:00:00Z",
-      "first_seen": "2026-11-15T07:22:28Z",
-      "label": "drop",
-      "topics": [],
-      "excerpt": "Sections: A new infrastructure layer for the AI era | Frontier APIs to model ownership | Agents need better execution environments | The shape of AI keeps expanding | What we’re building next We’ve raised $355 million after growing fivefold since September , surpassing $300 million in annualized revenue. Our valuation is $4.65B post-money in a round led by General Catalyst and Redpoint, with Menlo, Bain Capital Ventures, and Accel joining as new investors. All our existing major investors participated as well, doubling down on their conviction in Modal. We started Modal because the cloud built for traditional web applications was never going to fit AI workloads. This was clear to us before the GenAI revolution and it becomes even more true as models and techniques advance. Modal is a cloud built for AI. Not a single-purpose GPU cloud, but a platform with the right primitives for developers to build a very wide range of applications. Today, this looks like low-latency elastic inference, dynamic agent runtimes, reinforcement learning, batch jobs at massive scale, and much more. From digital-natives like DoorDash to AI-native companies like Reducto, the teams pulling ahead are taking ownership of their models. They're fine-tuning with their own data, running RL, and tuning inference for their own latency, throughput, and cost needs. Open-weight models from DeepSeek, Qwen and others have reached production quality, and inference engines like vLLM and SGLang have matured alongside them. For the first time, the full stack to own and serve your models is there, without…"
     },
     {
       "id": "1ddd9ff3300be1b2",
