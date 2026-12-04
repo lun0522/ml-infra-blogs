@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T16:22:33Z",
-  "last_new_count": 19,
+  "generated_at": "2026-12-04T21:53:00Z",
+  "last_new_count": 21,
   "sources": [
     {
       "id": "vllm",
@@ -13,7 +13,7 @@
       "fetched_count": 50,
       "new_count": 1,
       "total_count": 50,
-      "last_checked": "2026-12-03T16:22:33Z"
+      "last_checked": "2026-12-04T21:53:00Z"
     },
     {
       "id": "lmsys",
@@ -24,9 +24,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 1,
+      "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-03T16:22:33Z"
+      "last_checked": "2026-12-04T21:53:00Z"
     },
     {
       "id": "modal",
@@ -39,7 +39,7 @@
       "fetched_count": 50,
       "new_count": 1,
       "total_count": 50,
-      "last_checked": "2026-12-03T16:22:33Z"
+      "last_checked": "2026-12-04T21:53:00Z"
     },
     {
       "id": "baseten",
@@ -50,9 +50,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 11,
-      "new_count": 1,
+      "new_count": 0,
       "total_count": 21,
-      "last_checked": "2026-12-03T16:22:33Z"
+      "last_checked": "2026-12-04T21:53:00Z"
     },
     {
       "id": "fireworks",
@@ -64,8 +64,8 @@
       "error": null,
       "fetched_count": 16,
       "new_count": 1,
-      "total_count": 20,
-      "last_checked": "2026-12-03T16:22:33Z"
+      "total_count": 21,
+      "last_checked": "2026-12-04T21:53:00Z"
     },
     {
       "id": "together",
@@ -78,7 +78,7 @@
       "fetched_count": 50,
       "new_count": 9,
       "total_count": 50,
-      "last_checked": "2026-12-03T16:22:33Z"
+      "last_checked": "2026-12-04T21:53:00Z"
     },
     {
       "id": "anyscale",
@@ -91,7 +91,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-03T16:22:33Z"
+      "last_checked": "2026-12-04T21:53:00Z"
     },
     {
       "id": "skypilot",
@@ -104,7 +104,7 @@
       "fetched_count": 12,
       "new_count": 0,
       "total_count": 12,
-      "last_checked": "2026-12-03T16:22:33Z"
+      "last_checked": "2026-12-04T21:53:00Z"
     },
     {
       "id": "crusoe",
@@ -115,9 +115,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 12,
-      "new_count": 1,
+      "new_count": 0,
       "total_count": 19,
-      "last_checked": "2026-12-03T16:22:33Z"
+      "last_checked": "2026-12-04T21:53:00Z"
     },
     {
       "id": "pytorch",
@@ -128,9 +128,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 10,
-      "new_count": 1,
-      "total_count": 18,
-      "last_checked": "2026-12-03T16:22:33Z"
+      "new_count": 3,
+      "total_count": 21,
+      "last_checked": "2026-12-04T21:53:00Z"
     },
     {
       "id": "nvidia",
@@ -141,9 +141,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 1,
+      "new_count": 3,
       "total_count": 50,
-      "last_checked": "2026-12-03T16:22:33Z"
+      "last_checked": "2026-12-04T21:53:00Z"
     },
     {
       "id": "modular",
@@ -156,7 +156,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-03T16:22:33Z"
+      "last_checked": "2026-12-04T21:53:00Z"
     },
     {
       "id": "timdettmers",
@@ -169,7 +169,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 10,
-      "last_checked": "2026-12-03T16:22:33Z"
+      "last_checked": "2026-12-04T21:53:00Z"
     },
     {
       "id": "thinkingmachines-blog",
@@ -182,7 +182,7 @@
       "fetched_count": 8,
       "new_count": 0,
       "total_count": 8,
-      "last_checked": "2026-12-03T16:22:33Z"
+      "last_checked": "2026-12-04T21:53:00Z"
     },
     {
       "id": "humansand",
@@ -195,7 +195,7 @@
       "fetched_count": 3,
       "new_count": 0,
       "total_count": 3,
-      "last_checked": "2026-12-03T16:22:33Z"
+      "last_checked": "2026-12-04T21:53:00Z"
     },
     {
       "id": "anthropic-eng",
@@ -208,7 +208,7 @@
       "fetched_count": 24,
       "new_count": 0,
       "total_count": 25,
-      "last_checked": "2026-12-03T16:22:33Z"
+      "last_checked": "2026-12-04T21:53:00Z"
     },
     {
       "id": "lilianweng",
@@ -221,7 +221,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-03T16:22:33Z"
+      "last_checked": "2026-12-04T21:53:00Z"
     },
     {
       "id": "aleksagordic",
@@ -234,7 +234,7 @@
       "fetched_count": 15,
       "new_count": 0,
       "total_count": 15,
-      "last_checked": "2026-12-03T16:22:33Z"
+      "last_checked": "2026-12-04T21:53:00Z"
     },
     {
       "id": "semianalysis",
@@ -245,9 +245,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 20,
-      "new_count": 0,
-      "total_count": 23,
-      "last_checked": "2026-12-03T16:22:33Z"
+      "new_count": 1,
+      "total_count": 24,
+      "last_checked": "2026-12-04T21:53:00Z"
     },
     {
       "id": "cloudflare",
@@ -258,9 +258,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 20,
-      "new_count": 2,
+      "new_count": 0,
       "total_count": 31,
-      "last_checked": "2026-12-03T16:22:33Z"
+      "last_checked": "2026-12-04T21:53:00Z"
     },
     {
       "id": "netpreme",
@@ -273,7 +273,7 @@
       "fetched_count": 5,
       "new_count": 0,
       "total_count": 5,
-      "last_checked": "2026-12-03T16:22:33Z"
+      "last_checked": "2026-12-04T21:53:00Z"
     },
     {
       "id": "periodic",
@@ -286,7 +286,7 @@
       "fetched_count": 4,
       "new_count": 0,
       "total_count": 4,
-      "last_checked": "2026-12-03T16:22:33Z"
+      "last_checked": "2026-12-04T21:53:00Z"
     },
     {
       "id": "flashinfer",
@@ -299,7 +299,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 10,
-      "last_checked": "2026-12-03T16:22:33Z"
+      "last_checked": "2026-12-04T21:53:00Z"
     },
     {
       "id": "primeintellect",
@@ -312,7 +312,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-03T16:22:33Z"
+      "last_checked": "2026-12-04T21:53:00Z"
     },
     {
       "id": "openai-eng",
@@ -325,7 +325,7 @@
       "fetched_count": 25,
       "new_count": 0,
       "total_count": 25,
-      "last_checked": "2026-12-03T16:22:33Z"
+      "last_checked": "2026-12-04T21:53:00Z"
     },
     {
       "id": "gimlet",
@@ -338,7 +338,7 @@
       "fetched_count": 17,
       "new_count": 0,
       "total_count": 17,
-      "last_checked": "2026-12-03T16:22:33Z"
+      "last_checked": "2026-12-04T21:53:00Z"
     },
     {
       "id": "cerebras",
@@ -351,7 +351,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-03T16:22:33Z"
+      "last_checked": "2026-12-04T21:53:00Z"
     },
     {
       "id": "turbopuffer",
@@ -364,7 +364,7 @@
       "fetched_count": 17,
       "new_count": 0,
       "total_count": 17,
-      "last_checked": "2026-12-03T16:22:33Z"
+      "last_checked": "2026-12-04T21:53:00Z"
     },
     {
       "id": "friendli",
@@ -377,7 +377,7 @@
       "fetched_count": 13,
       "new_count": 0,
       "total_count": 13,
-      "last_checked": "2026-12-03T16:22:33Z"
+      "last_checked": "2026-12-04T21:53:00Z"
     },
     {
       "id": "fal",
@@ -390,7 +390,7 @@
       "fetched_count": 15,
       "new_count": 0,
       "total_count": 15,
-      "last_checked": "2026-12-03T16:22:33Z"
+      "last_checked": "2026-12-04T21:53:00Z"
     },
     {
       "id": "nebius",
@@ -401,9 +401,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 12,
-      "new_count": 0,
-      "total_count": 19,
-      "last_checked": "2026-12-03T16:22:33Z"
+      "new_count": 1,
+      "total_count": 20,
+      "last_checked": "2026-12-04T21:53:00Z"
     },
     {
       "id": "lambda",
@@ -414,9 +414,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 10,
-      "new_count": 0,
-      "total_count": 12,
-      "last_checked": "2026-12-03T16:22:33Z"
+      "new_count": 1,
+      "total_count": 13,
+      "last_checked": "2026-12-04T21:53:00Z"
     },
     {
       "id": "e2b",
@@ -429,10 +429,158 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-03T16:22:33Z"
+      "last_checked": "2026-12-04T21:53:00Z"
     }
   ],
   "posts": [
+    {
+      "id": "a7a57e128edf6834",
+      "source_id": "nvidia",
+      "source_name": "NVIDIA Data Center & Cloud",
+      "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+      "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+      "summary": "When a new open model is released, inference teams need to get it into production quickly and efficiently. That means selecting a compatible checkpoint, precision, and inference engine, then tuning the key-value (KV) cache, batch sizes, NVIDIA CUDA graphs, kernels, and speculative decoding to meet latency and throughput targets on each GPU. Tuning each model can take weeks…",
+      "published_at": "2026-12-04T17:49:23Z",
+      "first_seen": "2026-12-04T21:53:00Z",
+      "label": "infra",
+      "topics": [
+        "inference",
+        "hardware"
+      ],
+      "excerpt": "Sections: Benchmarking methodology for NIM optimization | Benchmark results across NVIDIA Blackwell and NVIDIA Hopper | How NIM tuning gains vary by model and GPU | Lessons learned from optimizing open models for inference | How is NIM performance optimized? | Optimizing a broad portfolio of open models | Optimizing open model runtimes across the ecosystem | Get started with NVIDIA NIM microservices When a new open model is released, inference teams need to get it into production quickly and efficiently. That means selecting a compatible checkpoint, precision, and inference engine, then tuning the key-value (KV) cache, batch sizes, NVIDIA CUDA graphs, kernels, and speculative decoding to meet latency and throughput targets on each GPU. Tuning each model can take weeks, and framework upgrades may require teams to repeat performance validation. The automated tuning is limited to runtime optimization while holding model weights, checkpoint, precision, GPU type and count, and context length… NVIDIA NIM provides tuned serving configurations for open models , developed using an agentic, measurement-gated workflow and validated against default engine configurations and existing NIM profiles. On production-style traffic, NVIDIA NIM microservices optimized with agentic tuning delivered up to 2x the output-token throughput per GPU of the same model running on its default open-source engine. This post covers the benchmark methodology, optimization workflow, tuning techniques, and results on NVIDIA Blackwell and NVIDIA Hopper GPUs. A typical deployment starts with a new open model…"
+    },
+    {
+      "id": "c455afad96af35bc",
+      "source_id": "pytorch",
+      "source_name": "PyTorch Blog",
+      "url": "https://pytorch.org/blog/building-the-open-intelligence-layer-quarterly-progress-across-pytorch-foundation-projects/",
+      "title": "Building the Open Intelligence Layer: Quarterly Progress Across PyTorch Foundation Projects",
+      "summary": "TL;DR Open source artificial intelligence advances most reliably when developers, researchers, and systems architects collaborate openly on shared infrastructure. Over the past year, the PyTorch Foundation has evolved into a... The post Building the Open Intelligence Layer: Quarterly Progress Across PyTorch Foundation Projects appeared first on PyTorch .",
+      "published_at": "2026-12-04T16:45:45Z",
+      "first_seen": "2026-12-04T21:53:00Z",
+      "label": "infra",
+      "topics": [
+        "hardware"
+      ],
+      "excerpt": "Sections: TL;DR | Faster Cadence and Broadened Hardware Support | Modernized Engine and Day-0 Model Delivery | Advanced Offloading and Hardware Diversity | The Workload Runtime for the Frontier | Megakernels Across Heterogeneous Silicon | Faster Model Loading on GPUs | Join the PyTorch Community and Build With Us Open source artificial intelligence advances most reliably when developers, researchers, and systems architects collaborate openly on shared infrastructure. Over the past year, the PyTorch Foundation has evolved into a multi-project home supporting key open source projects that developers use for training, optimizing, serving, and running models on any chip in any cloud for any agent, including PyTorch, vLLM, DeepSpeed, Ray, Helion, and Safetensors. The third quarter marked a period of engineering velocity across this ecosystem, delivering foundational upgrades that streamline how teams train, optimize and serve models in real-world production environments. These quarterly achievements represent far more than routine software releases; together, they solve the critical friction points of modern AI systems. In this update, project maintainers share key engineering milestones and runtime improvements shipped across our hosted ecosystem during the past quarter. The core PyTorch project increased development momentum in Q3 by shipping three releases, culminating in PyTorch 2.15 . This release brings substantial performance and stability gains across both torch.compile and the distributed execution stack. Alongside runtime enhancements, the contributor community…"
+    },
+    {
+      "id": "0712a927f50d32ba",
+      "source_id": "nvidia",
+      "source_name": "NVIDIA Data Center & Cloud",
+      "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
+      "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+      "summary": "In LLM training, Model FLOPs Utilization (MFU) and Hardware FLOPs Utilization (HFU) are key measures of ML training efficiency. But how do we measure them at...",
+      "published_at": "2026-12-04T16:00:00Z",
+      "first_seen": "2026-12-04T21:53:00Z",
+      "label": "infra",
+      "topics": [
+        "hardware",
+        "inference"
+      ],
+      "excerpt": "Sections: MFU and HFU | Why MFU and HFU are difficult to measure | Tensor Flop Utilization | Collecting TFU at scale | Tensor Flop Utilization in practice | TFU by job type across a fleet | Interpreting utilization metrics | Bring TFU into your fleet monitoring In LLM training, Model FLOPs Utilization (MFU) and Hardware FLOPs Utilization (HFU) are key measures of ML training efficiency. But how do we measure them at scale? This post introduces Tensor Flop Utilization (TFU), a proxy for MFU that comes from GPU telemetry instead of a FLOPs formula, so it can be collected across large fleets of NVIDIA GPUs. For the full method and validation results, see our paper, Instant GPU Efficiency Visibility at Fleet Scale . Model FLOPs Utilization (MFU) was introduced by Google in the PaLM paper as the ratio of observed throughput, in tokens per second, to the theoretical maximum throughput of a system running at peak FLOP/s. The maximum counts only the operations required for the forward and backward passes, not rematerialization (recomputing activations to save memory). Put simply, MFU asks: “Of the maximum tokens per second my model could theoretically produce on this hardware, what fraction is it actually producing?” Theoretical maximum tokens per second isn’t published anywhere, but an accelerator’s peak FLOP/s is. Dividing the peak FLOP/s of all the GPUs in a job by the FLOPs needed to train on one token gives the maximum token throughput, which turns MFU into a ratio of FLOP/s: PaLM proposed MFU as an alternative to what it called Hardware FLOPs Utilization (HFU), the measure…"
+    },
+    {
+      "id": "df2854059fc7b831",
+      "source_id": "semianalysis",
+      "source_name": "SemiAnalysis",
+      "url": "https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna",
+      "title": "The Everything Store Now Sells Annapurna Silicon",
+      "summary": "Amazon continues to build impressive momentum in its internal hardware and silicon portfolio. We first noted this in our Trainium2 deep dive, where we said that Amazon is “on a path to eventually providing a competitive custom silicon in training and inference on the chip, system, and the software compiler/frameworks level”.",
+      "published_at": "2026-12-04T04:01:50Z",
+      "first_seen": "2026-12-04T21:53:00Z",
+      "label": "infra",
+      "topics": [
+        "hardware"
+      ],
+      "excerpt": "Sections: Amazon Ergo | Trainium3SR | Trainium3SR Decode | Trainium3SR System | EFA | The DRAM pool | Trn3SR’s Decode Pipeline | Trainium3SR vs Groq 3 LPX and Cerebras Amazon continues to build impressive momentum in its internal hardware and silicon portfolio. We first noted this in our Trainium2 deep dive, where we said that Amazon is “on a path to eventually providing a competitive custom silicon in training and inference on the chip, system, and the software compiler/frameworks level”. A year later, Amazon was well on its way along this trajectory, with us calling Trainium3 the Amazon Basics TPU. Now on the heels of this year’s Re:Invent, Amazon has finally proven itself. Trainium3 is now on InferenceX and is demonstrating superior performance per dollar versus GB300. Meanwhile, the results of our micro-benchmarking validate Annapurna’s design philosophy behind the Trainium microarchitecture: a chip built from the ground up for ML workloads. This comes at an important time for Amazon and the Annapurna group that is behind all the silicon. Amazon is pushing to sell its silicon externally on a merchant basis, not limiting it to renting the chips out via AWS. This was first confirmed in Amazon’s Q3 2026 earnings call where CEO Andy Jassy said sales of Trainium3 externally will happen next year. This all stems from Amazon’s reorg in December 2025 where Annapurna, Amazon’s internal silicon group, was placed under a separate organization led by Peter DeSantis. This organization reports directly to Amazon CEO Andy Jassy, rather than AWS… In this article we will go through the…"
+    },
+    {
+      "id": "d0f526d5d39a0be9",
+      "source_id": "vllm",
+      "source_name": "vLLM Blog",
+      "url": "https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b",
+      "title": "Qwen4-35B-A3B on vLLM: Day-0 Support",
+      "summary": "vLLM supports Qwen4-35B-A3B from day 0: hybrid Gated DeltaNet and Qwen Sparse Attention, an NVFP4 KV cache, N-gram embeddings in host memory and MTP, at 514 tokens/s for a single request on one B300.",
+      "published_at": "2026-12-04T00:00:00Z",
+      "first_seen": "2026-12-04T21:53:00Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: TL;DR | Model Architecture | Serving Qwen4 in vLLM | Small Model, Exposed Overhead | Zero-Mismatch RL | Usage Qwen released Qwen4-35B-A3B today, the first open model of the Qwen4 series, and vLLM supports it on day 0 on NVIDIA Blackwell and Hopper, AMD MI350X and MI355X, and Alibaba T-Head Zhenwu PPUs. It is a multimodal MoE with 35B total and 3B active parameters, plus 20B of N-gram embeddings and a 2B MTP module, with a native 1M-token context. On one B300, the FP8 checkpoint generates 514 tokens/s for a single request on SPEED-Bench prompts with the recommended sampling settings. We provide Docker images with Qwen4 support: vllm/vllm-openai:qwen4 for NVIDIA and vllm/vllm-openai-rocm:qwen4 for AMD. On NVIDIA: On AMD MI350X and MI355X, this command serves the BF16 checkpoint with AITER kernels and uses --quantization mxfp4 to quantize the routed experts to MXFP4 at load: The FP8 checkpoint has a 39.7 GB model and a 20.5 GB N-gram table; the BF16 checkpoint has 72.7 GB and 41 GB. Commands for other hardware are in the recipe . Qwen4-35B-A3B uses the architecture of Qwen3.8-Flash-Next , which vLLM has supported since August ( #53896 ). Figure 1. Qwen4-35B-A3B. Left: the whole model. Right: one of its 10 blocks. Three linear layers, then one sparse layer. The 40 layers form 10 blocks of three Gated DeltaNet layers and one QSA layer, each followed by an MoE with 256 routed experts (top-8) plus 1 shared expert. Gated DeltaNet compresses the context into a fixed-size state, so only the QSA layers need a KV cache. Qwen Sparse Attention. An indexer (4 query heads, 1 key…"
+    },
+    {
+      "id": "e25bc8552d33eaca",
+      "source_id": "nebius",
+      "source_name": "Nebius",
+      "url": "https://nebius.com/blog/posts/mone-expert-pruning-vllm",
+      "title": "More KV cache, fewer expert weights: MoNE expert pruning in vLLM",
+      "summary": "MoNE replaces selected expert networks with small stored vectors. Explore the vLLM integration and Nebius experiments with GLM-5.2-NVFP4 on B300, including memory savings, AgentX throughput and calibration tradeoffs.",
+      "published_at": "2026-12-04T00:00:00Z",
+      "first_seen": "2026-12-04T21:53:00Z",
+      "label": "infra",
+      "topics": [
+        "inference",
+        "hardware"
+      ],
+      "excerpt": "Sections: A token uses a few experts. Memory holds them all. A token uses a few experts. Memory holds them… | Replace an expert’s MLP, keep its route Replace an expert’s MLP, keep its route | The vLLM contribution The vLLM contribution | What the freed memory buys on B300 What the freed memory buys on B300 | Calibration changes the quality tradeoff Calibration changes the quality tradeoff | What to test on your workload What to test on your workload | Contributors and credits | Explore Nebius Token Factory Long prompts can leave a serving system short of memory before it runs short of compute. Mixture-of-Experts models make that tradeoff especially visible: each token uses only a few experts, but the server still has to store all their weights. Nebius Applied AI contributed support for Mixture of Novices and Experts , or MoNE, to vLLM. MoNE replaces selected expert networks with small, constant vectors while preserving the router’s choices. The aim is to free weight memory for the KV cache, which holds the context of requests in flight. This article explains the integration and our separate GLM-5.2-NVFP4 experiments. The serving results use NVIDIA HGX B300. In a transformer model, attention mixes information across tokens, while an MLP processes each token. An MoE layer replaces one MLP with a collection of expert MLPs and a router. For each token, the router scores the experts, selects a subset and combines their outputs using the routing weights. Different tokens can select different experts. GLM-5.2 selects eight of 256 routed experts in each MoE layer, so each token…"
+    },
+    {
+      "id": "4b7e03e0b7a94f8d",
+      "source_id": "pytorch",
+      "source_name": "PyTorch Blog",
+      "url": "https://pytorch.org/blog/from-models-to-moments-what-developers-built-during-executorch-hackathon/",
+      "title": "From Models to Moments: What Developers Built During ExecuTorch Hackathon",
+      "summary": "TL;DR What happens when you put open source AI, powerful edge hardware, and a room full of highly motivated developers together for 48 hours? At the ExecuTorch Hackathon at Founder’s... The post From Models to Moments: What Developers Built During ExecuTorch Hackathon appeared first on PyTorch .",
+      "published_at": "2026-12-03T19:00:02Z",
+      "first_seen": "2026-12-04T21:53:00Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: One Framework, Three Form Factors | A Partnership Built for On-Device AI | The Robot Dog That Stole the Show | Meet the Winning Teams | Compute Track: MotionVitals AI | Mobile + XR Track: Second-Ear | IoT Track: Venturo Home Mobility | What Developers Discovered What happens when you put open source AI, powerful edge hardware, and a room full of highly motivated developers together for 48 hours? At the ExecuTorch Hackathon at Founder’s Inc. in San Francisco, the answer included an AI scam judge, a clinical mobility measurement tool, an offline smart-home controller in addition to a robot dog leading a group workout. Held October 17–18, the ExecuTorch Hackathon converged around a shared goal: helping developers build AI experiences that run efficiently, privately, and locally on real devices. The October event built on the momentum of the June ExecuTorch Hackathon , where developers built real-time AI applications on Snapdragon-powered mobile devices. This time, the challenge expanded across Compute, Mobile and XR, and IoT taking the same on-device AI story into more form factors and everyday experiences. This hackathon introduced three new hardware tracks: Compute , Mobile + XR , and IoT . Across the three tracks, there were 199 registrations overall : 75 for IoT , 86 for Compute , and 38 for Mobile + XR . ExecuTorch lets developers optimize and deploy PyTorch models across compute platforms, smartphones, XR headsets, and embedded systems. The tracks demonstrated this portability on Qualcomm-powered devices, with local execution supporting responsive…"
+    },
+    {
+      "id": "590645cd824eb16c",
+      "source_id": "lambda",
+      "source_name": "Lambda",
+      "url": "https://lambda.com/blog/real-time-market-surveillance-with-nvidia-nims-fsi",
+      "title": "Market surveillance on Lambda using NVIDIA NIM",
+      "summary": "Financial markets generate millions of order events per day. Hidden inside that stream are manipulation patterns (spoofing, layering, quote stuffing) that cost market participants money and expose firms to regulatory risk. Catching them fast is the hard part. Spoofing patterns that aren't flagged within seconds of occurring are too late to act on. Processing millions of order events fast enough to matter is a GPU…",
+      "published_at": "2026-12-03T19:00:00Z",
+      "first_seen": "2026-12-04T21:53:00Z",
+      "label": "infra",
+      "topics": [
+        "systems"
+      ],
+      "excerpt": "Sections: The dataset: LOBSTER real NASDAQ market data | The pipeline | Step 1: GPU-accelerated feature engineering with RAPIDS | Step 2: Rule-based labels | Step 3: Supervised detection (cuML Random Forest) | Step 4: Unsupervised detection (Kumo Anomaly NIM) | Results for two surveillance modes: | 2k window (real-time mode) Financial markets generate millions of order events per day. Hidden inside that stream are manipulation patterns (spoofing, layering, quote stuffing) that cost market participants money and expose firms to regulatory risk. Catching them fast is the hard part. Spoofing patterns that aren't flagged within seconds of occurring are too late to act on. Processing millions of order events fast enough to matter is a GPU problem. In this post, we'll walk through an end-to-end market surveillance pipeline we built on Lambda NVIDIA H100 Tensor Core GPU and NVIDIA Blackwell GPU instances using NVIDIA NIM . The pipeline detects anomalies in real NASDAQ Limit Order Book (LOB) data using two complementary approaches: a supervised cuML Random Forest and the unsupervised NVIDIA Kumo Anomaly (formerly NV-Tesseract AD-Diffusion), and automatically generates formal compliance alerts via NVIDIA Nemotron ™-3-Super-120B. On Blackwell, we also showcase Nemotron-3-Ultra-550B, a 550B-parameter model that runs on 2x Blackwell GPUs in… We used LOBSTER market data: reconstructed Level 2 order book snapshots for AAPL, AMZN, and MSFT from a single trading day (June 21, 2012), taken from LOBSTER’s free public sample dataset. LOBSTER is useful for anomaly detection because it labels…"
+    },
+    {
+      "id": "3fb704e1c445e0e3",
+      "source_id": "nvidia",
+      "source_name": "NVIDIA Data Center & Cloud",
+      "url": "https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/",
+      "title": "How to Validate an AI Factory Software Stack Ahead of Hardware Delivery",
+      "summary": "Test the GPU stack without GPU hardware using NVIDIA Mokka, then run it on the NVIDIA DSX Air simulation platform. AI factories bring together some of the most...",
+      "published_at": "2026-12-03T17:56:44Z",
+      "first_seen": "2026-12-04T21:53:00Z",
+      "label": "infra",
+      "topics": [
+        "hardware",
+        "systems"
+      ],
+      "excerpt": "Sections: What is NVIDIA Mokka? | How Mokka simulates a GPU node | Running Mokka on NVIDIA DSX Air | Example use cases for running Mokka on DSX Air | How to get started with NVIDIA Mokka | Step 1: Install Mokka on a local cluster | Step 2: Check the simulated GPUs | Step 3: Inject a failure Test the GPU stack without GPU hardware using NVIDIA Mokka, then run it on the NVIDIA DSX Air simulation platform. AI factories bring together some of the most advanced infrastructure in the data center, but integrating every layer remains challenging. Before clusters can be put into operation, the platform teams need to validate that the GPUs are not just brought up but are ready to run the workloads. This process involves answering questions such as: These are questions operations teams usually need to answer on real hardware, after it has arrived. NVIDIA Mokka is an open source project that simulates NVIDIA GPU infrastructure on CPU nodes in Kubernetes. With Mokka running on the NVIDIA DSX Air platform, teams can answer these questions before production deployment. They can simulate the AI factory before delivery, rehearsing bring-up, validating configurations, and testing failure handling. This post walks through how to use NVIDIA Mokka to test the Kubernetes GPU stack without GPU hardware, and how to run it in an NVIDIA DSX Air simulation. If you build or operate software that discovers, schedules on, or monitors GPUs, such as a device plugin, a DRA driver, a health monitor, or a remediation controller, you can run it against simulated GPUs in CI or in a shared lab. The post covers…"
+    },
+    {
+      "id": "82f10441dbf5b067",
+      "source_id": "pytorch",
+      "source_name": "PyTorch Blog",
+      "url": "https://pytorch.org/blog/pytorch-foundation-projects-featured-in-the-cloud-native-ai-stack-at-kubecon-cloudnativecon-north-america-2026/",
+      "title": "PyTorch Foundation Projects Featured in the Cloud Native AI Stack at KubeCon + CloudNativeCon North America 2026",
+      "summary": "TL;DR At KubeCon + CloudNativeCon North America 2026 in Salt Lake City, PyTorch Foundation projects showed up on the keynote stage again and again: PyTorch and DeepSpeed in Kubeflow’s graduation,... The post PyTorch Foundation Projects Featured in the Cloud Native AI Stack at KubeCon + CloudNativeCon North America 2026 appeared first on PyTorch .",
+      "published_at": "2026-12-03T17:00:20Z",
+      "first_seen": "2026-12-04T21:53:00Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: TL;DR | Kubeflow graduates from the CNCF, built together with PyTorch | Ray and Kubernetes come together through KubeRay | vLLM and production lessons | Supporting open source across foundations | Open results compound At KubeCon + CloudNativeCon North America 2026 in Salt Lake City, PyTorch Foundation projects showed up on the keynote stage again and again: PyTorch and DeepSpeed in Kubeflow’s graduation, Ray through KubeRay’s move into the CNCF, and vLLM alongside llm-d as production inference and multi-agent workloads scaled on Kubernetes. Open source AI is now running on open cloud native infrastructure, and the two communities are building it together. This year’s KubeCon opened with a striking number: inference traffic across the industry has grown 4x in the last eight months and agents now make up more than 70% of all inference traffic. As CNCF Executive Director, Jonathan Bryce, put it, “inference didn’t just stay a cloud-native opportunity, it’s now truly a cloud-native production workload.” That shift put the PyTorch Foundation’s community front and center. Training, reinforcement learning (RL), inference and agents all depend on projects hosted by the PyTorch Foundation, and all of them run on Kubernetes. Here is what that looked like… The Kubeflow community announced on stage that the project has officially graduated from the CNCF, the foundation’s highest maturity level. Since launching in 2017, Kubeflow has passed 500 million downloads and grown to nearly 9,000 contributors. Kubeflow subprojects cover the full AI & ML lifecycle on Kubernetes: Spark…"
+    },
     {
       "id": "976e253f7ddd0b96",
       "source_id": "baseten",
@@ -457,7 +605,33 @@
       "first_seen": "2026-12-03T16:22:33Z",
       "label": "drop",
       "topics": [],
-      "excerpt": "Sections: How you can use Cloudflare to make the post-quantum transition | How we’re accelerating | Cloudflare is here for you Ten years ago, and just two years after having dramatically improved security on the Internet by rolling out Universal SSL , Cloudflare decided that the future was post-quantum and that, given our scale, we had a responsibility to be part of leading the process of helping build a post-quantum Internet. Our first blog post on post-quantum encryption, announcing open-source post-quantum code , dates to 2017. Seven years ago we wrote about our experiments with Google on post-quantum TLS . Four years ago, we allowed our customers to enable post-quantum encrypted TLS on their domains and upgraded… We’ve also played a large role in standardizing post-quantum cryptography through Merkle Tree Certificates which are vital to the coming full post-quantum transition. You can read more about our work on them here and our push to build a post-quantum certificate authority . Part of Cloudflare’s promise to our customers and to the Internet at large is that we believe our motto: helping build a better Internet. Our promise is to always be ahead of what’s coming next. That’s one reason we started our post-quantum efforts so long ago and why 73% of browser-generated connections to Cloudflare are post-quantum encrypted today. Last year we announced we planned to be fully post-quantum by 2029. We are accelerating that plan to complete the work next year, 2027. When we started upgrading to post-quantum cryptography in 2016, the reason was quantum computers…"
+      "excerpt": "Sections: How you can use Cloudflare to make the post-quantum transition | How we’re accelerating | Cloudflare is here for you Ten years ago, and just two years after having dramatically improved security on the Internet by rolling out Universal SSL , Cloudflare decided that the future was post-quantum and that, given our scale, we had a responsibility to be part of leading the process of helping build a post-quantum Internet. Our first blog post on post-quantum encryption, announcing open-source post-quantum code , dates to 2017. Seven years ago we wrote about our experiments with Google on post-quantum TLS . Four years ago, we allowed our customers to enable post-quantum encrypted TLS on their domains and upgraded… We’ve also played a large role in standardizing post-quantum cryptography through Merkle Tree Certificates which are vital to the coming full post-quantum transition. You can read more about our work on them here and our push to build a post-quantum certificate authority . Part of Cloudflare’s promise to our customers and to the Internet at large is that we believe our motto: helping build a better Internet. Our promise is to always be ahead of what’s coming next. That’s one reason we started our post-quantum efforts so long ago and why 73% of browser-generated connections to Cloudflare are post-quantum encrypted today. Earlier this year we announced we planned to be fully post-quantum by 2029. We are accelerating that plan to complete the work next year, 2027. When we started upgrading to post-quantum cryptography in 2016, the reason was quantum computers…"
+    },
+    {
+      "id": "d7c7209c77f379fa",
+      "source_id": "modal",
+      "source_name": "Modal Blog",
+      "url": "https://modal.com/blog/kepler-case-study",
+      "title": "How Kepler built a model factory on Modal to read every number in a firm's documents",
+      "summary": "Kepler builds enterprise intelligence for high-stakes industries, starting with investment firms. Frontier models keep getting smarter, but they’re fundamentally probabilistic and often don't know a firm's internal definitions, data lineage, or entity relationships.",
+      "published_at": "2026-12-03T00:00:00Z",
+      "first_seen": "2026-12-04T21:53:00Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: Why enterprise documents need their own models | Models that go where the data lives | Inside Kepler’s Modal pipeline: Training, search, and serving | Training: from single GPU instances to dozens running overnight | Search: rebuilding two production models in under two weeks | Serving: every number at 250,000 tokens per second Kepler builds enterprise intelligence for high-stakes industries, starting with investment firms. Frontier models keep getting smarter, but they’re fundamentally probabilistic and often don't know a firm's internal definitions, data lineage, or entity relationships. Kepler handles this by splitting the workload: frontier models interpret questions and draft the text, while deterministic code extracts and computes every number with an inspectable citation back to the original page. To accommodate this workload, Kepler’s ML team builds its own domain models. Kepler rents frontier LLMs for reasoning and prose, but trains in-house models for everything else: document OCR, line-item extraction, entity resolution, classification, and search. They run their entire ML lifecycle on Modal, from raw data prep and distributed training to evaluation and inference . Financial filings and legal contracts often separate numbers from their actual meaning. In financial filings, a table footnote specifying \"in thousands\" sits a median of 559 tokens away from the figures it governs. Standard OCR turns \"thousands\" into \"th0usands,\" while international filers write \"百万\" or \"miljoen.\" Inside audit reports, \"we\" refers to the auditor, not the issuer. A single…"
+    },
+    {
+      "id": "1724202124b057b4",
+      "source_id": "fireworks",
+      "source_name": "Fireworks AI",
+      "url": "https://fireworks.ai/blog/practitioners-show-where-open-models-are-closing-the-performance-gap-on-real-work/",
+      "title": "Practitioners show where open models are closing the performance gap on real work",
+      "summary": "The Specialized Intelligence Index expands to 134 benchmarks across 20 fields, a one-stop destination for model evals on real work, complete with new ways to compare models, explore the rankings, and track progress over time.",
+      "published_at": "2026-12-03T00:00:00Z",
+      "first_seen": "2026-12-04T21:53:00Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: The right harness can make open models more competitive | Training can turn a lower-cost model into the best one for the job | Price per token isn’t always what a task costs | In nearly all fields, open models are now competitive with the best closed models | Security | Finance | Healthcare and life sciences | Legal Frontier AI performance can’t be captured by a single leaderboard. Quality looks different across industries, and even across tasks within the same job. Defining it takes practitioners who know the work and can judge whether a model does it well. The Specialized Intelligence Index (SII) brings that expertise together to give teams a clearer picture of what AI can do in their industry, where it falls short, and how to make it better. Today, 45 partners, including Zoom, ServiceNow, HubSpot and You.com are adding 68 new benchmarks, more than doubling the Index to 134 evaluations of open, closed and specialized models. Their findings show where open models already compete, where gaps remain, and how better data, harnesses and training can improve results while keeping costs down. Four takeaways stood out: SII now spans 87 partners, 20 domains, and 134 benchmarks and counting. With this new expansion, we’ve added new ways to search for the models and benchmarks most relevant to your use case, compare models, explore rankings and track progress over time. Better access to context and tools had a direct impact on model performance. In partners’ evaluations, performance gaps narrowed enough that lower-cost open models became competitive with leading closed…"
     },
     {
       "id": "284c6069c534d90f",
@@ -6386,21 +6560,6 @@
       "excerpt": "Sections: What does proving readiness require? | How NVCRE works | A layered API | Validating a cluster | Pass criteria as expressions | Testing at the scale where failures appear | Adaptive fault isolation | Running any workload: the WorkloadRun API Using NVIDIA Cluster Readiness Engine, teams can bring reliable GPU clusters to production with workload-driven validation. A GPU cluster can pass every health check and still fail to run an AI workload. Even when every GPU, network link, and pod reports healthy, a 512-GPU training job can underperform or fail. The cause may be one slow GPU, a link that degrades under load, or a configuration that quietly routes traffic over a slower path. Operators may not discover the problem until hours into the run or until a customer files a ticket. Teams can then spend days bisecting the cluster to find the root cause while the capacity sits idle. NVIDIA Cluster Readiness Engine (NVCRE) is an open source Kubernetes controller that narrows the search to the specific nodes involved before production workloads land. It runs real distributed workloads across topology-aware node groups, measures the results, and reports which nodes failed each test. Operators no longer need to write NVIDIA Collective Communications Library (NCCL) manifests by hand, bisect racks manually, or learn about degraded hardware from customer tickets. Readiness becomes a proven property of the cluster rather than an assumption. A GPU cluster becomes ready in stages. It moves through bring-up, burn-in, preproduction, and production, with each stage setting a different…"
     },
     {
-      "id": "e110fc20d159341a",
-      "source_id": "nvidia",
-      "source_name": "NVIDIA Data Center & Cloud",
-      "url": "https://developer.nvidia.com/blog/manage-kubernetes-node-fleets-with-nodewright/",
-      "title": "Manage Kubernetes Node Fleets with NodeWright",
-      "summary": "Kubernetes manages what runs on your nodes. Managing the nodes themselves is the challenge: kernel settings, system packages, storage layouts, security agents,...",
-      "published_at": "2026-09-23T18:25:49Z",
-      "first_seen": "2026-11-15T07:22:28Z",
-      "label": "infra",
-      "topics": [
-        "systems"
-      ],
-      "excerpt": "Sections: From scripts to declarative node management | Why Kubernetes needs its own package manager | How NodeWright works | Safe rollouts at scale | NodeWright packages and NVIDIA AI Cluster Runtime | Get started | Get involved | Tags Kubernetes manages what runs on your nodes. Managing the nodes themselves is the challenge: kernel settings, system packages, storage layouts, security agents, and the host-level tuning that GPU workloads depend on. Many teams manage this with Ansible playbooks, custom scripts, and manual runbooks. That works until a new cluster comes up in a different region, a kernel upgrade breaks RDMA, or a CVE has to be remediated across the whole fleet this week. GPU infrastructure makes the challenge harder. You cannot simply discard a GPU node and spin up a fresh one. Hardware is scarce, replacements can take hours, and long-running training jobs cannot simply be rescheduled. So the operational question is not how to change a node; it is how to change all of them without killing the training run. Today, that answer is usually a spreadsheet, a maintenance window, and an engineer watching a terminal at 3 a.m. The NVIDIA DSX platform helps you design and operate AI factories , where an entire facility is treated as a single system rather than a collection of machines. Host configuration follows the same logic: the unit of change is the fleet, not the node. NVIDIA DSX OS is the open-source software layer , and NodeWright is the project within it that configures and updates the underlying host operating systems. DSX OS addresses this challenge through a…"
-    },
-    {
       "id": "641ada37a7859650",
       "source_id": "cerebras",
       "source_name": "Cerebras",
@@ -6487,38 +6646,6 @@
         "training"
       ],
       "excerpt": "Sections: TL;DR | Inside ARCv3: Not all updates are created equal | How ARCv3 compares to the field | Using ARCv3 | Making distributed compute work for RL As more teams push into reinforcement learning to train their own frontier-scale models, two things matter more than ever: getting access to training compute, and optimizing the pipes that move data between the machines doing that training. RL is uniquely demanding on those pipes. A frontier model can have trillions of parameters, and the trainer needs to keep pushing updated versions of it out to a fleet of machines generating rollouts, continuously, as training progresses. When those pipes can’t keep up, teams get pushed toward a single option: one massive co-located cluster with everything wired together on the same physical floor. That’s expensive, hard to get, and locks smaller players out. At Fireworks, we take every available path to keep that from being the only option. Otherwise, we end up with a training market only a handful of companies can enter. In a previous post, Frontier RL is cheaper than you think , we walked through how we make cross-region RL work in practice. The core observation is that, in the RL workloads we examined, only about 2% of the model’s BF16 weights changed between consecutive checkpoints. So instead of shipping the full 1 TB checkpoint to every rollout machine every time the trainer takes a step, we ship a compact delta, a compressed description of what changed, and reconstruct the updated model on the other end. That’s what keeps a training run in sync across three or four regions…"
-    },
-    {
-      "id": "b0f8ec8fd14bfe88",
-      "source_id": "nvidia",
-      "source_name": "NVIDIA Data Center & Cloud",
-      "url": "https://developer.nvidia.com/blog/enabling-private-high-performance-production-ai-inference-with-nvidia-confidential-computing/",
-      "title": "Enabling Private High-Performance Production AI Inference with NVIDIA Confidential Computing",
-      "summary": "As large language model (LLM) inference increasingly processes sensitive information and proprietary model context across personal, enterprise, and regulated...",
-      "published_at": "2026-09-22T17:27:41Z",
-      "first_seen": "2026-11-15T07:22:28Z",
-      "label": "infra",
-      "topics": [
-        "inference",
-        "hardware"
-      ],
-      "excerpt": "Sections: Selecting a workload to expose CC overhead | Measuring CC overhead with a controlled CC-on and CC-off comparison | Performance results | Identifying and reducing CC overhead | Adapting host-to-device data movement | Stabilizing kernel autotuner timing | Choosing CC-aware multi-GPU communication | Get started with NVIDIA Confidential Computing As large language model (LLM) inference increasingly processes sensitive information and proprietary model context across personal, enterprise, and regulated settings, data must be processed inside a trusted environment. NVIDIA Confidential Computing (CC) provides a pathway for running these workloads securely using memory-encrypted confidential virtual machines (CVMs), confidential GPUs, and encrypted NVIDIA NVLink . This enables running production AI inference on trusted hardware. Inference frameworks such as NVIDIA TensorRT LLM deliver best-in-class AI inference by combining framework-level optimizations with NVIDIA accelerated computing. However, when these frameworks run in a CC-enabled environment, secure execution changes assumptions behind memory movement, timing, scheduling, and multi-GPU communication. These changes introduce performance overhead if the runtime does not adapt. Maintaining high performance therefore requires the inference framework and the confidential computing environment to be optimized together. For AI platform engineers evaluating confidential inference on NVIDIA Blackwell GPUs, this post examines the CC-aware adaptations that AI inference frameworks like TensorRT LLM use to account for secure…"
-    },
-    {
-      "id": "4ef001001f5ea783",
-      "source_id": "nvidia",
-      "source_name": "NVIDIA Data Center & Cloud",
-      "url": "https://developer.nvidia.com/blog/topology-aware-workload-scheduling-with-nvidia-topograph/",
-      "title": "Topology-Aware Workload Scheduling with NVIDIA Topograph",
-      "summary": "AI factories are power-limited systems that deliver maximum value when fully optimized. GPU workload placement is a key optimization. Poor workload placement...",
-      "published_at": "2026-09-22T17:16:28Z",
-      "first_seen": "2026-11-15T07:22:28Z",
-      "label": "infra",
-      "topics": [
-        "systems",
-        "hardware"
-      ],
-      "excerpt": "Sections: The core topology problem | A common model across environments | Environment and Engine Support | Staying current as the cluster changes | How clients query topology | Solving it on Kubernetes (engine: k8s) | Deploying Topograph with Helm | Verifying topology labels on nodes AI factories are power-limited systems that deliver maximum value when fully optimized. GPU workload placement is a key optimization. Poor workload placement fragments topology domains and forces traffic across shared links, reducing throughput, raising job costs, and leaving GPUs consuming provisioned power while waiting on data without advancing the workload. GPUs exchange data continuously during training and inference, so distributed workloads benefit from communication locality. NVIDIA NVLink and NVLink Switch provide high-bandwidth, all-to-all scale-up connectivity within rack-scale GPU domains, while NVIDIA Spectrum-X Ethernet provides predictable, low-latency scale-out networking across systems and racks. A scheduler can place workloads efficiently only with a current, accurate view of those GPU and fabric relationships, and keeping that view current as the cluster changes is where placement breaks down in practice. NVIDIA Topograph solves that problem. It discovers cluster topology from cloud APIs or on-premises fabric systems, normalizes it into a common model, and publishes it in the format each workload manager expects: Kubernetes node labels, Slurm topology configuration, or Slinky ConfigMaps. Within the NVIDIA DSX OS cluster orchestration layer, Topograph works alongside Dynamic…"
     },
     {
       "id": "827a0374c2074225",
@@ -7228,23 +7355,6 @@
       "label": "drop",
       "topics": [],
       "excerpt": "Sections: 1. Architecture overview | 2. Cross-layer sharing and sparse retrieval | 3. Engram optimization | 3.1 Host-memory placement | 3.2 Performance evaluation | 4. SWA bounded replay | 4.1 Encoder-side bounded replay | 4.2 Decoder-side tail-only computation DeepSeek-V4.1 introduces several architecture choices that shape the serving stack. Low-ratio compression and sliding-window attention (SWA). Each layer maintains an fp8 sliding-window cache for its most recent 128 positions, while selected source layers produce an fp4 compressed representation for long-range attention. Beyond the first two layers, each query attends jointly to its local window and up to 512 compressed positions selected by the indexer. Layers 2-19 use pairwise compression, so the KV source layers must retain incomplete pairs across decode steps. Compressed KV and retrieval selections are shared across layers, as described in section 2. Manifold hyper-connections (mHC). Each sublayer reads from and writes to four parallel residual streams through token-dependent mixing coefficients. A sublayer consumes the coefficients produced by its predecessor, allowing the next coefficient projection to overlap with the current attention or FFN computation. Engram memory. Layers 1 and 14 retrieve rows keyed by hashed token n-grams from two large fp8 tables and gate the selected rows into the residual stream. Each step reads only a small number of rows, making table placement and lookup overhead more important than dense compute. Shared KV and indexer keys. Four KV source layers produce compressed KV and indexer…"
-    },
-    {
-      "id": "1c75b48db50cad39",
-      "source_id": "vllm",
-      "source_name": "vLLM Blog",
-      "url": "https://vllm.ai/blog/2026-09-10-tiered-kv-offloading",
-      "title": "Tiered KV Cache Offloading in vLLM",
-      "summary": "A host-centric framework for scaling KV cache across host memory, filesystems, object stores, and remote peers — reducing recomputation and increasing serving capacity.",
-      "published_at": "2026-09-10T00:00:00Z",
-      "first_seen": "2026-11-15T07:22:28Z",
-      "label": "infra",
-      "topics": [
-        "inference",
-        "hardware",
-        "systems"
-      ],
-      "excerpt": "Sections: The Host-Centric Design | Fast accelerator release, just-in-time allocation | Consolidated I/O | Canonical memory layout | Simple secondary tiers | How Offloading and Reloading Work | Offload path | Reload path Long-context models and multi-turn conversations generate massive KV caches. When accelerator memory (e.g., GPU HBM) fills up, previously computed KV data is evicted. On the next request that needs it, vLLM must recompute it from scratch. Tiered KV cache offloading preserves evicted KV data across host memory, storage, and remote peers. Instead of recomputing, vLLM reloads the data from a lower tier — saving compute, reducing latency, and increasing the effective serving capacity of the cluster. With secondary tiers, KV data also becomes shareable across nodes — enabling horizontal scaling of the cache, warm-starting new instances from shared storage, and transferring KV data between peers for disaggregated serving or load balancing. The framework has been available in vLLM since v0.22 and a detailed usage guide can be found here . The core design principle: all KV data flows through host memory (CPU DRAM) . When offloading, KV data moves from accelerator to host first. From the host, it propagates to secondary tiers — filesystem, object storage, or remote peers. When reloading, the flow reverses: a secondary tier promotes data into host memory, then it is loaded to the accelerator. Copying from accelerator to host is a fast local PCIe transfer. Accelerator memory is freed as soon as this copy completes — before any secondary tier transfer starts. Storage…"
     },
     {
       "id": "e8d3e3f621452e91",
@@ -9899,19 +10009,6 @@
         "agents"
       ],
       "excerpt": "Sections: Measurable self-improvement | The problem | Our approach: a three-part loop | Rental property example | 1. A practitioner correction reveals a failure | 2. Product traces turn corrections into evals | 3. The finding becomes a hill to climb for Codex | How to use Codex to build this loop By Members of Technical Staff: Aravind Srinivasan & Samay Shamdasani (Thrive Holdings), Arthur Fernandes Araujo & John de Wasseige (OpenAI) How Thrive Holdings and OpenAI co-developed Tax AI for Crete accountants by fusing practitioner expertise with a Codex-driven loop Real-world systems behave differently in production than they do in a lab, breaking in ways that are hard to anticipate before deployment. Teams often discover those failures after launch, then spend weeks inspecting edge cases, adjusting prompts, and translating production feedback into durable product improvements. The feedback loop is manual and slow, and only improves when an engineer advances it. But today, with thoughtfully designed eval infrastructure, direct access to practitioners and real world environments, and the frontier agentic capabilities of Codex, you can build agents that… In this post, we’ll unpack how we used Codex to build this type of agent. Over the past six months, OpenAI forward deployed engineers and researchers along with Thrive Holdings’ engineers collaborated to build Tax AI alongside and for Crete ⁠ (opens in a new window) ’s network of 30+ accounting firms to help prepare increasingly complex tax returns. Instead of relying on engineers to find and fix each failure, Tax AI uses Codex…"
-    },
-    {
-      "id": "800eb708b30c8850",
-      "source_id": "modal",
-      "source_name": "Modal Blog",
-      "url": "https://modal.com/blog/role-based-access-control-for-humans-and-agents",
-      "title": "Role-Based Access Control for humans and agents",
-      "summary": "Introducing Role-Based Access Control for humans and agents, now available for all users on Teams and Enterprise plans.",
-      "published_at": "2026-05-27T00:00:00Z",
-      "first_seen": "2026-11-15T07:22:28Z",
-      "label": "drop",
-      "topics": [],
-      "excerpt": "Sections: Environments as secure access boundaries | Understanding Restricted Environments | What’s next Agents aren't just writing code anymore. Increasingly, they're deploying it, managing infrastructure around it, and generally operating autonomously within our systems. As they take on more and more of our work, teams need ways to give them access without making that access open-ended. To make that possible, we’re making Role-Based Access Control (RBAC) available to all users on Team and Enterprise plans. This is the first of many tools we have planned to make it easier to manage agent (and human) access on Modal. Our RBAC system is built around Environments . Environments are subdivisions of your Modal Workspace. Each can have its own storage ( Volumes , Dicts , and Secrets ) and Apps , and you can do things like see your usage and billing data or set concurrency and GPU limits per environment. They can be set up however matches your development process, and managed through the CLI. Many teams use the classic dev-staging-production trifecta. Increasingly, we’re seeing teams opt for per-developer or per-change environments. Environments are already how most teams on Modal think about separation of work. Now, we’re hardening these into enforceable security boundaries. This architecture is designed to align with agent-centric workflows: individual environments can be dedicated to a specific developer, customer, pull request, experiment, or agent instance. Rather than a binary decision on whether an agent is trusted with workspace access, teams can now use Restricted…"
     },
     {
       "id": "04721d9443e2e2c2",
