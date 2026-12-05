@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T21:53:00Z",
-  "last_new_count": 21,
+  "generated_at": "2026-12-05T21:48:12Z",
+  "last_new_count": 11,
   "sources": [
     {
       "id": "vllm",
@@ -11,9 +11,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 1,
+      "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-04T21:53:00Z"
+      "last_checked": "2026-12-05T21:48:12Z"
     },
     {
       "id": "lmsys",
@@ -24,9 +24,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 0,
+      "new_count": 1,
       "total_count": 50,
-      "last_checked": "2026-12-04T21:53:00Z"
+      "last_checked": "2026-12-05T21:48:12Z"
     },
     {
       "id": "modal",
@@ -37,9 +37,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 1,
+      "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-04T21:53:00Z"
+      "last_checked": "2026-12-05T21:48:12Z"
     },
     {
       "id": "baseten",
@@ -52,7 +52,7 @@
       "fetched_count": 11,
       "new_count": 0,
       "total_count": 21,
-      "last_checked": "2026-12-04T21:53:00Z"
+      "last_checked": "2026-12-05T21:48:12Z"
     },
     {
       "id": "fireworks",
@@ -63,9 +63,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 16,
-      "new_count": 1,
+      "new_count": 0,
       "total_count": 21,
-      "last_checked": "2026-12-04T21:53:00Z"
+      "last_checked": "2026-12-05T21:48:12Z"
     },
     {
       "id": "together",
@@ -78,7 +78,7 @@
       "fetched_count": 50,
       "new_count": 9,
       "total_count": 50,
-      "last_checked": "2026-12-04T21:53:00Z"
+      "last_checked": "2026-12-05T21:48:12Z"
     },
     {
       "id": "anyscale",
@@ -91,7 +91,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-04T21:53:00Z"
+      "last_checked": "2026-12-05T21:48:12Z"
     },
     {
       "id": "skypilot",
@@ -104,7 +104,7 @@
       "fetched_count": 12,
       "new_count": 0,
       "total_count": 12,
-      "last_checked": "2026-12-04T21:53:00Z"
+      "last_checked": "2026-12-05T21:48:12Z"
     },
     {
       "id": "crusoe",
@@ -117,7 +117,7 @@
       "fetched_count": 12,
       "new_count": 0,
       "total_count": 19,
-      "last_checked": "2026-12-04T21:53:00Z"
+      "last_checked": "2026-12-05T21:48:12Z"
     },
     {
       "id": "pytorch",
@@ -128,9 +128,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 10,
-      "new_count": 3,
+      "new_count": 0,
       "total_count": 21,
-      "last_checked": "2026-12-04T21:53:00Z"
+      "last_checked": "2026-12-05T21:48:12Z"
     },
     {
       "id": "nvidia",
@@ -141,9 +141,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 3,
+      "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-04T21:53:00Z"
+      "last_checked": "2026-12-05T21:48:12Z"
     },
     {
       "id": "modular",
@@ -156,7 +156,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-04T21:53:00Z"
+      "last_checked": "2026-12-05T21:48:12Z"
     },
     {
       "id": "timdettmers",
@@ -169,7 +169,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 10,
-      "last_checked": "2026-12-04T21:53:00Z"
+      "last_checked": "2026-12-05T21:48:12Z"
     },
     {
       "id": "thinkingmachines-blog",
@@ -182,7 +182,7 @@
       "fetched_count": 8,
       "new_count": 0,
       "total_count": 8,
-      "last_checked": "2026-12-04T21:53:00Z"
+      "last_checked": "2026-12-05T21:48:12Z"
     },
     {
       "id": "humansand",
@@ -195,7 +195,7 @@
       "fetched_count": 3,
       "new_count": 0,
       "total_count": 3,
-      "last_checked": "2026-12-04T21:53:00Z"
+      "last_checked": "2026-12-05T21:48:12Z"
     },
     {
       "id": "anthropic-eng",
@@ -208,7 +208,7 @@
       "fetched_count": 24,
       "new_count": 0,
       "total_count": 25,
-      "last_checked": "2026-12-04T21:53:00Z"
+      "last_checked": "2026-12-05T21:48:12Z"
     },
     {
       "id": "lilianweng",
@@ -221,7 +221,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-04T21:53:00Z"
+      "last_checked": "2026-12-05T21:48:12Z"
     },
     {
       "id": "aleksagordic",
@@ -234,7 +234,7 @@
       "fetched_count": 15,
       "new_count": 0,
       "total_count": 15,
-      "last_checked": "2026-12-04T21:53:00Z"
+      "last_checked": "2026-12-05T21:48:12Z"
     },
     {
       "id": "semianalysis",
@@ -246,8 +246,8 @@
       "error": null,
       "fetched_count": 20,
       "new_count": 1,
-      "total_count": 24,
-      "last_checked": "2026-12-04T21:53:00Z"
+      "total_count": 25,
+      "last_checked": "2026-12-05T21:48:12Z"
     },
     {
       "id": "cloudflare",
@@ -260,7 +260,7 @@
       "fetched_count": 20,
       "new_count": 0,
       "total_count": 31,
-      "last_checked": "2026-12-04T21:53:00Z"
+      "last_checked": "2026-12-05T21:48:12Z"
     },
     {
       "id": "netpreme",
@@ -273,7 +273,7 @@
       "fetched_count": 5,
       "new_count": 0,
       "total_count": 5,
-      "last_checked": "2026-12-04T21:53:00Z"
+      "last_checked": "2026-12-05T21:48:12Z"
     },
     {
       "id": "periodic",
@@ -286,7 +286,7 @@
       "fetched_count": 4,
       "new_count": 0,
       "total_count": 4,
-      "last_checked": "2026-12-04T21:53:00Z"
+      "last_checked": "2026-12-05T21:48:12Z"
     },
     {
       "id": "flashinfer",
@@ -299,7 +299,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 10,
-      "last_checked": "2026-12-04T21:53:00Z"
+      "last_checked": "2026-12-05T21:48:12Z"
     },
     {
       "id": "primeintellect",
@@ -312,7 +312,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-04T21:53:00Z"
+      "last_checked": "2026-12-05T21:48:12Z"
     },
     {
       "id": "openai-eng",
@@ -325,7 +325,7 @@
       "fetched_count": 25,
       "new_count": 0,
       "total_count": 25,
-      "last_checked": "2026-12-04T21:53:00Z"
+      "last_checked": "2026-12-05T21:48:12Z"
     },
     {
       "id": "gimlet",
@@ -338,7 +338,7 @@
       "fetched_count": 17,
       "new_count": 0,
       "total_count": 17,
-      "last_checked": "2026-12-04T21:53:00Z"
+      "last_checked": "2026-12-05T21:48:12Z"
     },
     {
       "id": "cerebras",
@@ -351,7 +351,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-04T21:53:00Z"
+      "last_checked": "2026-12-05T21:48:12Z"
     },
     {
       "id": "turbopuffer",
@@ -364,7 +364,7 @@
       "fetched_count": 17,
       "new_count": 0,
       "total_count": 17,
-      "last_checked": "2026-12-04T21:53:00Z"
+      "last_checked": "2026-12-05T21:48:12Z"
     },
     {
       "id": "friendli",
@@ -377,7 +377,7 @@
       "fetched_count": 13,
       "new_count": 0,
       "total_count": 13,
-      "last_checked": "2026-12-04T21:53:00Z"
+      "last_checked": "2026-12-05T21:48:12Z"
     },
     {
       "id": "fal",
@@ -390,7 +390,7 @@
       "fetched_count": 15,
       "new_count": 0,
       "total_count": 15,
-      "last_checked": "2026-12-04T21:53:00Z"
+      "last_checked": "2026-12-05T21:48:12Z"
     },
     {
       "id": "nebius",
@@ -401,9 +401,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 12,
-      "new_count": 1,
+      "new_count": 0,
       "total_count": 20,
-      "last_checked": "2026-12-04T21:53:00Z"
+      "last_checked": "2026-12-05T21:48:12Z"
     },
     {
       "id": "lambda",
@@ -414,9 +414,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 10,
-      "new_count": 1,
+      "new_count": 0,
       "total_count": 13,
-      "last_checked": "2026-12-04T21:53:00Z"
+      "last_checked": "2026-12-05T21:48:12Z"
     },
     {
       "id": "e2b",
@@ -429,10 +429,40 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-04T21:53:00Z"
+      "last_checked": "2026-12-05T21:48:12Z"
     }
   ],
   "posts": [
+    {
+      "id": "4fae83403793704c",
+      "source_id": "together",
+      "source_name": "Together AI",
+      "url": "https://www.together.ai/blog/step-5-api",
+      "title": "StepFun Step 5 API: pricing, context window and code",
+      "summary": "StepFun Step 5 API on Together AI: $1.00 per 1M input tokens, $2.70 per 1M output and a 1M-token context window. Model string, job costs and tested code.",
+      "published_at": "2026-12-05T00:00:00Z",
+      "first_seen": "2026-12-05T21:48:12Z",
+      "label": "infra",
+      "topics": [
+        "agents"
+      ],
+      "excerpt": "Sections: What Step 5 is | Step 5 API pricing | What a Step 5 job costs | Step 5 vs Step 5 Preview | Call the Step 5 API | Tool calling with Step 5 | Image input with Step 5 | Try Step 5 on Together AI Step 5 is a model from StepFun with a 1M-token context window, and you can call it on Together Serverless Inference with the model string stepfun-ai/Step-5 . This guide covers what Step 5 is, what it costs per token and per job, how the results StepFun reports for it compare with Step 5 Preview, and three requests with code: a chat completion, a tool call and an image request. It also reports what we measured on the endpoint: how often follow-up requests read from cache, what one request of 894,064 input tokens cost, and how the tool-calling sample behaved across repeated runs. StepFun describes Step 5 as an upgraded version of its flagship model for agentic work, shaped by developer and user feedback on Step 5 Preview ( StepFun's announcement ). When Step 5 reasons before it answers, the reply returns that reasoning in a reasoning_content field next to the answer, and the usage block of every reply reports the token counts for the request. Those token counts are what Step 5 is billed on, at three rates on serverless inference. The cached rate comes from prompt caching , which is automatic. When a request starts with the same tokens as an earlier request, the shared prefix is read from cache and billed at \\$0.10 per 1M tokens, so reference material belongs at the start of a prompt and the question at the end. We tested that shape in nine series of requests. Each series…"
+    },
+    {
+      "id": "956bebdadf093ac4",
+      "source_id": "semianalysis",
+      "source_name": "SemiAnalysis",
+      "url": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
+      "title": "No Red Flags: Jensen Is Back, But Things Have Changed",
+      "summary": "Mr. Huang, Meet Washington! GPU Smuggling Undeniable, Implications of the BIS IFR, More Legislation On The Way (RASA, MATCH), China’s Response, and Future Predictions",
+      "published_at": "2026-12-04T22:19:30Z",
+      "first_seen": "2026-12-05T21:48:12Z",
+      "label": "infra",
+      "topics": [
+        "hardware"
+      ],
+      "excerpt": "Sections: 1) Global NAND Suppliers Already Depend On Chinese IP | 2) Global Server Suppliers Depend on Chinese Components | 3) The Open Source Ecosystem Depends on Chinese AI Researchers As we have maintained for years at this point , and continue to reiterate to our Accelerator Model subscribers , the supply chain numbers don’t add up. For as long as SemiAnalysis has been tracking the global semiconductor supply chain, we have consistently seen significantly more shipments of GPUs coming out of the upstream countries in the supply chain than there are datacenters and installed GPU assets being reported downstream (ex-China). Internally, we call this GPUs Without Borders. We have many private sources, but below we will just show the infallible publicly available ones. It doesn’t take a special red note video of GB200 smugglers, but is found in the most obvious place of all: trade statistics. There is a huge discrepancy between what Taiwan reports as exports and what China reports as imports, and that’s because China looks through intermediary countries. China reports 75x more server value from Taiwan than Taiwan says it ships. We need to level set this: there are always mismatches in import and export data. That is the norm, and you can see the mismatch in US and Taiwan as an example. So why exactly is there such a discrepancy this time? China records the country of origin, i.e. where the goods were made, and Taiwan records the country it ships goods to. So in the case of a chip made in Taiwan then shipped to Malaysia then moved to China, China would record this as a…"
+    },
     {
       "id": "a7a57e128edf6834",
       "source_id": "nvidia",
@@ -494,6 +524,19 @@
         "hardware"
       ],
       "excerpt": "Sections: Amazon Ergo | Trainium3SR | Trainium3SR Decode | Trainium3SR System | EFA | The DRAM pool | Trn3SR’s Decode Pipeline | Trainium3SR vs Groq 3 LPX and Cerebras Amazon continues to build impressive momentum in its internal hardware and silicon portfolio. We first noted this in our Trainium2 deep dive, where we said that Amazon is “on a path to eventually providing a competitive custom silicon in training and inference on the chip, system, and the software compiler/frameworks level”. A year later, Amazon was well on its way along this trajectory, with us calling Trainium3 the Amazon Basics TPU. Now on the heels of this year’s Re:Invent, Amazon has finally proven itself. Trainium3 is now on InferenceX and is demonstrating superior performance per dollar versus GB300. Meanwhile, the results of our micro-benchmarking validate Annapurna’s design philosophy behind the Trainium microarchitecture: a chip built from the ground up for ML workloads. This comes at an important time for Amazon and the Annapurna group that is behind all the silicon. Amazon is pushing to sell its silicon externally on a merchant basis, not limiting it to renting the chips out via AWS. This was first confirmed in Amazon’s Q3 2026 earnings call where CEO Andy Jassy said sales of Trainium3 externally will happen next year. This all stems from Amazon’s reorg in December 2025 where Annapurna, Amazon’s internal silicon group, was placed under a separate organization led by Peter DeSantis. This organization reports directly to Amazon CEO Andy Jassy, rather than AWS… In this article we will go through the…"
+    },
+    {
+      "id": "7364a5b0c17d3b22",
+      "source_id": "lmsys",
+      "source_name": "LMSYS / SGLang",
+      "url": "https://www.lmsys.org/blog/2026-12-04-sglang-v1",
+      "title": "Announcing SGLang v1.0",
+      "summary": "Today we are pleased to announce the release of SGLang v1.0.0. SGLang is an open-source inference framework for text-only and multimodal LLMs, as well as diffusion models. This release does not center on a single new feature.",
+      "published_at": "2026-12-04T00:00:00Z",
+      "first_seen": "2026-12-05T21:48:12Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: Why now | What v1.0 means | What is in v1.0 | Upgrading | What’s next | Thank you Today we are pleased to announce the release of SGLang v1.0.0 . SGLang is an open-source inference framework for text-only and multimodal LLMs, as well as diffusion models. This release does not center on a single new feature. It consolidates the capabilities developed through the v0.5 series, and it begins the v1.x line with clearer rules for compatibility and upgrades. SGLang was first published on PyPI in January 2024, and v1.0.0 follows more than 150 releases later. For most of that period, the project prioritized speed of development over the stability of its interfaces. New models were often supported on the day of their release, and command-line flags were renamed or replaced as the project evolved. That trade-off is harder to justify today. SGLang now runs in production on hundreds of thousands of GPUs. Last month, LMSYS Org launched the SGLang Consortium with NVIDIA, AMD, Intel, Google, Meta, Thinking Machines Lab, Cloudflare, Modal and RadixArk. A project deployed at this scale needs to offer its users a dependable foundation. Starting with v1.0, compatibility and predictable upgrades take priority. v1.0 does not mean that SGLang is complete. A written compatibility policy is still to come. It will build on these rules and specify in detail which interfaces are stable, which are experimental, and how long a deprecated interface remains supported. It is the first item under What’s next . v1.0 brings together the capabilities developed through the v0.5 series. Many of them…"
     },
     {
       "id": "d0f526d5d39a0be9",
@@ -8375,22 +8418,6 @@
       "excerpt": "Sections: The challenge: moving from insurance intelligence to finished work | Turning analysis into usable outputs | Deploying AI at scale in a highly regulated industry | Scaling for variable, multi-agent workloads | Staying focused on insurance | The solution: a secure execution layer built on E2B | From a request to an executable workflow | Extending security controls into agent execution Effective AI helps insurance organizations collectively writing more than $180 billion in direct written premiums launch and maintain insurance products. Its platform uses specialized agents for market benchmarking, rate-plan design, actuarial analysis, regulatory filings, and compliance workflows. As those agents moved beyond document analysis and began producing the actual models, spreadsheets, and files insurance teams rely on, Effective AI needed a secure execution layer that could support complex, customer-specific workflows at enterprise scale. With E2B, the company supports more than 10,000 user sessions each month. Early versions of Effective AI helped insurance teams reason over filings, manuals, and regulatory documents. As customers brought more of the insurance product lifecycle onto the platform, they needed agents that could produce the artifacts required to act on those decisions. That meant building actuarial models, generating spreadsheets, constructing rating engines, transforming files, and running customer-defined workflows. Effective AI needed an environment where agents could work with files and dependencies, connect to approved systems, and maintain state across…"
     },
     {
-      "id": "52988fe0ddde492f",
-      "source_id": "lmsys",
-      "source_name": "LMSYS / SGLang",
-      "url": "https://www.lmsys.org/blog/2026-08-05-glmImage-optimization",
-      "title": "Full-Stack Performance Optimization of AR+DiT in SGL-Diffusion",
-      "summary": "Hybrid autoregressive–diffusion (AR+DiT) generation is a unified framework that combines AR modeling for global context with DiT methods for local detail refinement.",
-      "published_at": "2026-08-05T00:00:00Z",
-      "first_seen": "2026-11-15T07:22:28Z",
-      "label": "infra",
-      "topics": [
-        "inference",
-        "hardware"
-      ],
-      "excerpt": "Sections: TL;DR | 1. Background | 2. SRT-ifying the AR Backend (PR #25381) | 3. Dynamic Batching Adaptation and Early Return Support (PR #30683) | 4. Disaggregation and AR-to-DiT Fan-Out Architecture (PR #31320) | 5. Acknowledgments | 6. Appendix Hybrid autoregressive–diffusion (AR+DiT) generation is a unified framework that combines AR modeling for global context with DiT methods for local detail refinement. It leverages AR transformers to capture long-range dependencies while DiT models iteratively refine outputs, ensuring improved quality and efficiency. GLM-Image exemplifies this trend: a 9B vision-language model first autoregressively generates semantic prior tokens from a text prompt, and a 7B DiT then denoises those tokens into a high-resolution image over 30–50 steps. This “plan-then-paint” design delivers SOTA results on… Yet serving such hybrid pipelines efficiently in SGLang exposes a fundamental tension. In the native deployment, the AR encoder, DiT denoiser, and VAE decoder are chained inside a single monolithic worker process, which creates three critical pain points: To resolve these issues, we contributed three progressively staged PRs that evolve the system from a monolith to a fully decoupled, heterogeneous distributed architecture: Note: PR #31320 has not been merged yet. The commit SHA we adopt here is 4e520bd In order to reduce per-image generation latency, our analysis led us to replace the HF backend with SRT, culminating in PR #25381. It decouples the AR stage from the diffusion worker process into a standalone SRT service, so AR and DiT load…"
-    },
-    {
       "id": "daf3ec38d8f98999",
       "source_id": "skypilot",
       "source_name": "SkyPilot Blog",
@@ -9829,19 +9856,6 @@
       "label": "drop",
       "topics": [],
       "excerpt": "Sections: Stripe as the trust layer | What this means for credentials in practice | Why we co-designed the protocol | What agents can do once provisioned | Getting started We're excited to join the Stripe Projects developer preview as a partner. If you've built anything with AI coding agents, you've run into the same wall: the agent can write the code, but getting it somewhere to run requires a human to step in. You provision infrastructure, generate an API key, name it something like agent-⁠testing-⁠foo-⁠1234, and hope you remember which agent it belongs to when something breaks. It's a structural gap in how agents interact with the services they depend on. There's no standard protocol for an agent to say \"I need a sandbox\" and receive authenticated, scoped credentials back without a developer acting as an intermediary every time. When Stripe brought us in as a partner on the Agentic Provisioning Protocol, the goal was to fix exactly that. Now, the agent can use Stripe Projects to discover, provision, and authenticate a secure E2B sandbox, getting credentials in its environment so it can immediately start running code, without a human touching a dashboard. Stripe Projects acts as the trust authority between developers, their agents, and service providers like E2B. Because Stripe already knows who you are and has your payment method, it can vouch for you to any provider in the network, so provisioning an E2B sandbox becomes a single CLI command: There's no signup flow and no need to manually retrieve your API keys. The agent runs one command and gets back working…"
-    },
-    {
-      "id": "6ecb64a643734302",
-      "source_id": "together",
-      "source_name": "Together AI",
-      "url": "https://www.together.ai/blog/iso-27001-2022-certification",
-      "title": "Building trust in enterprise AI: Together AI earns ISO 27001:2022 certification",
-      "summary": "Together AI has earned ISO 27001:2022 certification, validating our commitment to enterprise-grade security for production AI workloads.",
-      "published_at": "2026-06-10T00:00:00Z",
-      "first_seen": "2026-11-15T07:22:28Z",
-      "label": "drop",
-      "topics": [],
-      "excerpt": "Sections: Scope of the certification | What ISO means for customers | Our approach to security and compliance Together AI has received an ISO 27001:2022 certification from A-LIGN Compliance and Security, Inc., an ANAB-accredited certification body, confirming that our Information Security Management System (ISMS) meets the latest international standard for information security management. This milestone builds on our existing compliance program and reinforces our commitment to helping customers run production-grade AI workloads on secure, well-governed infrastructure. The certification reflects a comprehensive, multi-month assessment of how we manage risk, secure data, and continuously improve security across our organization and platform. The ISO 27001:2022 certification is scoped to the ISMS supporting Together AI’s global platform, including the systems, processes, and controls that protect customer data and platform operations. This scope covers our corporate headquarters as well as the security of third‑party data centers that provide hosting and colocation services for Together AI’s infrastructure. ISO 27001:2022 is the leading international standard for establishing, implementing, maintaining, and continually improving an ISMS. By certifying our ISMS to this standard, an independent auditor has validated that Together AI systematically identifies information security risks, applies appropriate technical and organizational controls, and regularly reviews those controls for effectiveness. For customers running AI workloads on Together AI, the certification means…"
     },
     {
       "id": "49d776ee5828a2d9",
