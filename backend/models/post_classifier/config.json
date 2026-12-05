@@ -7,12 +7,12 @@
     "agents"
   ],
   "max_length": 512,
-  "keep_threshold": 0.2,
+  "keep_threshold": 0.25,
   "pillar_thresholds": {
-    "inference": 0.75,
-    "training": 0.75,
-    "hardware": 0.55,
+    "inference": 0.6,
+    "training": 0.55,
+    "hardware": 0.45,
     "systems": 0.55,
-    "agents": 0.4
+    "agents": 0.5
   }
 }
