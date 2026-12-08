@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T21:40:21Z",
-  "last_new_count": 9,
+  "generated_at": "2026-12-08T03:24:55Z",
+  "last_new_count": 15,
   "sources": [
     {
       "id": "vllm",
@@ -11,9 +11,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 0,
+      "new_count": 1,
       "total_count": 50,
-      "last_checked": "2026-12-06T21:40:21Z"
+      "last_checked": "2026-12-08T03:24:55Z"
     },
     {
       "id": "lmsys",
@@ -26,7 +26,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-06T21:40:21Z"
+      "last_checked": "2026-12-08T03:24:55Z"
     },
     {
       "id": "modal",
@@ -39,7 +39,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-06T21:40:21Z"
+      "last_checked": "2026-12-08T03:24:55Z"
     },
     {
       "id": "baseten",
@@ -50,9 +50,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 11,
-      "new_count": 0,
-      "total_count": 21,
-      "last_checked": "2026-12-06T21:40:21Z"
+      "new_count": 1,
+      "total_count": 22,
+      "last_checked": "2026-12-08T03:24:55Z"
     },
     {
       "id": "fireworks",
@@ -65,7 +65,7 @@
       "fetched_count": 16,
       "new_count": 0,
       "total_count": 21,
-      "last_checked": "2026-12-06T21:40:21Z"
+      "last_checked": "2026-12-08T03:24:55Z"
     },
     {
       "id": "together",
@@ -78,7 +78,7 @@
       "fetched_count": 50,
       "new_count": 9,
       "total_count": 50,
-      "last_checked": "2026-12-06T21:40:21Z"
+      "last_checked": "2026-12-08T03:24:55Z"
     },
     {
       "id": "anyscale",
@@ -91,7 +91,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-06T21:40:21Z"
+      "last_checked": "2026-12-08T03:24:55Z"
     },
     {
       "id": "skypilot",
@@ -104,7 +104,7 @@
       "fetched_count": 12,
       "new_count": 0,
       "total_count": 12,
-      "last_checked": "2026-12-06T21:40:21Z"
+      "last_checked": "2026-12-08T03:24:55Z"
     },
     {
       "id": "crusoe",
@@ -117,7 +117,7 @@
       "fetched_count": 12,
       "new_count": 0,
       "total_count": 19,
-      "last_checked": "2026-12-06T21:40:21Z"
+      "last_checked": "2026-12-08T03:24:55Z"
     },
     {
       "id": "pytorch",
@@ -130,7 +130,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 21,
-      "last_checked": "2026-12-06T21:40:21Z"
+      "last_checked": "2026-12-08T03:24:55Z"
     },
     {
       "id": "nvidia",
@@ -143,7 +143,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-06T21:40:21Z"
+      "last_checked": "2026-12-08T03:24:55Z"
     },
     {
       "id": "modular",
@@ -154,9 +154,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 0,
+      "new_count": 1,
       "total_count": 50,
-      "last_checked": "2026-12-06T21:40:21Z"
+      "last_checked": "2026-12-08T03:24:55Z"
     },
     {
       "id": "timdettmers",
@@ -169,7 +169,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 10,
-      "last_checked": "2026-12-06T21:40:21Z"
+      "last_checked": "2026-12-08T03:24:55Z"
     },
     {
       "id": "thinkingmachines-blog",
@@ -182,7 +182,7 @@
       "fetched_count": 8,
       "new_count": 0,
       "total_count": 8,
-      "last_checked": "2026-12-06T21:40:21Z"
+      "last_checked": "2026-12-08T03:24:55Z"
     },
     {
       "id": "humansand",
@@ -195,7 +195,7 @@
       "fetched_count": 3,
       "new_count": 0,
       "total_count": 3,
-      "last_checked": "2026-12-06T21:40:21Z"
+      "last_checked": "2026-12-08T03:24:55Z"
     },
     {
       "id": "anthropic-eng",
@@ -208,7 +208,7 @@
       "fetched_count": 24,
       "new_count": 0,
       "total_count": 25,
-      "last_checked": "2026-12-06T21:40:21Z"
+      "last_checked": "2026-12-08T03:24:55Z"
     },
     {
       "id": "lilianweng",
@@ -221,7 +221,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-06T21:40:21Z"
+      "last_checked": "2026-12-08T03:24:55Z"
     },
     {
       "id": "aleksagordic",
@@ -234,7 +234,7 @@
       "fetched_count": 15,
       "new_count": 0,
       "total_count": 15,
-      "last_checked": "2026-12-06T21:40:21Z"
+      "last_checked": "2026-12-08T03:24:55Z"
     },
     {
       "id": "semianalysis",
@@ -247,7 +247,7 @@
       "fetched_count": 20,
       "new_count": 0,
       "total_count": 25,
-      "last_checked": "2026-12-06T21:40:21Z"
+      "last_checked": "2026-12-08T03:24:55Z"
     },
     {
       "id": "cloudflare",
@@ -260,7 +260,7 @@
       "fetched_count": 20,
       "new_count": 0,
       "total_count": 31,
-      "last_checked": "2026-12-06T21:40:21Z"
+      "last_checked": "2026-12-08T03:24:55Z"
     },
     {
       "id": "netpreme",
@@ -273,7 +273,7 @@
       "fetched_count": 5,
       "new_count": 0,
       "total_count": 5,
-      "last_checked": "2026-12-06T21:40:21Z"
+      "last_checked": "2026-12-08T03:24:55Z"
     },
     {
       "id": "periodic",
@@ -286,7 +286,7 @@
       "fetched_count": 4,
       "new_count": 0,
       "total_count": 4,
-      "last_checked": "2026-12-06T21:40:21Z"
+      "last_checked": "2026-12-08T03:24:55Z"
     },
     {
       "id": "flashinfer",
@@ -299,7 +299,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 10,
-      "last_checked": "2026-12-06T21:40:21Z"
+      "last_checked": "2026-12-08T03:24:55Z"
     },
     {
       "id": "primeintellect",
@@ -310,9 +310,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 0,
+      "new_count": 1,
       "total_count": 50,
-      "last_checked": "2026-12-06T21:40:21Z"
+      "last_checked": "2026-12-08T03:24:55Z"
     },
     {
       "id": "openai-eng",
@@ -325,7 +325,7 @@
       "fetched_count": 25,
       "new_count": 0,
       "total_count": 25,
-      "last_checked": "2026-12-06T21:40:21Z"
+      "last_checked": "2026-12-08T03:24:55Z"
     },
     {
       "id": "gimlet",
@@ -338,7 +338,7 @@
       "fetched_count": 17,
       "new_count": 0,
       "total_count": 17,
-      "last_checked": "2026-12-06T21:40:21Z"
+      "last_checked": "2026-12-08T03:24:55Z"
     },
     {
       "id": "cerebras",
@@ -351,7 +351,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-06T21:40:21Z"
+      "last_checked": "2026-12-08T03:24:55Z"
     },
     {
       "id": "turbopuffer",
@@ -364,7 +364,7 @@
       "fetched_count": 17,
       "new_count": 0,
       "total_count": 17,
-      "last_checked": "2026-12-06T21:40:21Z"
+      "last_checked": "2026-12-08T03:24:55Z"
     },
     {
       "id": "friendli",
@@ -377,7 +377,7 @@
       "fetched_count": 13,
       "new_count": 0,
       "total_count": 13,
-      "last_checked": "2026-12-06T21:40:21Z"
+      "last_checked": "2026-12-08T03:24:55Z"
     },
     {
       "id": "fal",
@@ -390,7 +390,7 @@
       "fetched_count": 15,
       "new_count": 0,
       "total_count": 15,
-      "last_checked": "2026-12-06T21:40:21Z"
+      "last_checked": "2026-12-08T03:24:55Z"
     },
     {
       "id": "nebius",
@@ -401,9 +401,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 12,
-      "new_count": 0,
-      "total_count": 20,
-      "last_checked": "2026-12-06T21:40:21Z"
+      "new_count": 1,
+      "total_count": 21,
+      "last_checked": "2026-12-08T03:24:55Z"
     },
     {
       "id": "lambda",
@@ -416,7 +416,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 13,
-      "last_checked": "2026-12-06T21:40:21Z"
+      "last_checked": "2026-12-08T03:24:55Z"
     },
     {
       "id": "e2b",
@@ -427,12 +427,112 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 0,
+      "new_count": 1,
       "total_count": 50,
-      "last_checked": "2026-12-06T21:40:21Z"
+      "last_checked": "2026-12-08T03:24:55Z"
     }
   ],
   "posts": [
+    {
+      "id": "faa47bcae99a0e96",
+      "source_id": "baseten",
+      "source_name": "Baseten Blog",
+      "url": "https://www.baseten.co/blog/run-kimi-k31-pro-with-inline-safety-monitoring/",
+      "title": "Run Kimi K3.1 Pro with inline safety monitoring",
+      "summary": "We're bringing Goodfire's safety monitoring to Kimi K3.1 Pro, flagging unintended behaviors from model activations with minimal compute overhead.",
+      "published_at": "2026-12-07T18:10:33Z",
+      "first_seen": "2026-12-08T03:24:55Z",
+      "label": "infra",
+      "topics": [
+        "inference"
+      ],
+      "excerpt": "Sections: Where activation monitoring fits in model safety | Goodfire's monitors match top closed-model safeguards | Why the monitoring architecture matters at scale | Deploy Kimi K3.1 Pro with safety monitoring on Baseten We're bringing Goodfire's safety monitoring to Kimi K3.1 Pro, flagging unintended behaviors from model activations with minimal compute overhead. Open-weight models have reached frontier-level capabilities, but a lack of equally capable safety controls has prevented many enterprises from adopting them. Model safety depends on everything from the hardware you run on to decisions made during inference, and we’ve been working with the team at Goodfire on Project Beacon to bring frontier-level safety monitors to open-weight models so any company can run them in production. Today, we’re making Kimi K3.1 Pro with Goodfire’s safety monitors available to deploy through the Baseten Model Library. This includes 10 monitors that detect misuse, unauthorized actions, misaligned behavior, and user safety by monitoring Kimi K3.1 Pro’s activations during inference, showing significant improvements over its built-in refusals (>99.9% of jailbreaks flagged, and universal jailbreaks cut from 138 to 0 in external red-teaming). The engineering and AI leaders we talk to can usually name the behaviors they want to prevent. The harder question is how to recognize those behaviors across the range of requests their applications will see. For example, in a customer-facing app, that might mean understanding how the model responds to harmful requests. For an internal agent with…"
+    },
+    {
+      "id": "a7b7fb0dd0d3988c",
+      "source_id": "together",
+      "source_name": "Together AI",
+      "url": "https://www.together.ai/blog/kimi-k3-1-pro-api",
+      "title": "Moonshot Kimi K3.1 Pro API: pricing, fine-tuning and code",
+      "summary": "Kimi K3.1 Pro API on Together AI: $2.00 per 1M input tokens, $10.00 per 1M output, 1M-token context. Job costs, tested API code and fine-tuning options.",
+      "published_at": "2026-12-07T00:00:00Z",
+      "first_seen": "2026-12-08T03:24:55Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: What Kimi K3.1 Pro is | Kimi K3.1 Pro API pricing | What a Kimi K3.1 Pro job costs | Kimi K3.1 Pro vs Kimi K3 | Call the Kimi K3.1 Pro API | Tool calling with Kimi K3.1 Pro | Image input with Kimi K3.1 Pro | Structured outputs and streaming with Kimi K3.1 Pro Kimi K3.1 Pro is a model from Moonshot AI with a 1M-token context window, and you can call it on Together Serverless Inference with the model string moonshotai/Kimi-K3.1-Pro . This guide covers what the model is and what it costs per token and per job, including the caching and long-context results we measured. It then compares the model with Kimi K3 and gives five requests with code that we ran: a chat completion, a tool call, an image request, a structured output and a streaming reply. It closes with training Kimi K3.1 Pro on Together Post-Training: the methods, what a model resource costs… Moonshot AI's model card describes Kimi K3.1 Pro as an open-weight, natively multimodal agentic model and the first in its K3.1 series, post-trained from Kimi K3 with large-scale reinforcement learning across hundreds of downstream domains. The card lists a Mixture-of-Experts architecture with 2.8T total parameters, of which 104B are activated, and Moonshot AI releases the weights under the Kimi K3.1 Pro License . Kimi K3.1 Pro reasons before it answers by default, and replies return that reasoning in a reasoning_content field next to the answer. The usage block of every reply reports the token counts for the request. Reasoning tokens are counted inside the output tokens, so they bill at the output rate. Kimi K3.1 Pro…"
+    },
+    {
+      "id": "ebf8ba0ca68d0c50",
+      "source_id": "primeintellect",
+      "source_name": "Prime Intellect",
+      "url": "https://www.primeintellect.ai/blog/prime-edge",
+      "title": "Wiring Global GPU Compute Into One Fabric",
+      "summary": "How we designed a stateless, payload-neutral global private network to unify heterogeneous GPU clusters across providers for high-throughput inference, distributed prime-rl workloads, and cluster-to-cluster data movement.",
+      "published_at": "2026-12-07T00:00:00Z",
+      "first_seen": "2026-12-08T03:24:55Z",
+      "label": "infra",
+      "topics": [
+        "systems",
+        "hardware"
+      ],
+      "excerpt": "Sections: What makes wide-area GPU networking hard | Why existing tunnel options fell short | Stateless symmetry on a warm fabric | Nested mutual TLS and clean cluster boundaries | Redundancy and at-most-once failure attribution | Transport tuning and zero-drop drains | One payload-neutral fabric: cluster-to-cluster mesh and beyond | Built on Envoy Prime Intellect's Model Factory relies on a robust compute network for a wide range of training and inference workloads. To this end, we source GPU compute wherever it exists globally. Rather than confining ourselves to a single cloud provider or region, we sign capacity across bare-metal colocation cages, neoclouds, and partner datacenters scattered across continents. Our job on the infrastructure side is to wire that heterogeneous fleet into one fast, private compute fabric so we can put raw GPUs anywhere in the world to work on whatever needs them: high-throughput customer inference… When all of your compute lives inside one cloud VPC, wide-area networking comes out of the box. Across independent GPU providers, none of those primitives exist: we do not control the datacenter network, private peering is rarely available, and opening inbound firewall ports is usually off the table. We built a stateless, payload-neutral global private network to unify that fleet cleanly. Bare-metal GPU clusters sit behind carrier firewalls and multi-tenant NAT gateways outside our control, and a cluster's internet egress often leaves through a different metro than its physical racks. Negotiating static inbound endpoints or site-to-site VPNs with…"
+    },
+    {
+      "id": "dddf8991c6a3a8e9",
+      "source_id": "vllm",
+      "source_name": "vLLM Blog",
+      "url": "https://vllm.ai/blog/2026-12-07-sleep-whole-gpu",
+      "title": "vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB",
+      "summary": "A sleeping vLLM engine now leaves 3 MiB per GPU, down from 16,730 MiB, with sleep in 3–6 s and wake in 4–7 s after the first cycle and accuracy unchanged. Built with NVIDIA and Alibaba Cloud.",
+      "published_at": "2026-12-07T00:00:00Z",
+      "first_seen": "2026-12-08T03:24:55Z",
+      "label": "infra",
+      "topics": [
+        "hardware",
+        "inference",
+        "systems"
+      ],
+      "excerpt": "Sections: What this buys | Step 1: release what vLLM owns (→ 4,887 MiB) | Step 2: checkpoint each worker (4,887 → 3 MiB) | Step 3: remove the 128 MiB residue (→ 3 MiB on every GPU) | Step 4: beyond single-node TP, with NVIDIA | What runs with checkpoint | For library authors | Results In colocated RL, vLLM sleeps between rollouts so the trainer can use the GPUs. Anything vLLM leaves on a GPU while asleep is memory the trainer doesn't get. Together with NVIDIA and Alibaba Cloud, we took one setup, DeepSeek-V4.1-Flash with DP4EP4 on a GB300 node (driver 610), from 16,730 MiB on the busiest GPU during a level-1 sleep (level 1 keeps the weights in host memory and drops the KV cache) down to 3 MiB . After the first cycle, sleep takes 3–6 s and wake 4–7 s, and accuracy doesn't change. Figure 1: GPU memory per GPU while asleep, DeepSeek-V4.1-Flash DP4EP4. Each row builds on the row above. What is in vLLM today. Merged on main: no CUDA contexts in API servers ( vllm#67756 ), cudaHostAlloc backups ( vllm#72037 ), the graph pool release ( vllm#59909 ), NCCL suspend ( --enable-nccl-comm-suspend ) and CUDACheckpointExecutor for single-node TP ( vllm#64186 ). Still open in vLLM: locking the backups and worker memory ( vllm#72093 , vllm#67898 ), pinned staging ( vllm#67899 ) and NUMA binding for the executor ( vllm#67900 ). Checkpoint with DP + EP, which the DeepSeek runs below use, and the other setups in Step 4 need patches from our fork (aoshen02/vllm) and NCCL PRs that are still… The trainer gets every byte back. We trained a 46B dense model (Qwen3 architecture, 64 layers, hidden…"
+    },
+    {
+      "id": "f6b97c1c92927d79",
+      "source_id": "nebius",
+      "source_name": "Nebius",
+      "url": "https://nebius.com/blog/posts/interruptible-ai-workloads-spot-pricing",
+      "title": "10 AI workloads that cost about 60% less on spot GPUs",
+      "summary": "We ran ten common interruption-tolerant AI workloads, from batch LLM inference and synthetic video data to LoRA fine-tuning and protein structure prediction, and priced each job on Nebius preemptible VMs. At the week’s median spot price, each job cost about 60% less on spot than at the typical on-demand price; at the lowest, $0.79 per GPU-hour, about 83% less.",
+      "published_at": "2026-12-07T00:00:00Z",
+      "first_seen": "2026-12-08T03:24:55Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: Which AI workloads tolerate interruptions? Which AI workloads tolerate interruptions? | 1. Batch LLM inference 1. Batch LLM inference | 2. Synthetic data generation 2. Synthetic data generation | 3. Batch image generation 3. Batch image generation | 4. Batch video generation 4. Batch video generation | 5. LoRA fine-tuning with checkpoints 5. LoRA fine-tuning with checkpoints | 6. Hyperparameter sweeps 6. Hyperparameter sweeps | 7. Model evaluation 7. Model evaluation At the median spot price of one week in November 2026, ten common interruption-tolerant AI workloads, from batch LLM inference to protein structure prediction, cost about 60% less on Nebius preemptible VMs than at the typical on-demand price for NVIDIA H100. At that week’s lowest price, they cost about 83% less. They tolerate interruptions because nobody waits for the answer in real time and progress is saved to storage. Check the live spot prices and their 30-day history on our public price dashboards . The kinds of AI workloads that can tolerate interruptions include processing support tickets and documents in bulk, generating training data, images, and videos, fine-tuning and evaluating models, preparing data for RAG, and even predicting protein structures. These use cases power AI-native apps, internal enterprise processes, and the creation of new models. Today, a large amount of GPU compute is consumed by these types of interruptible AI workloads, which get less attention than large pre-training runs or real-time inference. Many of these workloads don’t need guaranteed capacity. They are not…"
+    },
+    {
+      "id": "b7ca6551fbaee762",
+      "source_id": "e2b",
+      "source_name": "E2B",
+      "url": "https://e2b.dev/resources/which-sandbox-can-pause-and-resume-a-coding-agent",
+      "title": "Which sandbox can pause and resume a coding agent with its state preserved?",
+      "summary": "An E2B sandbox can pause a coding agent and resume it with its filesystem, memory and running processes intact. Build a resumable Claude Code or Codex agent that costs nothing while it waits.",
+      "published_at": "2026-12-07T00:00:00Z",
+      "first_seen": "2026-12-08T03:24:55Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: Build a resumable coding agent on E2B | Before you start | 1. Clone a repo and start the agent | 2. Collect the result and pause the sandbox | 3. Hours later, resume the sandbox and the session | Resuming a Codex session | Get the full runnable example | FAQs An E2B sandbox can pause a coding agent and resume it with its filesystem, memory and running processes intact. A sandbox may resume an hour or even a month later and find the cloned repo, installed packages and a half-finished agent run exactly as you left them. Coding agents often work in bursts. For instance, an agent might open a pull request and wait a day for review, or work on a task in the morning that a user picks up again after lunch. Keeping a sandbox running during these gaps means paying for hours of idle compute, while killing it means losing the repo, build cache and the agent’s unfinished work. This guide explores how E2B enables coding agents to preserve their state across sessions without incurring idle compute costs. This walkthrough uses E2B's prebuilt claude template . For Codex, use the codex template and follow the adjustments in the Resuming a Codex session section. Resuming has two parts, and each needs its own ID. Sandbox.connect(sandboxId) resumes the paused sandbox with the repo, files and processes as they were. The agent's session files come back with the sandbox, but the agent starts a new conversation unless you tell it which one to continue. Pass the conversation's ID to claude -⁠-⁠resume for Claude Code or to codex exec resume for Codex. You need an E2B API key and an…"
+    },
+    {
+      "id": "748cae0eaccd8e86",
+      "source_id": "modular",
+      "source_name": "Modular Blog",
+      "url": "https://www.modular.com/blog/announcing-modular-research",
+      "title": "Announcing Modular Research",
+      "summary": "Our work builds on Mojo, our high-performance programming language; MAX, our AI compiler and runtime; and Modular Cloud, where these technologies power real-world AI workloads at scale. By bringing these layers together, we can explore ideas that are difficult to pursue in isolation and turn fundamental research into working systems.",
+      "published_at": "2026-12-06T00:00:00Z",
+      "first_seen": "2026-12-08T03:24:55Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Today, we're excited to announce Modular Research , a new arm of Modular focused on advancing the foundations of AI and computing. We believe the next generation of AI will require breakthroughs not just in models, but in how they are trained, programmed, compiled, and executed. At Modular, we have a unique opportunity to work across the entire stack: from frontier machine learning models to programming languages, compilers, runtimes, kernels, and hardware. Our work builds on Mojo, our high-performance programming language; MAX, our AI compiler and runtime; and Modular Cloud, where these technologies power real-world AI workloads at scale. By bringing these layers together, we can explore ideas that are difficult to pursue in isolation and turn fundamental research into working systems. Modular Research will span several interconnected areas. In frontier AI research , we'll explore new architectures, training methods, and inference techniques for large language models, diffusion models, and world models, pushing the boundaries of reasoning, generation, multimodal intelligence, and long-horizon interaction. In agentic development , we'll investigate how AI agents can autonomously design, write, optimize, debug, and verify software, including the tools and infrastructure needed to make agent-driven engineering effective. In programming languages and compilers , we'll rethink… In AI systems and inference , we'll explore new approaches to model serving, distributed execution, memory management, and increasingly autonomous workloads. And in kernels and computer architecture…"
+    },
     {
       "id": "4fae83403793704c",
       "source_id": "together",
@@ -7308,22 +7408,6 @@
       "excerpt": "Sections: DeepSeek on the DeepSWE Pareto Frontier | Under the hood: the new split activation architecture | The KV cache optimizations | Terminal-Bench 2.1: One point behind Astra at 12x cheaper | HLE and an oracle router eval | Get started with DeepSeek-V4.1-Flash Last week, Fireworks released the latest DeepSeek-V4.1-Flash . After putting it through a full suite of benchmarks, the results show it sets a new pareto frontier across key tradeoffs like quality, speed, and cost. On DeepSWE, it hits GPT-6 Astra-level coding accuracy at 1/15th the price per task. Developers often ask us how to pick the right model. The reality is that a model is just a single point on a map, but your application is a full system. AI capabilities are jagged, meaning a model that handles one task brilliantly might struggle with another. Because no single model wins across every scenario, workload design comes down to matching the right model to the right task, whether you need low-latency processing or deep computation for complex reasoning. Here is how DeepSeek-V4.1-Flash actually performs across different workloads and where it could fit into your stack. We evaluated the DeepSWE benchmark to see how models balance accuracy against cost per task. On quality, these four models are the same class. On DeepSWE, all four land within 0.7 points on pass@1, and our run-to-run variation is 1.4 to 3.2 points, so no model in this group is far ahead of the others on quality. The differentiation comes entirely on cost: DeepSeek-V4.1-Flash on Fireworks delivers the same accuracy band at $0.43 per task, 5.5x…"
     },
     {
-      "id": "bd5b159741b514e0",
-      "source_id": "vllm",
-      "source_name": "vLLM Blog",
-      "url": "https://vllm.ai/blog/2026-09-13-kimi-k3-performance-optimization",
-      "title": "Kimi K3 Performance Optimizations in vLLM: The Road to 2.8× Throughput",
-      "summary": "Kimi K3 serving optimizations across scheduling, KDA prefix caching, ReplaySSM state recovery, PD disaggregation and state offload, parallelism, MoE, and GPU kernels.",
-      "published_at": "2026-09-13T00:00:00Z",
-      "first_seen": "2026-11-15T07:22:28Z",
-      "label": "infra",
-      "topics": [
-        "inference",
-        "hardware"
-      ],
-      "excerpt": "Sections: Performance | End-to-end optimization examples | Adaptive scheduling budget | Internal KDA prefix checkpoints | Zero-copy mixed KDA batches | Deferred MXFP4 finalization | ReplaySSM: reconstruct the KDA state instead of storing it | Prefill/decode disaggregation and hybrid state offload Day-0 support got Kimi K3 running in vLLM. Efficient serving required another pass across the stack. KDA recurrent state, LatentMoE, MXFP4 expert kernels, speculative decoding, and TP/PP each exposed different bottlenecks; scheduler limits and small tensor copies could matter as much as a large GEMM. This post starts with the end-to-end result, then looks at four representative changes: adaptive speculative-token budgets, internal KDA prefix checkpoints, zero-copy mixed KDA batches, and deferred MXFP4 finalization. Also covered: ReplaySSM, prefill/decode disaggregation and cache offload, and decode context parallelism. The wider effort is tracked in Kimi K3 Performance Optimization #50587 . Measured with an 8K/1K workload with TP8, eight tokens DSpark speculation. Concurrency 1, 4, and 16. Comparison from v0.27.1 to commit 82a85dc1 (0913), tested on B300 node (CUDA 13.3). Note: Prefix caching was disabled in both runs because v0.27.1 had a known Kimi K3 prefix-caching issue fixed later. Low request counts left much of max_num_batched_tokens unused. PR #51725 : adaptive scheduled-token budget. PR #51726 : default limit from 8,192 to 16,384 for the high-memory GPU tier. On the reported 8K/1K workload: TTFT down 55%–65%, throughput up to 41.5%. Let's consider max_num_seqs=1024…"
-    },
-    {
       "id": "c7d3c8aeae425678",
       "source_id": "openai-eng",
       "source_name": "OpenAI Engineering",
@@ -9730,19 +9814,6 @@
       "excerpt": "Sections: What are the different types of reasoning | What is reasoning good for? | How much do most sessions benefit from reasoning? | Less Reasoning More Speed In 2024, o1, the world's first reasoning model, was released to the public by OpenAI, shortly followed by DeepSeek-R1 and o3. By 2025, almost every single model, regardless of where it had been developed or whether it was open or not, had support for reasoning. Reasoning, \"thinking,\" \"curfuffling,\" and \"cooking,\" were a force multiplier early on when LLMs were still discovering tool use. O1 and O3 were capable of crunching on problems for hours before returning mostly accurate responses. The technical term is \" test-time compute ,\" essentially expending more computer processing time to increase the accuracy of the output, the model will produce tokens arguing with, and questioning itself before giving the user an answer. During this same time period, benchmarks started saturating, AI had gotten better at structured outputs: \"tool calling,\" and the frontier had shifted towards agents that must act on your behalf and away from chat-like experiences. Agentic trajectories value the model's ability to quickly and precisely chain tool calls, and sometimes reasoning gets in the way of that. The longer a model thinks, the less space it has to tool call before compacting. Given how much progress we had in a single year, determining the cost of reasoning and it’s effect on performance won’t be so straight forward. An LLM can increase its own accuracy by using more compute during runtime. It does so by generating tokens…"
     },
     {
-      "id": "87f7f0c9d5c664e6",
-      "source_id": "together",
-      "source_name": "Together AI",
-      "url": "https://www.together.ai/blog/kimi-k2-7-code-vs-claude-fable-5",
-      "title": "Kimi K2.7 Code vs Claude Fable 5: Landing pages that cost 94% less",
-      "summary": "We generated 12 landing pages with Kimi K2.7 Code and Claude Fable 5. Kimi cost 94% less and scored within a few points on every page. Here's what actually moved the needle.",
-      "published_at": "2026-06-17T00:00:00Z",
-      "first_seen": "2026-11-15T07:22:28Z",
-      "label": "drop",
-      "topics": [],
-      "excerpt": "Sections: The prompts | Design inspiration MCP server | Costs per landing page | Comparing the results | Final thoughts We ran 12 landing pages through Kimi K2.7 Code and Claude Fable 5. Kimi cost 94% less and scored within a few points on nearly every page. Open-source models aren't just cheaper, they're genuinely competitive on quality. And the gap is closing faster than people realize. ‍ We ran an experiment where we had Kimi K2.7 Code and Claude Fable 5 each produce 12 landing pages for a side‑by‑side comparison. Overall, Kimi K2.7 Code cost about 94% less than Fable 5 and yielded similar-quality output, especially after we gave Kimi the right context with a design MCP. We published our findings on the OVSC website , along with all variants generated by Claude Opus 4.8, Claude Fable 5, and Kimi K2.7 Code. On average Kimi was ~16x cheaper than Fable and ~8x cheaper than Opus. The OVSC website lets you explore all the landing pages along with breakdowns of total costs, token usage, and generation time. To understand how we ran this experiment, we started by establishing a baseline and seeing what the model could produce from the prompt alone. We started with a small set of landing-page prompts across a few different categories, including B2B SaaS, a rooftop speakeasy, and a developer tool for SQL queries. Here's a sample of the prompts we used: We gave the same prompts to both Kimi K2.7 Code and Claude Fable 5. Here are the pages that these models created when asked to “Build a landing page for a developer tool that turns SQL queries into charts.” Unfortunately, both…"
-    },
-    {
       "id": "9c0d5057b8302233",
       "source_id": "modular",
       "source_name": "Modular Blog",
@@ -11627,19 +11698,6 @@
       "excerpt": "Sections: MAX: Great way to build high performance inference models | The New (Experimental) Model API and Development Workflow | Expanded Model and Hardware Support | Dynamic LoRA for Real-Time Specialization | Enhanced Apple Silicon GPU Support | Safer GPU Programming Today, we’re excited to release Modular Platform 25.7, an update that deepens our vision of a unified, high-performance compute layer for AI. With a fully open MAX Python API, an experimental next-generation modeling API, expanded hardware support for NVIDIA Grace superchips, and a safer, more capable Mojo GPU programming experience, this release moves us closer to an ecosystem where developers spend less time fighting infrastructure and more time advancing what AI can do. MAX continues to evolve into the fastest cross-vendor inference framework available. In 25.7, we’ve deepened MAX across three fronts: openness, modeling flexibility, and production-grade control. With this release, the entire Python interface to MAX is now fully open-source . This gives developers: We've been working hard to refine our APIs, enable a first class \"eager\" programming model, and really lean into the power of our next generation technology stack. It is now time to open up to more developers, so we are open sourcing the full API and starting to teach how to build MAX-native models. 25.7 introduces a redesigned Model API consisting of the new max.nn.module_v3 and max.experimental.tensor – together, they deliver our most significant modeling upgrade since MAX launched. Our new API gives developers an experience more aligned with…"
     },
     {
-      "id": "5517b0d98989f1d9",
-      "source_id": "modular",
-      "source_name": "Modular Blog",
-      "url": "https://www.modular.com/blog/tts-1-max-ranked-1-speech-model-on-artificial-analysis",
-      "title": "\"TTS 1 Max\" (powered by Modular Platform) Ranked #1 Speech Model on Artificial Analysis",
-      "summary": "Today the \"Inworld TTS 1 Max\" model (powered by the Modular Platform) is in #1 position on the Artificial Analysis speech leaderboard!",
-      "published_at": "2025-11-07T00:00:00Z",
-      "first_seen": "2026-11-15T07:22:28Z",
-      "label": "drop",
-      "topics": [],
-      "excerpt": "Sections: How the rankings happen | Model details After months of productive collaboration with Inworld , it’s great to see our engineering efforts getting recognized! Today the \"Inworld TTS 1 Max\" model (powered by the Modular Platform) is in #1 position on the Artificial Analysis speech leaderboard! Whoo-hoo! Artificial Analysis is the independent, authoritative benchmarking platform that comprehensively tests over 100 LLMs across intelligence, speed, and cost metrics. The platform measures real-world end-to-end performance across providers, tracking both proprietary and open-weight models, making it an essential resource for understanding true cost-performance tradeoffs in production environments. The Artificial Analysis Speech Arena ranks leading Text to Speech (TTS) models based on human preferences. In the arena, users compare two pieces of generated speech side by side and select their preferred output without knowing which models created them. The speech arena includes prompts across four real-world categories of prompts: Customer Service, Knowledge Sharing, Digital Assistants, and Entertainment. Inworld TTS 1 Max and Inworld TTS 1 (both powered by Modular) support 12 languages including English, Spanish, French, Korean, and Chinese, and voice cloning from 2-15 seconds of audio. Inworld TTS 1 processes ~153 characters per second of generation time on average, with the larger model, Inworld TTS 1 Max processing ~69 characters on average. Both models also support voice tags, allowing users to add emotion, delivery style, and non-verbal sounds, such as “whispering”…"
-    },
-    {
       "id": "be1a941a8f4b12c9",
       "source_id": "anthropic-eng",
       "source_name": "Anthropic Engineering",
@@ -12427,19 +12485,6 @@
       "excerpt": "Sections: An open source computer use agent | Technical challenges | Challenge 1: Security | Challenge 2: Clicking on things | Challenge 3: Reasoning | Digression: Agent frameworks are mostly useless | Challenge 4: Deploying niche LLMs | Challenge 5: Streaming the display I made this! It’s an LLM-powered tool that can use all the functionalities of a personal computer. It takes a command like “Search the internet for cute cat pictures” and uses LLM-based reasoning to operate the mouse and keyboard of the computer on autopilot. How is this different than other tools that exist already? It’s fully open source and uses only open weight models . That means that anyone can run and modify my project in any way. The computer use agent is a work in progress and has limited accuracy, but is showing noticeable improvement every few days. In this article, I’ll give you a tour of how it works. The short explanation is as follows: The agent takes many screenshots and asks Meta’s Llama 3.3 LLM what to do next (click, type, etc.) until the response is that that the task is finished. Technically, there are a few more components in the system. Here’s an in-depth flow chart of the program and all of the critical components: This schematic, of course, is just a snapshot of what I have right now, which took me about a month to develop. The LLMs and tools in the diagram will rapidly change as I experiment. To solve this, I had some pretty daunting challenges. The ideal environment to run an AI agent should be easy to use, performant, and secure. Giving an AI agent direct access to your…"
     },
     {
-      "id": "ea3cbdb73ad69c4c",
-      "source_id": "primeintellect",
-      "source_name": "Prime Intellect",
-      "url": "https://www.primeintellect.ai/blog/metagene",
-      "title": "METAGENE-1: Metagenomic Foundation Model",
-      "summary": "We are releasing a 7B parameter metagenomic foundation model designed for pandemic monitoring, trained on over 1.5T base pairs of DNA and RNA sequenced from wastewater.",
-      "published_at": "2025-01-06T00:00:00Z",
-      "first_seen": "2026-11-22T00:12:34Z",
-      "label": "drop",
-      "topics": [],
-      "excerpt": "Sections: Overview | Data | Performance | Safety | Team We are releasing a 7B parameter metagenomic foundation model designed for pandemic monitoring, trained on over 1.5T base pairs of DNA and RNA sequenced from wastewater. A collaboration between researchers at USC, Prime Intellect, and the Nucleic Acid Observatory . We pretrain METAGENE-1, a 7-billion-parameter autoregressive transformer language model, which we refer to as a metagenomic foundation model , on a novel corpus of diverse metagenomic DNA and RNA sequences comprising over 1.5 trillion base pairs. This dataset is sourced from a large collection of human wastewater samples, processed and sequenced using deep metagenomic (next-generation) sequencing methods. Unlike genomic models that focus on individual genomes or curated sets of specific species, the aim of METAGENE-1 is to capture the full distribution of genomic information present across the human microbiome. This model is designed to aid in public health applications relating to pandemic monitoring, pathogen detection, and early detection of emerging health threats. We carry out byte-pair encoding (BPE) tokenization on our dataset, tailored for metagenomic sequences, and then pretrain our model. We detail the pretraining data, tokenization strategy, and model architecture, highlighting the considerations and design choices that enable the effective modeling of metagenomic data, in our technical report . METAGENE-1 is trained on a newly collected metagenomic dataset comprising material from a very broad range ( e.g. , tens of thousands) of organisms, which…"
-    },
-    {
       "id": "f61d1571de9d9dec",
       "source_id": "flashinfer",
       "source_name": "FlashInfer",
@@ -12557,19 +12602,6 @@
       "url": "https://e2b.dev/resources/llama-3-1-with-code-interpreter-in-python",
       "title": "Llama 3.1 with code interpreter in Python",
       "summary": "Llama 3.1, the latest open-source model by Meta, features multi-step reasoning, integrated tool search, and a code interpreter. The LLM comes in three sizes: 8B, 70B, and 405B. Especially in the 405B version, Llama 3.1 challenges top LLMs in areas like general knowledge, math, tool use, and multilingual translation.",
-      "published_at": "2024-08-14T00:00:00Z",
-      "first_seen": "2026-11-22T00:12:34Z",
-      "label": "drop",
-      "topics": [],
-      "excerpt": "Sections: Approaches to run code with Llama 3.1 | 1. Built-in function calling support | 2. Manual approach with Markdown | Guide: Code interpreting with Llama 3.1 and E2B Code Interpreter SDK | Key links | Outline | Setup | 1. Prerequisites Llama 3.1, the latest open-source model by Meta, features multi-step reasoning, integrated tool search, and a code interpreter. The LLM comes in three sizes: 8B, 70B, and 405B. Especially in the 405B version, Llama 3.1 challenges top LLMs in areas like general knowledge, math, tool use, and multilingual translation. In this post, we will look closer at the code generation and code execution capabilities of Llama 3.1. We will give a step-by-step tutorial for securely running the LLM-generated code with E2B, in a Python or JavaScript/TypeScript version. Similar to other LLMs (e.g., GPT or Claude), there are two different options to generate code with Llama 3.1. You can utilize the built-in function calling support (if your LLM provider supports that), or you can add your own way to handle code generation. This approach is native to Llama 3.1 and easy to use. The function calling means that you are allowed to add “tools” that the LLM can decide to call. The tools are usually defined in JSON, detailing their name, description, and the necessary input schema required to execute Python code in a Jupyter notebook environment. It is recommended to pick 70B or 405B if you want to have a full conversation with function calling. Function calling doesn't necessarily imply code execution capabilities. Llama 3.1 models are trained to identify…"
-    },
-    {
-      "id": "d95bd25fb0c74c7e",
-      "source_id": "e2b",
-      "source_name": "E2B",
-      "url": "https://e2b.dev/resources/llama-3-1-with-code-interpreter-in-javascript",
-      "title": "Llama 3.1 with code interpreter in JavaScript",
-      "summary": "How to generate and securely execute code with Llama 3.1, including a step-by-step guide.",
       "published_at": "2024-08-14T00:00:00Z",
       "first_seen": "2026-11-22T00:12:34Z",
       "label": "drop",
