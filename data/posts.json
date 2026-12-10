@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T00:35:06Z",
-  "last_new_count": 18,
+  "generated_at": "2026-12-10T04:57:33Z",
+  "last_new_count": 19,
   "sources": [
     {
       "id": "vllm",
@@ -13,7 +13,7 @@
       "fetched_count": 50,
       "new_count": 1,
       "total_count": 50,
-      "last_checked": "2026-12-09T00:35:06Z"
+      "last_checked": "2026-12-10T04:57:33Z"
     },
     {
       "id": "lmsys",
@@ -26,7 +26,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-09T00:35:06Z"
+      "last_checked": "2026-12-10T04:57:33Z"
     },
     {
       "id": "modal",
@@ -37,9 +37,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 2,
+      "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-09T00:35:06Z"
+      "last_checked": "2026-12-10T04:57:33Z"
     },
     {
       "id": "baseten",
@@ -52,7 +52,7 @@
       "fetched_count": 11,
       "new_count": 0,
       "total_count": 22,
-      "last_checked": "2026-12-09T00:35:06Z"
+      "last_checked": "2026-12-10T04:57:33Z"
     },
     {
       "id": "fireworks",
@@ -62,10 +62,10 @@
       "monitor_url": "https://fireworks.ai/blog",
       "status": "ok",
       "error": null,
-      "fetched_count": 17,
+      "fetched_count": 16,
       "new_count": 1,
-      "total_count": 22,
-      "last_checked": "2026-12-09T00:35:06Z"
+      "total_count": 23,
+      "last_checked": "2026-12-10T04:57:33Z"
     },
     {
       "id": "together",
@@ -78,7 +78,7 @@
       "fetched_count": 50,
       "new_count": 8,
       "total_count": 50,
-      "last_checked": "2026-12-09T00:35:06Z"
+      "last_checked": "2026-12-10T04:57:33Z"
     },
     {
       "id": "anyscale",
@@ -89,9 +89,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 0,
+      "new_count": 1,
       "total_count": 50,
-      "last_checked": "2026-12-09T00:35:06Z"
+      "last_checked": "2026-12-10T04:57:33Z"
     },
     {
       "id": "skypilot",
@@ -104,7 +104,7 @@
       "fetched_count": 12,
       "new_count": 0,
       "total_count": 12,
-      "last_checked": "2026-12-09T00:35:06Z"
+      "last_checked": "2026-12-10T04:57:33Z"
     },
     {
       "id": "crusoe",
@@ -115,9 +115,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 12,
-      "new_count": 0,
-      "total_count": 19,
-      "last_checked": "2026-12-09T00:35:06Z"
+      "new_count": 1,
+      "total_count": 20,
+      "last_checked": "2026-12-10T04:57:33Z"
     },
     {
       "id": "pytorch",
@@ -130,7 +130,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 21,
-      "last_checked": "2026-12-09T00:35:06Z"
+      "last_checked": "2026-12-10T04:57:33Z"
     },
     {
       "id": "nvidia",
@@ -141,9 +141,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 3,
+      "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-09T00:35:06Z"
+      "last_checked": "2026-12-10T04:57:33Z"
     },
     {
       "id": "modular",
@@ -156,7 +156,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-09T00:35:06Z"
+      "last_checked": "2026-12-10T04:57:33Z"
     },
     {
       "id": "timdettmers",
@@ -169,7 +169,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 10,
-      "last_checked": "2026-12-09T00:35:06Z"
+      "last_checked": "2026-12-10T04:57:33Z"
     },
     {
       "id": "thinkingmachines-blog",
@@ -182,7 +182,7 @@
       "fetched_count": 8,
       "new_count": 0,
       "total_count": 8,
-      "last_checked": "2026-12-09T00:35:06Z"
+      "last_checked": "2026-12-10T04:57:33Z"
     },
     {
       "id": "humansand",
@@ -195,7 +195,7 @@
       "fetched_count": 3,
       "new_count": 0,
       "total_count": 3,
-      "last_checked": "2026-12-09T00:35:06Z"
+      "last_checked": "2026-12-10T04:57:33Z"
     },
     {
       "id": "anthropic-eng",
@@ -208,7 +208,7 @@
       "fetched_count": 24,
       "new_count": 0,
       "total_count": 25,
-      "last_checked": "2026-12-09T00:35:06Z"
+      "last_checked": "2026-12-10T04:57:33Z"
     },
     {
       "id": "lilianweng",
@@ -221,7 +221,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-09T00:35:06Z"
+      "last_checked": "2026-12-10T04:57:33Z"
     },
     {
       "id": "aleksagordic",
@@ -234,7 +234,7 @@
       "fetched_count": 15,
       "new_count": 0,
       "total_count": 15,
-      "last_checked": "2026-12-09T00:35:06Z"
+      "last_checked": "2026-12-10T04:57:33Z"
     },
     {
       "id": "semianalysis",
@@ -245,9 +245,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 20,
-      "new_count": 0,
-      "total_count": 25,
-      "last_checked": "2026-12-09T00:35:06Z"
+      "new_count": 1,
+      "total_count": 26,
+      "last_checked": "2026-12-10T04:57:33Z"
     },
     {
       "id": "cloudflare",
@@ -258,9 +258,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 20,
-      "new_count": 1,
-      "total_count": 32,
-      "last_checked": "2026-12-09T00:35:06Z"
+      "new_count": 3,
+      "total_count": 35,
+      "last_checked": "2026-12-10T04:57:33Z"
     },
     {
       "id": "netpreme",
@@ -273,7 +273,7 @@
       "fetched_count": 5,
       "new_count": 0,
       "total_count": 5,
-      "last_checked": "2026-12-09T00:35:06Z"
+      "last_checked": "2026-12-10T04:57:33Z"
     },
     {
       "id": "periodic",
@@ -286,7 +286,7 @@
       "fetched_count": 4,
       "new_count": 0,
       "total_count": 4,
-      "last_checked": "2026-12-09T00:35:06Z"
+      "last_checked": "2026-12-10T04:57:33Z"
     },
     {
       "id": "flashinfer",
@@ -299,7 +299,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 10,
-      "last_checked": "2026-12-09T00:35:06Z"
+      "last_checked": "2026-12-10T04:57:33Z"
     },
     {
       "id": "primeintellect",
@@ -312,7 +312,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-09T00:35:06Z"
+      "last_checked": "2026-12-10T04:57:33Z"
     },
     {
       "id": "openai-eng",
@@ -325,7 +325,7 @@
       "fetched_count": 25,
       "new_count": 0,
       "total_count": 25,
-      "last_checked": "2026-12-09T00:35:06Z"
+      "last_checked": "2026-12-10T04:57:33Z"
     },
     {
       "id": "gimlet",
@@ -338,7 +338,7 @@
       "fetched_count": 17,
       "new_count": 0,
       "total_count": 17,
-      "last_checked": "2026-12-09T00:35:06Z"
+      "last_checked": "2026-12-10T04:57:33Z"
     },
     {
       "id": "cerebras",
@@ -351,7 +351,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-09T00:35:06Z"
+      "last_checked": "2026-12-10T04:57:33Z"
     },
     {
       "id": "turbopuffer",
@@ -364,7 +364,7 @@
       "fetched_count": 17,
       "new_count": 0,
       "total_count": 17,
-      "last_checked": "2026-12-09T00:35:06Z"
+      "last_checked": "2026-12-10T04:57:33Z"
     },
     {
       "id": "friendli",
@@ -377,7 +377,7 @@
       "fetched_count": 13,
       "new_count": 0,
       "total_count": 13,
-      "last_checked": "2026-12-09T00:35:06Z"
+      "last_checked": "2026-12-10T04:57:33Z"
     },
     {
       "id": "fal",
@@ -390,7 +390,7 @@
       "fetched_count": 15,
       "new_count": 0,
       "total_count": 15,
-      "last_checked": "2026-12-09T00:35:06Z"
+      "last_checked": "2026-12-10T04:57:33Z"
     },
     {
       "id": "nebius",
@@ -402,8 +402,8 @@
       "error": null,
       "fetched_count": 12,
       "new_count": 1,
-      "total_count": 22,
-      "last_checked": "2026-12-09T00:35:06Z"
+      "total_count": 23,
+      "last_checked": "2026-12-10T04:57:33Z"
     },
     {
       "id": "lambda",
@@ -414,9 +414,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 10,
-      "new_count": 0,
-      "total_count": 13,
-      "last_checked": "2026-12-09T00:35:06Z"
+      "new_count": 1,
+      "total_count": 14,
+      "last_checked": "2026-12-10T04:57:33Z"
     },
     {
       "id": "e2b",
@@ -429,10 +429,136 @@
       "fetched_count": 50,
       "new_count": 1,
       "total_count": 50,
-      "last_checked": "2026-12-09T00:35:06Z"
+      "last_checked": "2026-12-10T04:57:33Z"
     }
   ],
   "posts": [
+    {
+      "id": "129a455ff3d510e1",
+      "source_id": "nebius",
+      "source_name": "Nebius",
+      "url": "https://nebius.com/blog/posts/commerce-intelligence-models",
+      "title": "Build, tune, or buy: A practical guide to commerce models",
+      "summary": "A practical guide to commerce models for retail ML teams: when to prompt and ground an existing model, fine-tune an open-weight one, continue pre-training, or train from scratch, with the data and compute each step needs. Includes eBay’s e-Llama and LiLiuM results and Shopify’s GraphQL specialist, which beat a frontier model at about 7× the speed and an estimated 90% lower serving cost.",
+      "published_at": null,
+      "first_seen": "2026-12-10T04:57:33Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: A commerce model learns from data that lives in the retailer’s systems A commerce model learns from… | Three architectural families of commerce models Three architectural families of commerce models | Four ways to build commerce intelligence Four ways to build commerce intelligence | 1. Prompt and ground an existing model 1. Prompt and ground an existing model | 2. Fine-tune an open-weight model 2. Fine-tune an open-weight model | 3. Continue pre-training on commerce data 3. Continue pre-training on commerce data | 4. Train a commerce model from scratch 4. Train a commerce model from scratch | Shopify’s model optimization flywheel Shopify’s model optimization flywheel Of the four ways to build commerce models, fine-tuning an open-weight model offers many retailers already running AI in production the strongest balance of control, cost, and engineering effort. At GTC Berlin, Shopify reported that its fine-tuned open models for GraphQL generation outperformed an unnamed frontier thinking model on task quality while answering requests approximately 7× faster at an estimated 90% lower serving cost. To see where your own workload sits, request a free proof of concept that benchmarks an open-weight model against your current approach. A general language model knows what a sofa is. It can describe the shape, compare upholstery, and explain why one design costs more than another. A commerce model has a different job. It needs to understand products in the context of consumer behavior: which sofa a particular shopper might buy, how price affects that decision, whether the…"
+    },
+    {
+      "id": "87d7fb61415156ff",
+      "source_id": "semianalysis",
+      "source_name": "SemiAnalysis",
+      "url": "https://newsletter.semianalysis.com/p/vlsi2026",
+      "title": "VLSI 2026: TSMC A16, Intel 18A-P, CFETs and High-NA EUV",
+      "summary": "VLSI 2026 roundup: Intel 18A-P claims over 18% lower power than 18A, TSMC A16 adds direct backside contacts, plus CFETs, High-NA stitching and 1000-layer NAND.",
+      "published_at": "2026-12-10T02:40:53Z",
+      "first_seen": "2026-12-10T04:57:33Z",
+      "label": "infra",
+      "topics": [
+        "hardware"
+      ],
+      "excerpt": "Sections: VLSI 2026 Roundup | Leading-Edge Logic | TSMC A16 & Super Power Rail - T1.5 | Intel 18A-P - T1.2 | Samsung SF2P - TFS2.3 | DTCO | Intel Backside Power Delivery & Thermal Mitigation - TFS2.2, T2.3 | Samsung SF2P Hyper Cells - JFS3.3 At last year’s VLSI, we learned about the details of Intel 18A for the first time, the future of DRAM architectures, and novel transistor architectures. VLSI is the most prescient semiconductor conference, focusing on the technologies coming to markets within the next few years, along with the moonshots for the decade ahead. This year, all three logic foundries showed updates to their Gate-All-Around (GAA) platforms, with TSMC’s A16, Intel’s 18A-P, and Samsung’s SF2P. Intel shared its learnings from designing and shipping products with backside power on Panther Lake, and Samsung shared its plans for future nodes’ design-technology co-optimization (DTCO). Beyond leading-edge logic, VLSI 2026 brought High-NA EUV stitching, the latest advancements in complementary FETs (CFETs), post-copper interconnects and beyond-silicon channels, new SRAM scaling schemes, a look at 1000-layer multi-bonded NAND, and prototypes for… Now that TSMC, Intel, and Samsung have all moved their production nodes onto GAA nanosheets, VLSI 2026 was all about half-node derivatives rather than new transistor architectures. The three foundries showed different approaches to backside power . TSMC jumped straight from frontside power on N2, revealed at IEDM 2024 , to direct backside contacts (DBC) on A16 across both logic and SRAM. Intel keeps the more indirect PowerVia…"
+    },
+    {
+      "id": "078690e4eb4861b7",
+      "source_id": "lambda",
+      "source_name": "Lambda",
+      "url": "https://lambda.com/blog/federated-llm-fine-tuning",
+      "title": "Communication-efficient federated LLM fine-tuning",
+      "summary": "Some of the most useful training data never leaves where it was created. Hospital records stay in the hospital. Messages stay on the phone. Federated learning was built for that: each client trains on its own data, and only model updates travel to a central server.",
+      "published_at": "2026-12-09T23:03:44Z",
+      "first_seen": "2026-12-10T04:57:33Z",
+      "label": "infra",
+      "topics": [
+        "training"
+      ],
+      "excerpt": "Sections: Fine-tune a tiny, well-chosen slice | Send scalars, sync often | Catch the clients that drift most | What the results show | Why it matters Some of the most useful training data never leaves where it was created. Hospital records stay in the hospital. Messages stay on the phone. Federated learning was built for that: each client trains on its own data, and only model updates travel to a central server. Doing that with a large language model is hard. Fine-tuning normally means backpropagation, and backpropagation needs memory most clients don't have. Then every client has to send its updates back, and for a model with billions of parameters, that's a lot of traffic. Zeroth-order (ZO) optimization helps with the first problem. It estimates gradients from forward passes alone, using small random nudges to the weights, so clients skip backpropagation entirely. But ZO across all of a model's parameters is slow and noisy. And when each client's data looks different from the others (what researchers call non-IID data), each one pulls the model in its own direction. That's client drift, and it slows the shared model down. Meerkat, a method from a paper accepted at ICLR 2026, the International Conference on Learning Representations, takes on both problems. The paper was co-authored by Lambda research scientist Jianwen Xie with researchers from Stevens Institute of Technology, Princeton University, Duke University, and Google. Meerkat restricts fine-tuning to an extremely sparse set of parameters, less than 0.1% of the model. The authors pick them by looking at which…"
+    },
+    {
+      "id": "635cc92de2e97649",
+      "source_id": "cloudflare",
+      "source_name": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/new-security-audit-skill/",
+      "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
+      "summary": "Our open source security-audit skill has a new version. It finds bugs that other open source tools miss, runs on any modern frontier model, and is built from everything we’ve learned finding bugs at scale.",
+      "published_at": "2026-12-09T20:27:24Z",
+      "first_seen": "2026-12-10T04:57:33Z",
+      "label": "infra",
+      "topics": [
+        "agents"
+      ],
+      "excerpt": "Sections: The excuses are expiring | Every “low severity” is some attacker’s step two | What we built | Where its knowledge comes from | How well it works | What to do with what it finds | Try it | Running it at scale Every security team is racing to find and fix vulnerabilities before AI-assisted attackers do. In June, before most teams had a playbook for this, we open-sourced security-audit-skill alongside our post on building a vulnerability research harness . It has since become the most-starred security skill on GitHub, with over 80,000 stars, so we thought it was time to repay the love and share a new and improved version. Today we’re releasing that new version open source, built from everything we’ve learned about finding bugs in source code. It doesn’t need access to a special cyber model: we built it to run on whatever modern frontier model you already use. It finds bugs that other open source tools miss, and tries to really come to grips with your codebase. A full audit of a typical service costs about $15 to $100 in model spend, so it’s feasible to do it even on large codebases. In our earlier blog posts, we talked about why a skill doesn’t really cut it, so why are we releasing a skill? Well, it’s not really a skill anymore. It’s kind of a harness pretending to be a skill. It’s much more efficient than the first version, and we’ve been running it at scale on our internal services to find and fix bugs before they become problems. “The only caller passes trusted input.” “It’s behind the firewall.” “It needs admin first.” Every team has a list of bugs that are…"
+    },
+    {
+      "id": "b7804f40c809e947",
+      "source_id": "cloudflare",
+      "source_name": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/freedom-on-the-net/",
+      "title": "Why Cloudflare supports Freedom House's Freedom on the Net",
+      "summary": "Global Internet freedom has declined for 16 consecutive years, and funding cuts threaten independent monitoring. Starting in 2027, Cloudflare will become the first private-sector lead sponsor of Freedom House’s Freedom on the Net report.",
+      "published_at": "2026-12-09T14:00:00Z",
+      "first_seen": "2026-12-10T04:57:33Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: What is Freedom House? | What is Freedom on the Net? | Helping build a better Internet Today, Cloudflare is announcing a new strategic partnership with Freedom House , the oldest American organization devoted to supporting and defending democracy around the world. Beginning in 2027, as part of a multi-year agreement, Cloudflare will serve as lead sponsor of Freedom House's Freedom on the Net , an annual assessment of human rights online, backed by a global network of researchers, legal experts, and advocates that together serve as a cornerstone of Internet freedom. The partnership is a first for both organizations. Since launching in 2009, Freedom on the Net has never had a lead sponsor from the private sector. For Cloudflare, while we have long provided free cybersecurity services to journalists and human rights defenders , and to protect democratic elections , we have never made this kind of commitment to a nonprofit organization. We see this as a genuine strategic partnership. Because of the reach of Cloudflare's global network, we see much of what is happening technically on the Internet, including shutdowns, anomalies, and cyberattacks, information that is publicly available through Cloudflare Radar . Freedom House provides essential context behind that data, offering deep legal, policy, and human rights expertise that explains not just what is happening, but why. This partnership also comes at a critical time. Freedom on the Net 2026: Seismic Shifts on the Global Internet found that Internet freedom declined for the 16th consecutive year. In addition, last…"
+    },
+    {
+      "id": "7bda6312b38a08bf",
+      "source_id": "cloudflare",
+      "source_name": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/consent-aware-rum-zaraz/",
+      "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
+      "summary": "Cloudflare RUM now integrates with our tag manager Zaraz, letting you collect performance data with visitor consent, including in the European Economic Area, the UK, and Switzerland. RUM excludes these regions by default on Free plans.",
+      "published_at": "2026-12-09T14:00:00Z",
+      "first_seen": "2026-12-10T04:57:33Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: Understand real-world performance beyond your test environment | Zaraz x RUM: from custom beacon code to managed, consent-aware loading | Put those measurements to work: investigating a shifting product page | Set up consent for RUM in Zaraz | Get ready to use RUM in Zaraz | Set up RUM through Zaraz Your website may load quickly on your laptop, but what do your visitors experience? A different device or browser, a slower connection, or a visitor on another continent can produce a very different result. Real User Monitoring (RUM) tools such as Cloudflare RUM answer that question with performance measurements taken from real visits. Cloudflare RUM is designed to be privacy-first : it sets no cookies. It does read performance information from the visitor’s browser, though, and in some jurisdictions that access alone requires consent, even when no cookies or personal data are involved. For that reason, the default setup on the Free plan excludes visitors in the European Economic Area (EEA), the United Kingdom, and Switzerland . That leaves out regions accounting for more than one in five HTTP requests observed by Cloudflare Radar , including every visitor who would have agreed to be measured. If your site is slow in… To make it easier to measure performance in these regions, while leaving the choice with each visitor, we are bringing Cloudflare RUM to Zaraz, our tag manager with a built-in consent management platform (CMP). You choose the regions where Zaraz asks for consent, and in those regions RUM runs only for visitors who agree. It uses the same consent flow as…"
+    },
+    {
+      "id": "4deec7c5af9824e9",
+      "source_id": "anyscale",
+      "source_name": "Anyscale / Ray",
+      "url": "https://www.anyscale.com/blog/building-a-multi-cloud-full-stack-ai-platform",
+      "title": "We’re staying independent to build a full-stack AI cloud",
+      "summary": "Anyscale and Nscale end acquisition agreement. Anyscale continues mission to build a full-stack AI platform to enable everyone to have frontier capabilities to build and run their own models.",
+      "published_at": "2026-12-09T00:00:00Z",
+      "first_seen": "2026-12-10T04:57:33Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: We want every team to have frontier capabilities | Our full-stack offering We’ve decided to walk away from the Nscale deal. We will continue to work with our cloud partners to bring this new offering to the market. Nothing changes for our customers. Ray continues to be open source under the PyTorch Foundation. Our customers want not only the software but also the compute as part of our platform, so we’re building it in with a full-stack offering. We harden our technology with the most demanding teams in the world, then make it easy for everyone else to do the same, with or without a big platform team. Proven at the frontier. Microsoft AI’s MAI models, NVIDIA’s Nemotron models, Z.ai’s GLM models, and recent models from Reflection and Mistral all use Ray for reinforcement learning. So does nearly every major open-source RL framework, including veRL, NeMo-RL, SkyRL and slime. Adoption in enterprise. Enterprises are following. Coinbase used Anyscale to post-train an open model that beats frontier models on both quality and cost. Notion expects to cut its embeddings infrastructure costs by more than 90% by running CPU and GPU steps together. Grab sped up model training by 10x on Anyscale. Expanding beyond LLMs. Teams aren’t only building their own language models. Physical AI is our fastest-growing segment, and robotics companies run some of the most demanding pipelines in AI, mixing huge volumes of video and sensor data with labeling, training, simulation, and evals. Bedrock Robotics grew its compute 85x in under a year on Ray. Torc Robotics moved five separate…"
+    },
+    {
+      "id": "531b875ea635d789",
+      "source_id": "vllm",
+      "source_name": "vLLM Blog",
+      "url": "https://vllm.ai/blog/2026-12-09-vllm-nvidia-nim-open-model-inference",
+      "title": "How vLLM and NVIDIA NIM Accelerate Open Model Inference",
+      "summary": "vLLM powers NVIDIA NIM deployments for a wide range of open models, with validated profiles for NVIDIA GPUs and Kubernetes deployment options through NVIDIA Dynamo.",
+      "published_at": "2026-12-09T00:00:00Z",
+      "first_seen": "2026-12-10T04:57:33Z",
+      "label": "infra",
+      "topics": [
+        "inference",
+        "hardware"
+      ],
+      "excerpt": "Sections: Community recipes and joint engineering efforts | Packaging vLLM recipes as NVIDIA NIM profiles | Scaling and enterprise deployment options | Contributing back to vLLM | Get started vLLM powers NVIDIA NIM deployments for a wide range of open language and vision-language models, including NVIDIA Nemotron 3.5 Super VL, MiniMax-M3, Qwen3.8-Flash-Next, and Kimi K3. NVIDIA NIM packages vLLM with validated profiles for specific models and GPUs, so developers can start with a tuned serving configuration when a compatible optimized profile is available. When open model weights land, the hard question every team asks next is: how do I run and serve this model, on my hardware, for my workload efficiently? Answering it has traditionally meant reading a model card, guessing at engine flags, benchmarking, and repeating until the numbers look acceptable. Through vLLM Recipes , the community maintains structured, per-model serving guides that specify the exact configuration for a given model and hardware target, covering NVIDIA H100, H200, B200, B300, and Grace Blackwell systems. Each recipe captures what actually matters in practice: the quantization format, parallelism strategy, context length, whether speculative decoding applies, and whether prefill and decode should be disaggregated. Developers pick a model and a hardware target and copy the vllm serve command that runs. The recipes are also published as machine-readable JSON so tools and… Much of the performance those recipes encode comes from joint engineering efforts between vLLM and NVIDIA engineering teams. Enabling…"
+    },
+    {
+      "id": "283293c30bb42c41",
+      "source_id": "fireworks",
+      "source_name": "Fireworks AI",
+      "url": "https://fireworks.ai/blog/no-gpu-train-and-serve-your-own-models",
+      "title": "No-GPU: Train and serve your own models, pay per token",
+      "summary": "Get specialized models into production without thinking about GPUs. Specialized Model Inference lets you test and serve trained adapters on serverless inference, with per-token pricing and no idle serving charge.",
+      "published_at": "2026-12-09T00:00:00Z",
+      "first_seen": "2026-12-10T04:57:33Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: Control your training loop. Test your next idea faster. | Shorten the path from experiment to production | Get optimized serving without tuning the stack yourself | Build a business around your model | Start training and serving You train your own model because you see a way to make your product better. You want to spend your time and budget testing those ideas and bringing the improvements to users. But getting a promising checkpoint into your application can mean choosing GPUs, sizing a deployment, and paying for capacity around the clock, even when you’re only testing or serving occasional requests. Today, we’re making that path simpler with Specialized Model Inference, now generally available on Fireworks. Together with the Serverless Training API, it lets you train, evaluate, and serve your models in production without managing GPUs. You control your training loop and decide what to ship. Fireworks runs and optimizes training, sampling, and serving, with per-token pricing and no idle serving charges. Specialized Model Inference supports LoRA adapters for Muse Glimmer 30B, GLM-5.3-Flash, and Kimi K3 whether trained on Fireworks or elsewhere. Move from testing your model in your application to serving users without a separate deployment step. Your adapters stay private to your account. To help you get started, training on Inkling 2 Small and GLM-5.3-Flash is free through January 7. The Serverless Training API lets you bring your data, define your loss or reward, and control your training loop. Adapt your approach as results come in, without wasting time and…"
+    },
     {
       "id": "764965d0975f34c6",
       "source_id": "cloudflare",
@@ -492,6 +618,21 @@
         "agents"
       ],
       "excerpt": "Sections: Model design and decoding for long-context inference | See Amazon Ergo in action | Software optimizations for responsive agentic inference | Optimized performance on NVIDIA Vera Rubin NVL72 and NVIDIA GB300 NVL72 | Serve with SGLang or vLLM | Deploy with NVIDIA NIM | Scale with NVIDIA Dynamo | Post-train Amazon Ergo Serve more coding-agent workloads at the same per-user token rate with Amazon Ergo on NVIDIA Vera Rubin NVL72. Long-running coding tasks require an agent to work across source files, consult documentation, and repeatedly edit and test its changes. Serving many of these agents means keeping individual sessions responsive while sustaining high total throughput. Amazon Ergo, a new open-weights model from Amazon Frontier Model Research, is built for software engineering and long-running agentic workflows. It has 1.1 trillion total parameters, 55 billion active parameters per token, and a context window of up to 1 million tokens. NVIDIA engineers worked with RadixArk and the SGLang team to reduce GPU execution overhead, improve communication across GPUs during expert execution, and reuse cached context across agent turns. This post explains those optimizations, examines their performance, and shows where to find recipes for post-training and serving Ergo on NVIDIA platforms. Ergo’s design reduces the computation and key-value (KV) cache memory needed for long-context inference: In Video 1, Ergo migrates a legacy application to a new framework version, running on 8 NVIDIA B200 GPUs. Given the full codebase and documentation for both framework versions, it…"
+    },
+    {
+      "id": "8f60a2c5f225111e",
+      "source_id": "crusoe",
+      "source_name": "Crusoe Blog",
+      "url": "https://www.crusoe.ai/resources/blog/deepseek-v4-1-flash-now-faster-on-crusoe-cloud",
+      "title": "Fast tier for Serverless Inference: DeepSeek V4.1 Flash",
+      "summary": "Crusoe Cloud's new Fast tier serves DeepSeek V4.1 Flash at more than 2.5x the output speed of Standard tier, with the same weights and output quality.",
+      "published_at": "2026-12-08T00:00:00Z",
+      "first_seen": "2026-12-10T04:57:33Z",
+      "label": "infra",
+      "topics": [
+        "inference"
+      ],
+      "excerpt": "Sections: What Fast tier gives you: Faster token output | How it works | Benchmark example: Fast tier vs Standard tier | What the numbers show from this benchmark | Fast tier and Standard tier at a glance | Which tier fits your workload | Use Fast tier on OpenRouter | Pricing DeepSeek V4.1 Flash is the first model available in Crusoe Cloud's new Fast tier for Serverless Inference. Fast tier generates output tokens more than 2.5x faster than the Standard tier, up to 1000 tokens per second on DeepSeek V4.1 Flash. It serves the same model weights at the same output quality as Standard, and only takes one parameter change to turn on. Some LLM inference requests can wait. Others require real-time responses to the person or agent on the other end. Think a coding agent mid-edit, a voice agent mid-sentence, or a support chatbot at peak hour. End users feel the latency of slow tokens right away. Agents do not wait well. A coding agent that runs 30 tool calls in a loop pays the model's output speed 30 times, and a chat product that streams at 40 tokens per second feels slow next to one that streams at close to 1,000. For these workloads, tokens per second is the product. Until now, Serverless Inference on Crusoe Cloud ran every request in the Standard tier. Today we are adding a new tier for highly-interactive workloads that require faster inference - Fast tier. DeepSeek V4.1 Flash is the first model available on this fast inference tier. The model weights and output quality don't change, and it only takes one parameter change to switch from Standard serving to Fast. Try it here…"
     },
     {
       "id": "25e4053b6a446fbc",
@@ -7435,22 +7576,6 @@
       "excerpt": "Sections: TL;DR | Two kernel families | vLLM integration | Kernel optimizations | Indexed kernels | Grouped SM90 kernels | Measurements | End-to-end serving Novita AI has open-sourced Chord , a high-performance W4A16 MoE CUDA operator for BF16 activations, INT4 weights and group-32 scales. Built for Kimi K2.x serving shapes, its indexed path exposes the Humming-compatible humming import root, selected with --quantization humming on compatible vLLM revisions. Integration of the grouped operators with vLLM's Humming backend is still a work in progress. Measured per layer against public Humming's matching path: Figure 1. Per-call latency against public Humming across the six measured scenarios, lower is better. Read each panel on its own: the B300 decode panel compares against an untuned Humming default because public Humming ships no SM100/SM103 tuning table, while every H200 panel is tuned-to-tuned. Chart from the Chord repository ; full tables in docs/performance.md . The idea behind these numbers is that one W4A16 MoE kernel cannot be right for every request. Routed tokens per expert varies by orders of magnitude between prefill and decode, and it is that quantity, not total token count, that decides which schedule wins. Chord picks the schedule from the shape it is actually given. These are kernel-level measurements, not a promise of the same end-to-end gain for every workload. Full tables, shape definitions and timing methodology are in docs/performance.md and docs/benchmarking.md . Code and kernel tables in this post refer to 7ca91d8 (September 14, 2026). The current…"
     },
     {
-      "id": "58b5234ee6a569cf",
-      "source_id": "vllm",
-      "source_name": "vLLM Blog",
-      "url": "https://vllm.ai/blog/2026-09-15-kimi-k3-dspark",
-      "title": "How we trained the fastest DSpark for Kimi-K3 using GB300 NVL72",
-      "summary": "In June, DeepSeek shipped DSpark , an extension to the DFlash block-level speculative decoding algorithm. The new algorithm promised stronger intertoken coherence and therefore better acceptance lengths. But the real question for the open-source community is always the same: can you train it, package it, and deploy it without a PhD student babysitting the checkpoint?",
-      "published_at": "2026-09-15T00:00:00Z",
-      "first_seen": "2026-11-15T07:22:28Z",
-      "label": "infra",
-      "topics": [
-        "inference",
-        "hardware"
-      ],
-      "excerpt": "Sections: What Is DSpark? | Performance During Inference | Hardware Setup | Extracting Hidden States at Scale | Training Kimi K3 DSpark | Conclusion In June, DeepSeek shipped DSpark , an extension to the DFlash block-level speculative decoding algorithm. The new algorithm promised stronger intertoken coherence and therefore better acceptance lengths. But the real question for the open-source community is always the same: can you train it, package it, and deploy it without a PhD student babysitting the checkpoint? Thanks to the vLLM Project's Speculators training library , the answer is a resounding yes! With Speculators it’s easy to train, package, and deploy DSpark draft models in a standard, Hugging Face-compatible format that vLLM loads directly. The implementation has already been validated on Qwen3.6-35B-A3B , Gemma-4-31B-it , GLM-5.2 , and more. This blog post explores how we extended our training library to support Kimi K3, a 2.8T-parameter frontier model. Our new DSpark speculator boosts single-stream interactivity from ~110 to ~435 tok/s/user on math reasoning, while delivering up to ~3.5×… Figure 1. The Kimi K3 DSpark speculator raises both single-stream interactivity and aggregate output throughput on math reasoning workloads. Large language models generate text one token per forward pass. Speculative decoding accelerates this process by having a lightweight drafter propose several tokens, which the full target model verifies together. EAGLE-3 is a strong baseline, but it still drafts autoregressively: seven proposed tokens require seven sequential drafting…"
-    },
-    {
       "id": "83313c4470c23c81",
       "source_id": "semianalysis",
       "source_name": "SemiAnalysis",
@@ -9397,21 +9522,6 @@
         "systems"
       ],
       "excerpt": "Sections: A single substrate for distributed data processing and machine learning | Object Spilling | Library Integrations | PySpark on Ray | Dask on Ray | Modin DataFrames | Mars on Ray | Conclusion This blog post highlights two features in the latest Ray 1.2 release: native support for spilling to external storage, and support for libraries from the Python data processing ecosystem, including integrations for PySpark and Dask. Over the past couple years, we’ve heard from many Ray users that they wish to incorporate parallel data processing more directly into their Python applications. These use cases range from processing input CSVs faster to shuffling hundreds of terabytes of ML input data (distributed ETL). The common desire is to stitch together an application with data processing and ML components in a single Python program, without needing to worry about setting up, maintaining, and gluing together separate clusters or services. Rather than write another DataFrames library for Ray, we're focusing on supporting the integration of other frameworks so that you can Break down compute silos: Invoke data processing APIs like Dask DataFrames directly from application code alongside ML libraries like Tune, XGBoost, and Horovod. Leverage distributed memory: Automatic object spilling enables data library developers and users to take advantage of Ray’s shared-memory object store. The status quo for many teams today is to use workflow orchestrators such as Airflow or Kubeflow to stitch distributed programs together. This enables use cases such as: Running training jobs on the…"
-    },
-    {
-      "id": "730ee195d82d6b29",
-      "source_id": "anyscale",
-      "source_name": "Anyscale / Ray",
-      "url": "https://www.anyscale.com/blog/building-highly-available-and-scalable-online-applications-on-ray-at-ant",
-      "title": "Building Highly Available and Scalable Online Applications on Ray at Ant Group",
-      "summary": "Learn how Ant Group built highly available, scalable online applications with Ray, using multi-cluster architecture, autoscaling, and distributed services.",
-      "published_at": "2026-07-10T00:00:00Z",
-      "first_seen": "2026-11-15T07:22:28Z",
-      "label": "infra",
-      "topics": [
-        "systems"
-      ],
-      "excerpt": "Sections: First Use Case: Online Distributed Computation | Why Ray? | Other Online Use Cases | Design goals of generic online computation / learning framework) | Overall architecture | Some Key Designs | Summary | Future plans Ant Group has developed Ant Ray Serving which is an online service framework based on Ray , which provides users with a Serverless platform to publish Java/Python code as online services. The platform provides users with basic capabilities such as deployment, scaling, traffic routing, and monitoring. This allows users to focus on their own business logic and use Ray's distributed capabilities to develop online applications. Ray provides a simple and easy-to-use distributed API, flexible scheduling and other capabilities, so that Ant Ray Serving and its users can quickly build a distributed application on this basis, and provide reliable services. Up to now, 5 different usage scenarios have been supported within Ant and Alibaba. Ant Ray Serving has reached a scale of 60,000 cores and 5,000 nodes, and has participated in many years of Double Eleven, Double Twelve, and Chineses New Year’s promotion scenarios. In this article, we will introduce how Ant's Ray Serving team designed this framework, what work has been done to make it highly available and easy to expand, and its relationship with Ray Serve . Let us first introduce the first problem we encountered. In 2018 or so, our colleagues in the Ant payment department encountered some computational problems. They developed a system to calculate the indicators and strategies for payment institutions which…"
     },
     {
       "id": "6cac9653c9424a94",
