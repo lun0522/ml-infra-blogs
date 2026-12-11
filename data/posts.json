@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T04:57:33Z",
-  "last_new_count": 19,
+  "generated_at": "2026-12-11T07:01:12Z",
+  "last_new_count": 25,
   "sources": [
     {
       "id": "vllm",
@@ -11,9 +11,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 1,
+      "new_count": 2,
       "total_count": 50,
-      "last_checked": "2026-12-10T04:57:33Z"
+      "last_checked": "2026-12-11T07:01:12Z"
     },
     {
       "id": "lmsys",
@@ -26,7 +26,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-10T04:57:33Z"
+      "last_checked": "2026-12-11T07:01:12Z"
     },
     {
       "id": "modal",
@@ -37,9 +37,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 0,
+      "new_count": 1,
       "total_count": 50,
-      "last_checked": "2026-12-10T04:57:33Z"
+      "last_checked": "2026-12-11T07:01:12Z"
     },
     {
       "id": "baseten",
@@ -49,10 +49,10 @@
       "monitor_url": "https://www.baseten.co/blog/",
       "status": "ok",
       "error": null,
-      "fetched_count": 11,
-      "new_count": 0,
-      "total_count": 22,
-      "last_checked": "2026-12-10T04:57:33Z"
+      "fetched_count": 13,
+      "new_count": 3,
+      "total_count": 25,
+      "last_checked": "2026-12-11T07:01:12Z"
     },
     {
       "id": "fireworks",
@@ -64,8 +64,8 @@
       "error": null,
       "fetched_count": 16,
       "new_count": 1,
-      "total_count": 23,
-      "last_checked": "2026-12-10T04:57:33Z"
+      "total_count": 24,
+      "last_checked": "2026-12-11T07:01:12Z"
     },
     {
       "id": "together",
@@ -78,7 +78,7 @@
       "fetched_count": 50,
       "new_count": 8,
       "total_count": 50,
-      "last_checked": "2026-12-10T04:57:33Z"
+      "last_checked": "2026-12-11T07:01:12Z"
     },
     {
       "id": "anyscale",
@@ -91,7 +91,7 @@
       "fetched_count": 50,
       "new_count": 1,
       "total_count": 50,
-      "last_checked": "2026-12-10T04:57:33Z"
+      "last_checked": "2026-12-11T07:01:12Z"
     },
     {
       "id": "skypilot",
@@ -104,7 +104,7 @@
       "fetched_count": 12,
       "new_count": 0,
       "total_count": 12,
-      "last_checked": "2026-12-10T04:57:33Z"
+      "last_checked": "2026-12-11T07:01:12Z"
     },
     {
       "id": "crusoe",
@@ -115,9 +115,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 12,
-      "new_count": 1,
+      "new_count": 0,
       "total_count": 20,
-      "last_checked": "2026-12-10T04:57:33Z"
+      "last_checked": "2026-12-11T07:01:12Z"
     },
     {
       "id": "pytorch",
@@ -128,9 +128,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 10,
-      "new_count": 0,
-      "total_count": 21,
-      "last_checked": "2026-12-10T04:57:33Z"
+      "new_count": 2,
+      "total_count": 23,
+      "last_checked": "2026-12-11T07:01:12Z"
     },
     {
       "id": "nvidia",
@@ -143,7 +143,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-10T04:57:33Z"
+      "last_checked": "2026-12-11T07:01:12Z"
     },
     {
       "id": "modular",
@@ -156,7 +156,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-10T04:57:33Z"
+      "last_checked": "2026-12-11T07:01:12Z"
     },
     {
       "id": "timdettmers",
@@ -169,7 +169,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 10,
-      "last_checked": "2026-12-10T04:57:33Z"
+      "last_checked": "2026-12-11T07:01:12Z"
     },
     {
       "id": "thinkingmachines-blog",
@@ -182,7 +182,7 @@
       "fetched_count": 8,
       "new_count": 0,
       "total_count": 8,
-      "last_checked": "2026-12-10T04:57:33Z"
+      "last_checked": "2026-12-11T07:01:12Z"
     },
     {
       "id": "humansand",
@@ -195,7 +195,7 @@
       "fetched_count": 3,
       "new_count": 0,
       "total_count": 3,
-      "last_checked": "2026-12-10T04:57:33Z"
+      "last_checked": "2026-12-11T07:01:12Z"
     },
     {
       "id": "anthropic-eng",
@@ -208,7 +208,7 @@
       "fetched_count": 24,
       "new_count": 0,
       "total_count": 25,
-      "last_checked": "2026-12-10T04:57:33Z"
+      "last_checked": "2026-12-11T07:01:12Z"
     },
     {
       "id": "lilianweng",
@@ -221,7 +221,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-10T04:57:33Z"
+      "last_checked": "2026-12-11T07:01:12Z"
     },
     {
       "id": "aleksagordic",
@@ -234,7 +234,7 @@
       "fetched_count": 15,
       "new_count": 0,
       "total_count": 15,
-      "last_checked": "2026-12-10T04:57:33Z"
+      "last_checked": "2026-12-11T07:01:12Z"
     },
     {
       "id": "semianalysis",
@@ -245,9 +245,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 20,
-      "new_count": 1,
+      "new_count": 0,
       "total_count": 26,
-      "last_checked": "2026-12-10T04:57:33Z"
+      "last_checked": "2026-12-11T07:01:12Z"
     },
     {
       "id": "cloudflare",
@@ -259,8 +259,8 @@
       "error": null,
       "fetched_count": 20,
       "new_count": 3,
-      "total_count": 35,
-      "last_checked": "2026-12-10T04:57:33Z"
+      "total_count": 38,
+      "last_checked": "2026-12-11T07:01:12Z"
     },
     {
       "id": "netpreme",
@@ -270,10 +270,10 @@
       "monitor_url": "https://netpreme.com/sitemap.xml",
       "status": "ok",
       "error": null,
-      "fetched_count": 5,
-      "new_count": 0,
-      "total_count": 5,
-      "last_checked": "2026-12-10T04:57:33Z"
+      "fetched_count": 6,
+      "new_count": 1,
+      "total_count": 6,
+      "last_checked": "2026-12-11T07:01:12Z"
     },
     {
       "id": "periodic",
@@ -286,7 +286,7 @@
       "fetched_count": 4,
       "new_count": 0,
       "total_count": 4,
-      "last_checked": "2026-12-10T04:57:33Z"
+      "last_checked": "2026-12-11T07:01:12Z"
     },
     {
       "id": "flashinfer",
@@ -299,7 +299,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 10,
-      "last_checked": "2026-12-10T04:57:33Z"
+      "last_checked": "2026-12-11T07:01:12Z"
     },
     {
       "id": "primeintellect",
@@ -312,7 +312,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-10T04:57:33Z"
+      "last_checked": "2026-12-11T07:01:12Z"
     },
     {
       "id": "openai-eng",
@@ -325,7 +325,7 @@
       "fetched_count": 25,
       "new_count": 0,
       "total_count": 25,
-      "last_checked": "2026-12-10T04:57:33Z"
+      "last_checked": "2026-12-11T07:01:12Z"
     },
     {
       "id": "gimlet",
@@ -338,7 +338,7 @@
       "fetched_count": 17,
       "new_count": 0,
       "total_count": 17,
-      "last_checked": "2026-12-10T04:57:33Z"
+      "last_checked": "2026-12-11T07:01:12Z"
     },
     {
       "id": "cerebras",
@@ -351,7 +351,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-10T04:57:33Z"
+      "last_checked": "2026-12-11T07:01:12Z"
     },
     {
       "id": "turbopuffer",
@@ -364,7 +364,7 @@
       "fetched_count": 17,
       "new_count": 0,
       "total_count": 17,
-      "last_checked": "2026-12-10T04:57:33Z"
+      "last_checked": "2026-12-11T07:01:12Z"
     },
     {
       "id": "friendli",
@@ -375,9 +375,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 13,
-      "new_count": 0,
-      "total_count": 13,
-      "last_checked": "2026-12-10T04:57:33Z"
+      "new_count": 1,
+      "total_count": 14,
+      "last_checked": "2026-12-11T07:01:12Z"
     },
     {
       "id": "fal",
@@ -390,7 +390,7 @@
       "fetched_count": 15,
       "new_count": 0,
       "total_count": 15,
-      "last_checked": "2026-12-10T04:57:33Z"
+      "last_checked": "2026-12-11T07:01:12Z"
     },
     {
       "id": "nebius",
@@ -401,9 +401,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 12,
-      "new_count": 1,
+      "new_count": 0,
       "total_count": 23,
-      "last_checked": "2026-12-10T04:57:33Z"
+      "last_checked": "2026-12-11T07:01:12Z"
     },
     {
       "id": "lambda",
@@ -415,8 +415,8 @@
       "error": null,
       "fetched_count": 10,
       "new_count": 1,
-      "total_count": 14,
-      "last_checked": "2026-12-10T04:57:33Z"
+      "total_count": 15,
+      "last_checked": "2026-12-11T07:01:12Z"
     },
     {
       "id": "e2b",
@@ -429,22 +429,167 @@
       "fetched_count": 50,
       "new_count": 1,
       "total_count": 50,
-      "last_checked": "2026-12-10T04:57:33Z"
+      "last_checked": "2026-12-11T07:01:12Z"
     }
   ],
   "posts": [
     {
-      "id": "129a455ff3d510e1",
-      "source_id": "nebius",
-      "source_name": "Nebius",
-      "url": "https://nebius.com/blog/posts/commerce-intelligence-models",
-      "title": "Build, tune, or buy: A practical guide to commerce models",
-      "summary": "A practical guide to commerce models for retail ML teams: when to prompt and ground an existing model, fine-tune an open-weight one, continue pre-training, or train from scratch, with the data and compute each step needs. Includes eBay’s e-Llama and LiLiuM results and Shopify’s GraphQL specialist, which beat a frontier model at about 7× the speed and an estimated 90% lower serving cost.",
-      "published_at": null,
-      "first_seen": "2026-12-10T04:57:33Z",
+      "id": "997034f0f4f0efdf",
+      "source_id": "friendli",
+      "source_name": "FriendliAI",
+      "url": "https://friendli.ai/blog/glm-5.3-or-glm-5.4",
+      "title": "GLM-5.3 or GLM-5.4? Choosing the Right Model for your Agents",
+      "summary": "GLM-5.4 vs. GLM-5.3: compare architecture, benchmarks, pricing, and use cases to choose the right model for your agents and apps. Both are live on FriendliAI Model APIs.",
+      "published_at": "2026-12-11T00:00:00Z",
+      "first_seen": "2026-12-11T07:01:12Z",
       "label": "drop",
       "topics": [],
-      "excerpt": "Sections: A commerce model learns from data that lives in the retailer’s systems A commerce model learns from… | Three architectural families of commerce models Three architectural families of commerce models | Four ways to build commerce intelligence Four ways to build commerce intelligence | 1. Prompt and ground an existing model 1. Prompt and ground an existing model | 2. Fine-tune an open-weight model 2. Fine-tune an open-weight model | 3. Continue pre-training on commerce data 3. Continue pre-training on commerce data | 4. Train a commerce model from scratch 4. Train a commerce model from scratch | Shopify’s model optimization flywheel Shopify’s model optimization flywheel Of the four ways to build commerce models, fine-tuning an open-weight model offers many retailers already running AI in production the strongest balance of control, cost, and engineering effort. At GTC Berlin, Shopify reported that its fine-tuned open models for GraphQL generation outperformed an unnamed frontier thinking model on task quality while answering requests approximately 7× faster at an estimated 90% lower serving cost. To see where your own workload sits, request a free proof of concept that benchmarks an open-weight model against your current approach. A general language model knows what a sofa is. It can describe the shape, compare upholstery, and explain why one design costs more than another. A commerce model has a different job. It needs to understand products in the context of consumer behavior: which sofa a particular shopper might buy, how price affects that decision, whether the…"
+      "excerpt": "Sections: What Changed from GLM-5.3 to GLM-5.4 | How the Two Models Compare on Public Leaderboards | Pricing and Serving on FriendliAI | Which Model Fits Your Workload | What each model is designed for | What the benchmarks show today | Where GLM-5.4 pulls ahead | What to validate before you switch GLM-5.3 and GLM-5.4 are both ~750B-class, both support a 1M-token context window, and switching between them is a one-word model ID change on FriendliAI. But they reach their gains in very different ways, and that matters for which one belongs in your agent or app. Here's what's known so far, and how to decide. GLM-5.3 (August 2026) kept GLM-5.2's base model and scaled further by post-training. The result was a big jump in agentic coding: Z.ai reported 88.2 on Terminal-Bench 2.1 , 28.3 on Terminal-Bench 3.0 , 66.9 on DeepSWE v1.1 , and a leading 84.5% on CyberGym , plus a 50% improvement over GLM-5.2 on its in-house Code Bench. It is text-in, text-out, and its weights are openly available under Z.ai’s custom GLM-5.3 License. GLM-5.4 (available December 2nd) changes the architecture itself. As Z.ai's first Loop Transformer, it runs a block of layers twice, with the second pass refining the first, adding depth without adding parameters. Z.ai says the second pass reuses the first pass's KV cache, keeping 1M-context costs close to GLM-5.3's. GLM-5.4 also brings native vision to a GLM flagship for the first time, accepting text, image, and video input. Z.ai frames the release as the start of \"Generalized Coding\": using code to build games, 3D models, video, and CAD, not just…"
+    },
+    {
+      "id": "346eb9d83b27215f",
+      "source_id": "baseten",
+      "source_name": "Baseten Blog",
+      "url": "https://www.baseten.co/blog/audited-zero-data-retention-for-inference/",
+      "title": "Audited zero data retention for inference",
+      "summary": "Baseten's inference products are ZDR by default. Zero data retention (ZDR) is the hot topic in inference right now, and rightfully so. Customers send inference providers some of their most sensitive data and workloads. Often, this includes data from their own end-users. With agent-led attacks increasing the volume of breaches in the past months, companies have turned their attention towards exactly what data…",
+      "published_at": "2026-12-10T20:09:38Z",
+      "first_seen": "2026-12-11T07:01:12Z",
+      "label": "infra",
+      "topics": [
+        "inference"
+      ],
+      "excerpt": "Sections: What does zero data retention mean for inference? | What data could a provider retain? | Baseten’s data retention policies | Model inputs and outputs | KV cache | Model weights | Deployment logs | Why cache any data? Baseten's inference products are ZDR by default. Zero data retention (ZDR) is the hot topic in inference right now, and rightfully so. Customers send inference providers some of their most sensitive data and workloads. Often, this includes data from their own end-users. With agent-led attacks increasing the volume of breaches in the past months, companies have turned their attention towards exactly what data providers are processing, where it goes, and why. At Baseten, we’re focused on providing inference that’s fast, reliable, and secure; we are not in the business of using customer data for anything beyond serving our customers’ workloads. That said, many of the performance optimizations customers have come to expect rely on data caching, particularly for reducing response latency and cold start time. We’re committed to giving our customers control and transparency around our data practices, including what data could get cached, what purpose that caching serves, and how that data is protected. As part of that commitment, Armadin completed an independent audit of our Model APIs product on December 9th, spanning serving path mapping, source code and infrastructure review, and live testing with marked prompts. You can access the full report here . Our Dedicated Inference product is next, and we'll share the report as soon as we have it. This blog…"
+    },
+    {
+      "id": "8f7d1fae500fd6b2",
+      "source_id": "lambda",
+      "source_name": "Lambda",
+      "url": "https://lambda.com/blog/omnidimm-any-to-any-model",
+      "title": "OmniDiMM: one any-to-any model for text, images, and 3D",
+      "summary": "Picture a chair. You can describe it in a sentence, snap a photo of it, or scan it into a 3D model. Same chair, three very different files. Most big AI models are fluent in the first two and handle the third far less well, even though it is the representation robots, AR headsets, and simulators operate in.",
+      "published_at": "2026-12-10T19:36:50Z",
+      "first_seen": "2026-12-11T07:01:12Z",
+      "label": "infra",
+      "topics": [
+        "training"
+      ],
+      "excerpt": "Sections: 3D doesn't speak a common language | One transformer, three geometries | Building the training data | Chaining: conditioning on the model's own outputs | Novel views in any modality | One model as renderer and texturer | Steering with weak hints | Part segmentation and retrieval without extra training Picture a chair. You can describe it in a sentence, snap a photo of it, or scan it into a 3D model. Same chair, three very different files. Most big AI models are fluent in the first two and handle the third far less well, even though it is the representation robots, AR headsets, and simulators operate in. That gap is what we set out to close with OmniDiMM, a project from EPFL's VILAB with co-authors at Lambda, Apple, and IRI (CSIC-UPC), headed to NeurIPS 2026. It's an any-to-any model: conditioned on any one modality (or several), it predicts any other. We trained it across 20 of them: captions, metadata, and color palettes in 1D; RGB, depth, surface normals, edges, masks, and DINOv2 and CLIP features in 2D; and meshes, Gaussian splats, NeRFs, voxels, distance fields, bounding boxes, part features, and more in 3D. That yields hundreds of input-to-output tasks from one set of weights, instead… The rest of this post covers the method and the findings that stood out. Our training recipe, masked multimodal modeling, needs everything to be discrete tokens in one shared space. Text and images already have great tokenizers. 3D formats are far less uniform: a NeRF is a set of network weights, a Gaussian splat is a set of millions of anisotropic 3D Gaussians, a voxel grid…"
+    },
+    {
+      "id": "5c1f8213fdda73ee",
+      "source_id": "baseten",
+      "source_name": "Baseten Blog",
+      "url": "https://www.baseten.co/blog/let-go-of-long-lived-api-keys-with-workload-identity-federation/",
+      "title": "Let go of long-lived API keys with workload identity federation",
+      "summary": "Call Baseten models without a static API key. Baseten now supports workload identity federation (WIF) for Model APIs, Dedicated Inference, Sandboxes, and Training Jobs. WIF lets your workloads call models on Baseten without a static API key, removing the risk of leaked secrets and key rotation overhead. Each workload gets a signed token from your identity provider, like AWS, Google Cloud, or GitHub Actions, and…",
+      "published_at": "2026-12-10T19:15:45Z",
+      "first_seen": "2026-12-11T07:01:12Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: Why long-lived API keys are a security threat | How workload identity federation works | Stop creating API keys | Making keyless authentication the default on Baseten Call Baseten models without a static API key. Baseten now supports workload identity federation (WIF) for Model APIs, Dedicated Inference, Sandboxes, and Training Jobs. WIF lets your workloads call models on Baseten without a static API key, removing the risk of leaked secrets and key rotation overhead. Each workload gets a signed token from your identity provider, like AWS, Google Cloud, or GitHub Actions, and exchanges it with Baseten for a short-lived access token. In this post, we'll cover why long-lived API keys are risky, how WIF works, and how to turn off API key creation for your organization. API keys have been the standard way to authenticate with inference providers, and are typically stored in a secret or environment variable. To protect an account, keys need to be rotated periodically. Realistically, keys aren’t always rotated on schedule and can persist for longer than intended. If a long-lived key leaks, an attacker can use it until you revoke it. Depending on the key's permissions, that can lead to: Leaked data : custom and fine-tuned models are often trained on proprietary data (e.g., a financial model tuned on internal transaction data). With a stolen key, an attacker can query the models to extract sensitive information from the training data (e.g., customer records, proprietary code). Unauthorized control of your models : a key with management permissions lets an attacker see…"
+    },
+    {
+      "id": "16ed2778a299ba41",
+      "source_id": "baseten",
+      "source_name": "Baseten Blog",
+      "url": "https://www.baseten.co/blog/api-key-best-practices-in-the-age-of-llmjacking/",
+      "title": "API key best practices in the age of LLMjacking",
+      "summary": "Stolen API keys can give attackers paid access to your models. Limit the risk with scoped, rotated keys, or remove it entirely with workload identity.",
+      "published_at": "2026-12-10T19:14:54Z",
+      "first_seen": "2026-12-11T07:01:12Z",
+      "label": "infra",
+      "topics": [
+        "inference"
+      ],
+      "excerpt": "Sections: How an exposed key becomes a foothold | Give each workload only the access it needs | Making API keys safer on Baseten | Recognizing exposed keys | Protecting how we store keys | Retiring credentials over time | Reducing reliance on long-lived keys | Workload identity Stolen API keys can give attackers paid access to your models. Limit the risk with scoped, rotated keys, or remove it entirely with workload identity. API keys have long been the primary way to connect applications to models. They’re easy to generate and connect across dev environments, CI/CD pipelines, and production services. But that simplicity also makes them easy to copy into places where they can be exposed, and anyone who obtains a key can exercise the permissions it grants until the key expires or is revoked. Over the past several months, attackers have increasingly used autonomous agents to find long-lived credentials and gain improper access to systems and platforms, stealing resources, LLM tokens, and more credentials. Google’s November 2026 AI Threat Tracker describes this proliferation of malicious activity as part of a growing market for stolen access to models. Long-lived inference credentials are now a prime target for attack. We recently shared how Baseten is adapting its defenses to this threat landscape. API key security is part of that work. We’re making exposed keys easier to detect, limiting how long credentials remain valid, and expanding the ways customers can authenticate without storing a permanent secret. This post explains how those protections work and how to review the…"
+    },
+    {
+      "id": "dddc240ec15e7b4f",
+      "source_id": "pytorch",
+      "source_name": "PyTorch Blog",
+      "url": "https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan/",
+      "title": "Meta and NVIDIA Accelerate a Muse Spark Open Pretraining Workload 4× on Vera Rubin NVL72 with TorchTitan",
+      "summary": "Meta’s PyTorch team and NVIDIA sped up a workload modeled on Muse Spark Open pretraining by 4x on NVIDIA Vera Rubin NVL72 versus an initial NVIDIA GB300 NVL72 baseline, with... The post Meta and NVIDIA Accelerate a Muse Spark Open Pretraining Workload 4× on Vera Rubin NVL72 with TorchTitan appeared first on PyTorch .",
+      "published_at": "2026-12-10T16:52:32Z",
+      "first_seen": "2026-12-11T07:01:12Z",
+      "label": "infra",
+      "topics": [
+        "training",
+        "hardware",
+        "inference"
+      ],
+      "excerpt": "Sections: Under the hood: What drives the performance | NVIDIA Vera Rubin NVL72 | TorchTitan and PyTorch | Benchmark Setup and Results | MXFP8, 64 GPUs, 32K seq | BF16, 64 GPUs, 32K seq | Training Benchmark (64 GPUs on NVL72) | Inference Benchmark (16 GPUs on NVL72) Meta’s PyTorch team and NVIDIA sped up a workload modeled on Muse Spark Open pretraining by 4x on NVIDIA Vera Rubin NVL72 versus an initial NVIDIA GB300 NVL72 baseline, with TorchTitan, the open source, PyTorch-native training platform. The result reflects what advancing open AI takes: open models, training software developers can inspect and extend, and systems built for the scale of today’s models. These results were measured on early-access Vera Rubin NVL72 systems that Meta is standing up. They reflect deep hardware-software co-design: the rack-scale NVL72 is built for mixture-of-experts (MoE) training and deployment. Engineers from both teams co-optimized TorchTitan for this Muse Spark Open pretraining workload to take full advantage of its architecture. Openness is what makes this milestone useful beyond one result. The model weights and training code are all openly available, and the software improvements have been contributed upstream to PyTorch and TorchTitan. The benchmark recipes used in this post will soon be upstreamed in TorchTitan, so developers can see how the results were achieved and build on them. “Open models need open tools that keep pace with the newest hardware,” said Ujval Kapasi, VP, AI & HPC Frameworks and Libraries at NVIDIA. “Running Muse Spark Open with TorchTitan on Vera Rubin…"
+    },
+    {
+      "id": "49ee4bdd34c704c9",
+      "source_id": "cloudflare",
+      "source_name": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+      "title": "What we learned from scaling Git to 40 million repos in 3 months",
+      "summary": "Git is scaling at a rate we have never seen before. Across the industry, every major provider is taking the same approach to rearchitecting Git for agentic development: taking one massive monorepo and scaling it so thousands of agents, developers, and CI runners can push and pull from it at the same time.",
+      "published_at": "2026-12-10T14:02:57Z",
+      "first_seen": "2026-12-11T07:01:12Z",
+      "label": "infra",
+      "topics": [
+        "systems"
+      ],
+      "excerpt": "Sections: What 40M+ repos actually look like | Every Artifacts repo is a Durable Object | Putting Git in Durable Objects | Rewriting our Git engine from Zig to TypeScript | What’s new with Artifacts | Local development | Shallow fork | Artifacts, now on the Workers free tier Git is scaling at a rate we have never seen before. Across the industry, every major provider is taking the same approach to rearchitecting Git for agentic development: taking one massive monorepo and scaling it so thousands of agents, developers, and CI runners can push and pull from it at the same time. At Cloudflare, we have seen our customers take a different approach to scaling, using Artifacts. Instead of everyone working inside one giant codebase, platforms and agents are spinning up repositories on demand: a new repo for every project, every agent session, and every task. When you have tens of millions of repositories instead of one big one, you optimize for a completely different set of things: near-instant repo creation, strict isolation between every repo, zero overhead when a repo is idle, and fast programmatic access without spinning up a sandbox. Over the last 90 days, Cloudflare Artifacts has grown roughly 5x in the last 90 days to more than 40 million repositories, with over 500,000 repositories created a day, serving about 1.5 billion operations per month. Artifacts is now Generally Available (GA) to all Cloudflare customers, including those on the free tier. Today we’ll share how we got to our current scale, what we learned along the way, and how we rearchitected our infrastructure…"
+    },
+    {
+      "id": "7e752497f0889633",
+      "source_id": "modal",
+      "source_name": "Modal Blog",
+      "url": "https://modal.com/blog/any-image-any-gpu",
+      "title": "Any Image, Any GPU, One Command",
+      "summary": "Deploy any OCI container image as a Modal Server, on any GPU, with a single CLI command and no Modal SDK in the container.",
+      "published_at": "2026-12-10T14:00:00Z",
+      "first_seen": "2026-12-11T07:01:12Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: Under the hood | Fully embracing Modal Servers are Modal’s serverless compute primitive behind Endpoints, optimized for low-latency HTTP, WebSocket, and gRPC traffic. We’re introducing a new way to deploy any OCI container as a Modal Server using only the CLI. If your workflow already produces a Docker image, whether it’s a Rust microservice, a Go API, or a prebuilt inference server, you can point Modal straight at your registry and ship immediately. You keep your existing build and packaging pipeline intact while getting Modal’s serverless autoscaling, pay-per-second billing, and on-demand GPU infrastructure out of the box. For example, you can deploy a speech-to-text service on an RTX PRO 6000 with modal server deploy : From there, you can get the URL of your endpoint and query it using a Proxy Token : That’s it! Bringing your containerized services onto Modal takes a single command. Once your service is deployed, you can track latency, CPU and memory usage, and GPU utilization in the dashboard. The new Server observability CLI also brings these numbers to your terminal or agent with modal server stats : If you have a custom Dockerfile , build it into a Modal Image with modal image build and serve it, all from the CLI: With the --sessioned option, you can deploy Servers with sticky sessions for workloads that need strong container affinity. Docling’s async API only remembers a task on the container that accepted it, so a session routes every follow-up request back to that container: As described in Modal’s serverless Servers , Servers are built on many layers…"
+    },
+    {
+      "id": "63e9e8b4aa4ed800",
+      "source_id": "cloudflare",
+      "source_name": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
+      "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
+      "summary": "Most tools find cloud misconfigurations after they're live. Cloud Workload Security prevents them, blocking risky AWS, Google Cloud, and Cloudflare API calls before they take effect.",
+      "published_at": "2026-12-10T14:00:00Z",
+      "first_seen": "2026-12-11T07:01:12Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: Different tools, the same cloud APIs | Stop risky deployments before they take effect | Apply policy to the request, not the tool | Check the destination, not just the endpoint | Define the policy, choose how it applies | How Cloud Workload Security works | Get started with Cloud Workload Security Most cloud security tools detect misconfigurations after deployment. Whether it is a database left public or an overly permissive IAM policy, by the time an alert fires, the risky resource is already live — adding to a backlog of issues for security teams to investigate, and developers to fix retroactively. Beyond the operational drag, this reactive approach leaves a window of exposure, and particularly for teams under strict compliance requirements, that window of exposure is simply not acceptable. Cloud Workload Security (CWS) takes a different approach by moving the security check directly into the API request path. Today, we are introducing CWS in beta with support for AWS, Google Cloud, and Cloudflare APIs. Bringing Kivera’s technology to Cloudflare, CWS operates as a proxy deployed locally within your environment, ensuring you maintain full ownership of your data and logs. It evaluates the API calls made by developers, CI/CD pipelines, or workloads against your defined guardrails. If a request breaks policy, it is blocked inline, returning actionable feedback to the caller. Developers get immediate feedback to fix their deployment code before the infrastructure is ever created, stopping misconfigurations at the source. Meanwhile, security teams can forward all…"
+    },
+    {
+      "id": "bfa6f09af07bcc56",
+      "source_id": "pytorch",
+      "source_name": "PyTorch Blog",
+      "url": "https://pytorch.org/blog/pytorch-profiler-integration-with-spyre/",
+      "title": "PyTorch Profiler Integration with Spyre",
+      "summary": "TL;DR Earlier PyTorch Profiler supported accelerator profiling by requiring accelerator backends to check in backend specific profiling code into PyTorch Kineto. With the new REGISTER_PRIVATEUSE1_PROFILER macro, any out-of-tree backend can... The post PyTorch Profiler Integration with Spyre appeared first on PyTorch .",
+      "published_at": "2026-12-10T13:50:28Z",
+      "first_seen": "2026-12-11T07:01:12Z",
+      "label": "infra",
+      "topics": [
+        "inference",
+        "hardware"
+      ],
+      "excerpt": "Sections: TL;DR | How does PyTorch Profiling work? | Conclusion Earlier PyTorch Profiler supported accelerator profiling by requiring accelerator backends to check in backend specific profiling code into PyTorch Kineto. With the new REGISTER_PRIVATEUSE1_PROFILER macro, any out-of-tree backend can register a Kineto profiler in as little as 7 lines of code, moving accelerator-specific code out of PyTorch’s dependency tree and decoupling accelerator development from Kineto. Spyre is the first data-flow accelerator to implement and use this macro, allowing us to now profile a Spyre model with the same torch.profiler.profile() call used for CUDA. The PyTorch Profiler ( torch.profiler ) is PyTorch’s built-in tool for analysing where a model actually spends its time and memory. Training or inference code is wrapped in a torch.profiler.profile() context manager, which then records every operator that runs, from high-level calls like aten::matmul and aten::conv2d down to the device kernels they launch, with start and end times, call counts and input shapes. It can trace activity on the CPU and on accelerators (for example, ProfilerActivity.CPU and ProfilerActivity.CUDA ), which shows how host-side work lines up with device execution and… PyTorch profiling has a control plane in PyTorch, an interface through Kineto and an accelerator/backend specific layer. Traditionally, in-built support of PyTorch Profiler existed only for accelerators like NVIDIA GPUs. Integration for new accelerators had to be done with an in-tree aiupti plugin which then had to be built into a custom Kineto…"
+    },
+    {
+      "id": "b853306c11096857",
+      "source_id": "cloudflare",
+      "source_name": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
+      "summary": "On January 2, 2027, as a result of a recent court order, Cloudflare will stop offering its public DNS resolver 1.1.1.1 to users in Belgium. We have serious concerns about the impact this will have on Internet users in Belgium, and about the broader implications for the open Internet. We are making this announcement now to try to raise awareness of the issue and minimize disruption.",
+      "published_at": "2026-12-10T10:00:00Z",
+      "first_seen": "2026-12-11T07:01:12Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: How we got here | What this means | Check whether you are affected | What you can do On January 2, 2027, Cloudflare will stop offering its public DNS resolver 1.1.1.1 in Belgium, as a result of a recent court order directed at online infringement. On that date, 1.1.1.1 will stop answering requests from clients with IP addresses geolocated to Belgium. That means that those organizations or individuals still relying on 1.1.1.1 in Belgium will find themselves unable to access websites or applications, without explanation. Because we know the importance of a functioning Internet, we are alerting the public now so that affected users can change their DNS resolvers and avoid… We do not take this step lightly, and we are genuinely sad for what it means for the Internet in Belgium and more broadly. In the long term, driving reliable, secure, and privacy-protecting DNS resolvers out of the market harms Internet users while doing nothing to meaningfully prevent online piracy. In the short term, shutting down a public DNS resolver in a country creates a real risk of significant disruptions. But removing 1.1.1.1 from Belgium is our only viable option for avoiding substantial court-ordered penalties. The French-speaking Commercial Court of Brussels, at the request of rightsholders DAZN and The 12th Player, has directed Cloudflare, Google, and Cisco to block access to allegedly infringing websites through each company’s public DNS resolver, and imposed penalties of €100,000 per day of noncompliance. Just as Quad9 recently exited France , we are forced to take the same step in…"
     },
     {
       "id": "87d7fb61415156ff",
@@ -460,6 +605,83 @@
         "hardware"
       ],
       "excerpt": "Sections: VLSI 2026 Roundup | Leading-Edge Logic | TSMC A16 & Super Power Rail - T1.5 | Intel 18A-P - T1.2 | Samsung SF2P - TFS2.3 | DTCO | Intel Backside Power Delivery & Thermal Mitigation - TFS2.2, T2.3 | Samsung SF2P Hyper Cells - JFS3.3 At last year’s VLSI, we learned about the details of Intel 18A for the first time, the future of DRAM architectures, and novel transistor architectures. VLSI is the most prescient semiconductor conference, focusing on the technologies coming to markets within the next few years, along with the moonshots for the decade ahead. This year, all three logic foundries showed updates to their Gate-All-Around (GAA) platforms, with TSMC’s A16, Intel’s 18A-P, and Samsung’s SF2P. Intel shared its learnings from designing and shipping products with backside power on Panther Lake, and Samsung shared its plans for future nodes’ design-technology co-optimization (DTCO). Beyond leading-edge logic, VLSI 2026 brought High-NA EUV stitching, the latest advancements in complementary FETs (CFETs), post-copper interconnects and beyond-silicon channels, new SRAM scaling schemes, a look at 1000-layer multi-bonded NAND, and prototypes for… Now that TSMC, Intel, and Samsung have all moved their production nodes onto GAA nanosheets, VLSI 2026 was all about half-node derivatives rather than new transistor architectures. The three foundries showed different approaches to backside power . TSMC jumped straight from frontside power on N2, revealed at IEDM 2024 , to direct backside contacts (DBC) on A16 across both logic and SRAM. Intel keeps the more indirect PowerVia…"
+    },
+    {
+      "id": "b8d51e6eaae9a3d4",
+      "source_id": "anyscale",
+      "source_name": "Anyscale / Ray",
+      "url": "https://www.anyscale.com/blog/migrating-claude-code-traffic",
+      "title": "Migrating our Claude Code traffic from Opus to self-hosted GLM",
+      "summary": "How Anyscale moved its Claude Code traffic to self-hosted GLM-5.3 on Ray Serve LLM and vLLM, cutting token costs up to 3.4x with Opus as fallback.",
+      "published_at": "2026-12-10T00:00:00Z",
+      "first_seen": "2026-12-11T07:01:12Z",
+      "label": "infra",
+      "topics": [
+        "agents",
+        "inference",
+        "systems",
+        "hardware"
+      ],
+      "excerpt": "Sections: Our stack in a nutshell | How good is GLM-5.3? | How we made it work | Making the KV cache big enough for agents | Routing to improve cache hit rate | Performance at scale | Adapting GLM for Claude Code | What it costs At Anyscale, we’ve embraced AI coding tools across our engineering organization. Today, 90% of commits to the Ray repository are co-authored or assisted by Claude and Codex. However, the productivity gains have been significant, and so has the cost. Many of our customers are seeing the same thing: as adoption of tools like Claude Code and OpenAI Codex grows, so does the bill. Engineering teams increasingly want to know whether they can maintain the same productivity while reducing their AI coding spend. Open-weight models offer a promising alternative, but three questions consistently come up: Quality: Are open-weight models good enough to handle the coding tasks we’re currently running on Claude? Cost: Will the savings be significant enough to justify making the switch? Operation : Will managing and maintaining this setup require substantial operational overhead? We had these same questions, so we decided to put open-weight models to the test within our own engineering organization. As a result, we have seen: Up to 3.4x cost reduction in token spend by moving a significant portion of our coding workloads from Claude to open-weight models. GLM-5.3 handles much of our routine coding work with no additional fine-tuning required, despite trailing Opus 5.5 on public benchmarks and in our early internal evals. We cover the details in the quality section…"
+    },
+    {
+      "id": "400f53ecb02887f5",
+      "source_id": "vllm",
+      "source_name": "vLLM Blog",
+      "url": "https://vllm.ai/blog/2026-12-10-zaya1.5-8b-diffusion",
+      "title": "ZAYA1.5-8B-Diffusion on vLLM: Drafting and Verifying in One Forward Pass",
+      "summary": "vLLM supports Zyphra's ZAYA1.5-8B-Diffusion on day 0 with single-forward self-speculative decoding: each forward pass verifies the current draft and drafts the next one, for up to 2.2x autoregressive throughput on one GB300.",
+      "published_at": "2026-12-10T00:00:00Z",
+      "first_seen": "2026-12-11T07:01:12Z",
+      "label": "infra",
+      "topics": [
+        "inference"
+      ],
+      "excerpt": "Sections: TL;DR | Single-Forward Self-Speculative Decoding | Two kinds of rows, one attention mask | What one step does | One forward or two | Model Architecture | vLLM Integration and Optimization | Performance Zyphra released ZAYA1.5-8B-Diffusion today, and vLLM supports it on day 0 across NVIDIA Blackwell (GB200 and GB300, and B200 and B300 on x86_64), NVIDIA H200, NVIDIA DGX Spark and AMD Instinct (MI355X and MI350X). It is a self-speculative diffusion language model built for agentic work, a mixture of experts with 8.8B total and 1.3B active parameters: one set of weights drafts a block of tokens with masked diffusion and verifies it autoregressively. On EnterpriseOps-Gym, 649 multi-step enterprise tasks with tool calls across email, calendar, HR and IT service management, vLLM finishes the… We provide Docker images with ZAYA support: vllm/vllm-openai:zaya for NVIDIA and vllm/vllm-openai-rocm:zaya for AMD. On NVIDIA Blackwell (GB200, GB300, B200, B300) or H200: On AMD MI355X or MI350X, where single-forward decoding serves at most 256 requests at a time, cap vLLM's request count: On NVIDIA DGX Spark, which shares 128 GB of memory between the CPU and the GPU, cap vLLM's share of it and keep fewer than 32 requests in flight: The model picks everything else itself, from FP8 experts to the attention backend and CUDA graph sizes (see below). The code is going upstream in #73426 , and the commands for other setups are in the recipe . Autoregressive decoding emits one token per forward pass. For a model with 1.3B active parameters, that pass is limited by reading weights and…"
+    },
+    {
+      "id": "653b4f7899269b20",
+      "source_id": "vllm",
+      "source_name": "vLLM Blog",
+      "url": "https://vllm.ai/blog/2026-12-10-kimi-k31-pro-vera-rubin",
+      "title": "Optimizing Kimi K3.1 Pro on NVIDIA Vera Rubin: Up to 8× the Throughput of GB300",
+      "summary": "vLLM with Dynamo on NVIDIA Vera Rubin NVL72 serves Kimi K3.1 Pro at up to 8x the per-GPU throughput of GB300 NVL72, using per-phase parallelism with DWDP, data-parallel load balancing, an HBM KV pool, and Rubin-specific kernels.",
+      "published_at": "2026-12-10T00:00:00Z",
+      "first_seen": "2026-12-11T07:01:12Z",
+      "label": "infra",
+      "topics": [
+        "inference",
+        "hardware"
+      ],
+      "excerpt": "Sections: TL;DR | The right parallelism for each phase | Prefill | Decode | Engine: balanced ranks and more KV capacity | Data-parallel load balancing (DPLB) | HBM KV pool: idle HBM as extra KV capacity | Kernels near the speed of light On SemiAnalysis AgentX , vLLM with Dynamo on NVIDIA Vera Rubin NVL72 serves Kimi K3.1 Pro at up to 8.08× the throughput per GPU of NVIDIA GB300 NVL72 at the same interactivity, 103.5K tokens/s per GPU at 238 tokens/s per user. Peak throughput reaches 175.8K tokens/s per GPU , and a single request runs at 885 tokens/s per user . This post walks through the optimizations behind these results: Kimi K3.1 Pro is a 2.78T-parameter MoE with about 105B active parameters per token, and its 93 layers mix Kimi Delta Attention (linear) and sparse attention about 3:1. At low concurrency, latency per step decides speed, so each request is spread over many GPUs. At high concurrency, expert-weight bytes per token and KV memory decide throughput. Prefill and decode differ too, so each gets its own layout. We use TP8 + DCP8 for prefill at low concurrency and DEP8 or DEP16 with DWDP at high throughput . At high load, DEP prefill is about 1.5× faster than TP8 + DCP8 for the same 8K new tokens per GPU. Data parallelism gives each GPU whole requests, so the dense layers need no collectives and every kernel gets large, independent work. DEP has two costs. First, memory: plain DEP8 does not fit. Each GPU holds its share of the routed experts (about 180 GiB) plus a full copy of the 68 GiB of dense weights, and runs out of memory at load. Second, lockstep: DEP16…"
+    },
+    {
+      "id": "3a65dd94901c2c6b",
+      "source_id": "netpreme",
+      "source_name": "Netpreme Blog",
+      "url": "https://netpreme.com/blog/netpreme-at-mit-scaling-ai-memory-independently-of-compute",
+      "title": "Netpreme at MIT: Scaling AI Memory Independently of Compute",
+      "summary": "At MIT’s CAIG Customer Connect, Netpreme co-founder and CEO Zhizhen Zhong explained why AI memory needs to scale independently of compute.",
+      "published_at": "2026-12-10T00:00:00Z",
+      "first_seen": "2026-12-11T07:01:12Z",
+      "label": "infra",
+      "topics": [
+        "hardware"
+      ],
+      "excerpt": "Sections: Why GPU memory capacity matters | Connecting memory alongside GPUs | Different workloads, different rack configurations Zhizhen presented the four-minute talk on November 17 at the 2026 MIT Research and Development Conference. The session covered the limits of on-package memory and Netpreme’s approach to adding memory alongside AI accelerators. A GPU’s on-package memory capacity is fixed when it is built. Larger models and longer contexts require more memory. AI agents also retain and reuse information as they work. Zhizhen put two figures side by side in his presentation: 97% cache reuse in agents and roughly 50% average GPU compute utilization. He used them to explain why storing and reusing information matters, and why adding more compute may leave the memory constraint unresolved. A workload can fill that memory before it uses all the available compute. Zhizhen described this as a reason to scale memory separately: teams need a way to add capacity without tying every increase to more compute. See the figures in Zhizhen’s presentation (1:33–2:25). Netpreme is developing network-attached memory built around its memory processing unit (MPU). The presentation shows MPUs and AI accelerators connected through a scale-up network, adding memory outside the accelerator package. The MPU is Netpreme’s proprietary semiconductor component. It is combined with commodity memory, circuit boards, and cables. The aim is to expand memory capacity independently of the number of accelerators. The final architecture slide shows three configurations: seven compute trays and two…"
+    },
+    {
+      "id": "ef533aefb75b153a",
+      "source_id": "fireworks",
+      "source_name": "Fireworks AI",
+      "url": "https://fireworks.ai/blog/inkling-2-small-what-to-target-in-post-training/",
+      "title": "Inkling 2 Small: what to target in post-training",
+      "summary": "Explore Inkling 2 Small’s strengths and potential post-training targets through practitioner-built evaluations. Train it for free on Fireworks through January 7.",
+      "published_at": "2026-12-10T00:00:00Z",
+      "first_seen": "2026-12-11T07:01:12Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: Capabilities to build on | Coding: broad capability, with room to improve consistency | Clinical answers: strong performance, with variation across attempts | Tool interactions: well-formed calls and accurate reporting | Identifying behaviors to target | Completing work within the time budget | Turning the findings into training experiments Thinking Machines’ Inkling 2 Small shows strong coding performance and promising capabilities for tool-using agents. Where could targeted training help teams turn those strengths into the quality their workflows require? Practitioner-built evaluations in the Specialized Intelligence Index (SII) offer several concrete starting points: Inkling 2 Small is free to train on Fireworks through January 7. Explore the findings below for potential training targets. On DeepSWE , which evaluates coding tasks, Inkling ranked second of 19 models by tasks solved within three attempts (pass@3), behind MiniMax M3.1 Flash and ahead of GPT-6 Astra and Claude Opus 5.5. Inkling solved 100 of 113 tasks at least once, though only 50 on all three attempts. For the 50 tasks with mixed results, Inkling already produced successful solutions. That makes them promising targets for reinforcement learning: generate multiple attempts, score them against the task’s tests, and reward successful solutions to encourage the model to produce them more consistently. Inkling ranked fifth of 19 models on OpenAI’s HealthBench Professional , which measures the quality of responses to clinical questions. Taking each model’s highest-scoring response to every question…"
     },
     {
       "id": "078690e4eb4861b7",
@@ -545,6 +767,19 @@
         "hardware"
       ],
       "excerpt": "Sections: Community recipes and joint engineering efforts | Packaging vLLM recipes as NVIDIA NIM profiles | Scaling and enterprise deployment options | Contributing back to vLLM | Get started vLLM powers NVIDIA NIM deployments for a wide range of open language and vision-language models, including NVIDIA Nemotron 3.5 Super VL, MiniMax-M3, Qwen3.8-Flash-Next, and Kimi K3. NVIDIA NIM packages vLLM with validated profiles for specific models and GPUs, so developers can start with a tuned serving configuration when a compatible optimized profile is available. When open model weights land, the hard question every team asks next is: how do I run and serve this model, on my hardware, for my workload efficiently? Answering it has traditionally meant reading a model card, guessing at engine flags, benchmarking, and repeating until the numbers look acceptable. Through vLLM Recipes , the community maintains structured, per-model serving guides that specify the exact configuration for a given model and hardware target, covering NVIDIA H100, H200, B200, B300, and Grace Blackwell systems. Each recipe captures what actually matters in practice: the quantization format, parallelism strategy, context length, whether speculative decoding applies, and whether prefill and decode should be disaggregated. Developers pick a model and a hardware target and copy the vllm serve command that runs. The recipes are also published as machine-readable JSON so tools and… Much of the performance those recipes encode comes from joint engineering efforts between vLLM and NVIDIA engineering teams. Enabling…"
+    },
+    {
+      "id": "129a455ff3d510e1",
+      "source_id": "nebius",
+      "source_name": "Nebius",
+      "url": "https://nebius.com/blog/posts/commerce-intelligence-models",
+      "title": "Build, tune, or buy: the models behind commerce intelligence",
+      "summary": "A practical guide to commerce models for retail ML teams: when to prompt and ground an existing model, fine-tune an open-weight one, continue pre-training, or train from scratch, with the data and compute each step needs. Includes eBay’s e-Llama and LiLiuM results and Shopify’s GraphQL specialist, which beat a frontier model at about 7× the speed and an estimated 90% lower serving cost.",
+      "published_at": "2026-12-09T00:00:00Z",
+      "first_seen": "2026-12-10T04:57:33Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: A commerce model learns from data that lives in the retailer’s systems A commerce model learns from… | Three architectural families of commerce models Three architectural families of commerce models | Four ways to build commerce intelligence Four ways to build commerce intelligence | 1. Prompt and ground an existing model 1. Prompt and ground an existing model | 2. Fine-tune an open-weight model 2. Fine-tune an open-weight model | 3. Continue pre-training on commerce data 3. Continue pre-training on commerce data | 4. Train a commerce model from scratch 4. Train a commerce model from scratch | Shopify’s model optimization flywheel Shopify’s model optimization flywheel Of the four ways to build commerce models, fine-tuning an open-weight model offers many retailers already running AI in production the strongest balance of control, cost, and engineering effort. At GTC Berlin, Shopify reported that its fine-tuned open models for GraphQL generation outperformed an unnamed frontier thinking model on task quality while answering requests approximately 7× faster at an estimated 90% lower serving cost. To see where your own workload sits, request a free proof of concept that benchmarks an open-weight model against your current approach. A general language model knows what a sofa is. It can describe the shape, compare upholstery, and explain why one design costs more than another. A commerce model has a different job. It needs to understand products in the context of consumer behavior: which sofa a particular shopper might buy, how price affects that decision, whether the…"
     },
     {
       "id": "283293c30bb42c41",
@@ -7401,22 +7636,6 @@
       "excerpt": "Sections: Recreating Manhattan with GLM-5.3 and Astra | Accuracy, Cost, and Speed Favor Different Models | Similar Scores Hide Different Strengths | Open-Weight Models Deliver Competitive Design Results | The Right Model Depends on the Workload | General FAQ | What is FriendliAI? | How does FriendliAI reduce inference costs? Open-weight models such as GLM-5.3 and Kimi K3 can offer better value than Astra or Fable when they meet a workload’s quality requirements at a lower cost. We evaluated 12 configurations of nine models on SWE-bench Verified and Terminal-Bench 2.1, comparing accuracy, mean cost per task, completion time, and task-level behavior. On SWE-bench Verified, GLM-5.3-Flash achieved 89.6% accuracy at approximately $0.02 per task, compared with Astra’s 87.0% at $1.00. GLM-5.3 reached 94.2% at $0.18, while Kimi K3 reached 93.8% at $0.77. The picture changes on Terminal-Bench 2.1, where Astra and Fable… Aggregate benchmark scores hide as much as they show, so we also break down the results by problem type to highlight models’ relative strengths. We also compare output quality across four design tasks, examining how models translate the same requirements into different visual and interactive experiences. Together, these comparisons show where GLM-5.3 and Kimi K3 match or beat Astra and Fable, and where a proprietary model’s advantages still justify its price. For application builders, the goal is not to pick a universal winner, but to find the model that meets a specific workload’s quality… A model’s capabilities are easier to appreciate through the work it…"
     },
     {
-      "id": "89aaad01e2a40407",
-      "source_id": "vllm",
-      "source_name": "vLLM Blog",
-      "url": "https://vllm.ai/blog/2026-09-18-pynvvideocodec",
-      "title": "Scaling Multi-GPU Video Captioning with PyNvVideoCodec and vLLM",
-      "summary": "How to leverage NVIDIA Hardware Video Decoders to Achieve Multi-GPU Scaling in Video Captioning and Description tasks.",
-      "published_at": "2026-09-18T00:00:00Z",
-      "first_seen": "2026-11-15T07:22:28Z",
-      "label": "infra",
-      "topics": [
-        "inference",
-        "systems"
-      ],
-      "excerpt": "Sections: Using NVIDIA Hardware Video Decoding in vLLM | Install pre-requisites | Start vLLM with PyNvVideoCodec Video Decoder Enabled | Multi-GPU Scaling in Video Captioning Tasks | Caveats | Acknowledgement We are excited to announce support for hardware video decoding built into NVIDIA GPUs, allowing video captioning and labeling tasks previously bottlenecked by CPU to scale their throughput on datacenter-grade multi-GPU nodes. Video captioning is a common task in many industries for describing what is taking place in a video. This enables autonomous vehicle (AV) training systems to describe and classify dangerous scenarios, to produce human-readable and searchable metadata, among other use cases. Previously, vLLM processing of these datasets required sending videos which could only be decoded via the CPU-based OpenCV+FFMPEG backend. Running such Vision Language Models (VLMs) on multi-GPU nodes (one vLLM server per GPU) places stronger demand on the CPU to decode video frames before any VLM inference work can begin. Especially in the case of video captioning, where outputs are relatively short (100-200 tokens), the relative portion of time spent decoding videos is much larger, and CPU-based video decoding can quickly become a bottleneck, maxing out CPU cores even with just 2 or 4 GPUs. By integrating PyNvVideoCodec , a python-based interface to NVIDIA hardware video decoders (also known as “NVDEC”), vLLM is able to shift this video decoding workload off of the CPU and remove the aforementioned bottleneck, enabling excellent scaling even up to 8 GPUs. See the following…"
-    },
-    {
       "id": "57daa634e0a67d28",
       "source_id": "together",
       "source_name": "Together AI",
@@ -7558,22 +7777,6 @@
         "inference"
       ],
       "excerpt": "Sections: Inference | Router Replay | PD Disaggregation | Fast Resharding | Training | Scaling Up Efficiently: Larger Models and Longer Contexts | Scaling Down Easily: Smaller RL Units, Higher Research Efficiency | Sandboxing At Periodic, our infrastructure enables us to efficiently train specialized models that Pareto-dominate frontier models , including GPT-6 Astra and Claude Fable 5.1, on our X-ray diffraction evaluations. Starting from open weights, our final training run required only a peak of 1,300 H200 GPUs across the midtraining and reinforcement learning (RL) phases. These models now analyze experiments in our high-throughput labs, enabling us to search for better superconductors and magnets. We make this possible through improvements in training throughput, inference generation speed, custom sandboxing, GPU memory efficiency, and scientific tool execution. Additionally, we share capacity with scientific modeling and simulation workloads in order to sustain 95%+ cluster utilization. Our goal is to make each GPU-hour go further, make our researchers maximally productive, and shorten the time between an idea and experimental results. We’ve improved our efficiency against standard solutions across training, inference, and sandboxing. The bar plots highlight one metric for each. More details about the what and how can be found in the sections below. Together, these improvements let us test more ideas and deploy better models sooner. We built on top of open-source frameworks including Megatron, SGLang, Miles, and Ray. From there, we optimize and heavily modify parts…"
-    },
-    {
-      "id": "3106e80619581574",
-      "source_id": "vllm",
-      "source_name": "vLLM Blog",
-      "url": "https://vllm.ai/blog/2026-09-15-novita-chord-w4a16-moe",
-      "title": "vLLM x Novita AI: Chord, Faster INT4 MoE for Kimi K2.x. Up to 1.3x on H200, 2.15x on Untuned B300",
-      "summary": "Novita AI has open-sourced Chord, a high-performance W4A16 MoE CUDA kernel for Kimi K2.x serving shapes, with a Humming-compatible indexed path and grouped SM90 operators.",
-      "published_at": "2026-09-15T00:00:00Z",
-      "first_seen": "2026-11-15T07:22:28Z",
-      "label": "infra",
-      "topics": [
-        "inference",
-        "hardware"
-      ],
-      "excerpt": "Sections: TL;DR | Two kernel families | vLLM integration | Kernel optimizations | Indexed kernels | Grouped SM90 kernels | Measurements | End-to-end serving Novita AI has open-sourced Chord , a high-performance W4A16 MoE CUDA operator for BF16 activations, INT4 weights and group-32 scales. Built for Kimi K2.x serving shapes, its indexed path exposes the Humming-compatible humming import root, selected with --quantization humming on compatible vLLM revisions. Integration of the grouped operators with vLLM's Humming backend is still a work in progress. Measured per layer against public Humming's matching path: Figure 1. Per-call latency against public Humming across the six measured scenarios, lower is better. Read each panel on its own: the B300 decode panel compares against an untuned Humming default because public Humming ships no SM100/SM103 tuning table, while every H200 panel is tuned-to-tuned. Chart from the Chord repository ; full tables in docs/performance.md . The idea behind these numbers is that one W4A16 MoE kernel cannot be right for every request. Routed tokens per expert varies by orders of magnitude between prefill and decode, and it is that quantity, not total token count, that decides which schedule wins. Chord picks the schedule from the shape it is actually given. These are kernel-level measurements, not a promise of the same end-to-end gain for every workload. Full tables, shape definitions and timing methodology are in docs/performance.md and docs/benchmarking.md . Code and kernel tables in this post refer to 7ca91d8 (September 14, 2026). The current…"
     },
     {
       "id": "83313c4470c23c81",
@@ -9509,21 +9712,6 @@
       "excerpt": "Sections: Small Data Training | Big Data Training Challenges | Second Generation Approach | Third Generation Approach | Code Walkthrough | Requirements for the Example | Part 1: Windowed data loading | Part 2: Preprocessing and shuffle pipeline This is part 3 of our series on third generation ML architectures . In the previous post, we talked about how distributed libraries allow improved performance by exploiting the full bandwidth of distributed memory, and giving greater programmability. But how does that actually work ? What does the code look like? In this post, we’ll be looking at a concrete example with code samples: ML ingest with Ray Datasets and Ray Train . We show how these distributed libraries can be woven together with just a few lines of Python--- a key capability not possible in 2nd gen architectures. We examine how Datasets and Train use the interoperable primitives of Ray tasks, actors, and objects to enable this composable architecture. Runnable scripts are available that can be adapted for use on your own Ray cluster. To set the stage, let's consider ML training in the small-data setting. These kinds of pipelines are quite simple since all data fits in memory, and the overhead of shuffling is minimal. You can express it as just a few lines of pseudocode: Loading : Small data is typically read from files on local disk into memory. It may be streamed from files in some cases. Preprocessing : Apply simple transformations (i.e., feature engineering). Shuffling : Randomly permute the order of items in the dataset. Shuffling randomly for each epoch is…"
     },
     {
-      "id": "75826a56904d84d1",
-      "source_id": "anyscale",
-      "source_name": "Anyscale / Ray",
-      "url": "https://www.anyscale.com/blog/data-processing-support-in-ray",
-      "title": "Data Processing Support in Ray",
-      "summary": "Learn how Ray simplifies distributed data processing with support for Spark, Dask, and Modin, enabling scalable ETL, analytics, and machine learning workflows.",
-      "published_at": "2026-07-10T00:00:00Z",
-      "first_seen": "2026-11-15T07:22:28Z",
-      "label": "infra",
-      "topics": [
-        "systems"
-      ],
-      "excerpt": "Sections: A single substrate for distributed data processing and machine learning | Object Spilling | Library Integrations | PySpark on Ray | Dask on Ray | Modin DataFrames | Mars on Ray | Conclusion This blog post highlights two features in the latest Ray 1.2 release: native support for spilling to external storage, and support for libraries from the Python data processing ecosystem, including integrations for PySpark and Dask. Over the past couple years, we’ve heard from many Ray users that they wish to incorporate parallel data processing more directly into their Python applications. These use cases range from processing input CSVs faster to shuffling hundreds of terabytes of ML input data (distributed ETL). The common desire is to stitch together an application with data processing and ML components in a single Python program, without needing to worry about setting up, maintaining, and gluing together separate clusters or services. Rather than write another DataFrames library for Ray, we're focusing on supporting the integration of other frameworks so that you can Break down compute silos: Invoke data processing APIs like Dask DataFrames directly from application code alongside ML libraries like Tune, XGBoost, and Horovod. Leverage distributed memory: Automatic object spilling enables data library developers and users to take advantage of Ray’s shared-memory object store. The status quo for many teams today is to use workflow orchestrators such as Airflow or Kubeflow to stitch distributed programs together. This enables use cases such as: Running training jobs on the…"
-    },
-    {
       "id": "6cac9653c9424a94",
       "source_id": "thinkingmachines-blog",
       "source_name": "Thinking Machines Blog",
@@ -10020,19 +10208,6 @@
       "label": "drop",
       "topics": [],
       "excerpt": "Sections: Why \"Compute Unlocked\" | Who's speaking | The day at a glance | Get your ticket Modular's annual developer conference returns to San Francisco on August 18th. One day of launches, live demos, and the people building and making big bets on the AI stack. On August 18th, the Modular community gathers in San Francisco for ModCon 2026: Compute Unlocked . ModCon is an intimate one-day conference built around a single idea: solving the hardware scarcity problem. Registration opens today , Wednesday June 17th. Early-bird pricing is $299 through July 1st, then $450. We’re opening up just 300 spots for this exclusive event. For years, the AI stack has been locked to specific hardware and switching meant rewriting everything you'd already shipped. At ModCon 2026, we’ll enable hardware flexibility and showcase what changes when the same model, code, and container run across NVIDIA, AMD, and new hardwares to be announced, with the performance and cost numbers to back it up. Be the first to learn about exclusive new launches across Modular’s software stack including Mojo, MAX, and Modular Cloud. Join us and an incredible lineup of speakers at ModCon 2026. Phase 1 of our speaker lineup includes builders and leaders from up and down the AI stack: See the full announced speaker list - with more coming soon. Every ticket includes keynotes, expo and demo access, snacks, catered lunch, the evening reception, and Modular merch. Early bird is $299 until July 1, then it's $450. Join us August 18th for this exclusive event. Modular 26.6: Open compiler contributions, audio generation…"
-    },
-    {
-      "id": "53014545aa4d6f81",
-      "source_id": "modal",
-      "source_name": "Modal Blog",
-      "url": "https://modal.com/blog/product-updates-vm-sandboxes-domain",
-      "title": "Product updates: VM Sandboxes, Lower latency routing, RBAC, and more",
-      "summary": "To improve latency, Functions can now run closer to where they're called from. Instead of routing through the default US East region, you can send a Function's inputs through US West, EU West, or Asia Pacific South with a single setting on the Function. That lowers network latency for requests coming from outside US East, and keeps data in-region when you have residency requirements.",
-      "published_at": "2026-06-15T00:00:00Z",
-      "first_seen": "2026-11-15T07:22:28Z",
-      "label": "drop",
-      "topics": [],
-      "excerpt": "Sections: 🌍 Lower latency with regional routing | 🔲 VM Sandboxes (Alpha) | 📋 Domain Allowlisting for Sandboxes | 🗒️ Modal Skills | 🔐 Role-Based Access Control | 📷 Share images across apps with Named Images | 📈 Improvements to the Workspace Limit UI | 💽 Volume Subdirectory Mounts To improve latency, Functions can now run closer to where they're called from. Instead of routing through the default US East region, you can send a Function's inputs through US West, EU West, or Asia Pacific South with a single setting on the Function. That lowers network latency for requests coming from outside US East, and keeps data in-region when you have residency requirements. We're building a new VM runtime for Sandboxes. VM Sandboxes run a real Linux kernel, so they can support workloads that run Docker containers within the Sandbox, or that require Linux features like eBPF, systemd, cgroups, or custom filesystem mounts. This generally also leads to better filesystem performance for I/O sensitive workloads. It’s now possible to restrict the domains that processes inside of a Sandbox can connect to. When you provide a list of domains to outbound_domain_allowlist=[...] in modal.Sandbox.create() , requests outside of the allowlist will be blocked by Modal infrastructure, and the denial will be recorded in the App logs. You can now install and manage official Modal Agent Skills using our modal skills CLI. RBAC is now available to all Team and Enterprise plans. Built around Environments as enforceable security boundaries, it lets you give agents (and people) exactly the access they need…"
     },
     {
       "id": "7319148b33684f82",
