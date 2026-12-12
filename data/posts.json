@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T07:01:12Z",
-  "last_new_count": 25,
+  "generated_at": "2026-12-12T06:58:31Z",
+  "last_new_count": 17,
   "sources": [
     {
       "id": "vllm",
@@ -11,9 +11,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 2,
+      "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-11T07:01:12Z"
+      "last_checked": "2026-12-12T06:58:31Z"
     },
     {
       "id": "lmsys",
@@ -24,9 +24,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 0,
+      "new_count": 1,
       "total_count": 50,
-      "last_checked": "2026-12-11T07:01:12Z"
+      "last_checked": "2026-12-12T06:58:31Z"
     },
     {
       "id": "modal",
@@ -37,9 +37,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 1,
+      "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-11T07:01:12Z"
+      "last_checked": "2026-12-12T06:58:31Z"
     },
     {
       "id": "baseten",
@@ -50,9 +50,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 13,
-      "new_count": 3,
+      "new_count": 0,
       "total_count": 25,
-      "last_checked": "2026-12-11T07:01:12Z"
+      "last_checked": "2026-12-12T06:58:31Z"
     },
     {
       "id": "fireworks",
@@ -62,10 +62,10 @@
       "monitor_url": "https://fireworks.ai/blog",
       "status": "ok",
       "error": null,
-      "fetched_count": 16,
-      "new_count": 1,
-      "total_count": 24,
-      "last_checked": "2026-12-11T07:01:12Z"
+      "fetched_count": 15,
+      "new_count": 2,
+      "total_count": 26,
+      "last_checked": "2026-12-12T06:58:31Z"
     },
     {
       "id": "together",
@@ -78,7 +78,7 @@
       "fetched_count": 50,
       "new_count": 8,
       "total_count": 50,
-      "last_checked": "2026-12-11T07:01:12Z"
+      "last_checked": "2026-12-12T06:58:31Z"
     },
     {
       "id": "anyscale",
@@ -89,9 +89,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 1,
+      "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-11T07:01:12Z"
+      "last_checked": "2026-12-12T06:58:31Z"
     },
     {
       "id": "skypilot",
@@ -104,7 +104,7 @@
       "fetched_count": 12,
       "new_count": 0,
       "total_count": 12,
-      "last_checked": "2026-12-11T07:01:12Z"
+      "last_checked": "2026-12-12T06:58:31Z"
     },
     {
       "id": "crusoe",
@@ -117,7 +117,7 @@
       "fetched_count": 12,
       "new_count": 0,
       "total_count": 20,
-      "last_checked": "2026-12-11T07:01:12Z"
+      "last_checked": "2026-12-12T06:58:31Z"
     },
     {
       "id": "pytorch",
@@ -128,9 +128,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 10,
-      "new_count": 2,
-      "total_count": 23,
-      "last_checked": "2026-12-11T07:01:12Z"
+      "new_count": 1,
+      "total_count": 24,
+      "last_checked": "2026-12-12T06:58:31Z"
     },
     {
       "id": "nvidia",
@@ -143,7 +143,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-11T07:01:12Z"
+      "last_checked": "2026-12-12T06:58:31Z"
     },
     {
       "id": "modular",
@@ -156,7 +156,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-11T07:01:12Z"
+      "last_checked": "2026-12-12T06:58:31Z"
     },
     {
       "id": "timdettmers",
@@ -169,7 +169,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 10,
-      "last_checked": "2026-12-11T07:01:12Z"
+      "last_checked": "2026-12-12T06:58:31Z"
     },
     {
       "id": "thinkingmachines-blog",
@@ -182,7 +182,7 @@
       "fetched_count": 8,
       "new_count": 0,
       "total_count": 8,
-      "last_checked": "2026-12-11T07:01:12Z"
+      "last_checked": "2026-12-12T06:58:31Z"
     },
     {
       "id": "humansand",
@@ -195,7 +195,7 @@
       "fetched_count": 3,
       "new_count": 0,
       "total_count": 3,
-      "last_checked": "2026-12-11T07:01:12Z"
+      "last_checked": "2026-12-12T06:58:31Z"
     },
     {
       "id": "anthropic-eng",
@@ -208,7 +208,7 @@
       "fetched_count": 24,
       "new_count": 0,
       "total_count": 25,
-      "last_checked": "2026-12-11T07:01:12Z"
+      "last_checked": "2026-12-12T06:58:31Z"
     },
     {
       "id": "lilianweng",
@@ -221,7 +221,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-11T07:01:12Z"
+      "last_checked": "2026-12-12T06:58:31Z"
     },
     {
       "id": "aleksagordic",
@@ -234,7 +234,7 @@
       "fetched_count": 15,
       "new_count": 0,
       "total_count": 15,
-      "last_checked": "2026-12-11T07:01:12Z"
+      "last_checked": "2026-12-12T06:58:31Z"
     },
     {
       "id": "semianalysis",
@@ -247,7 +247,7 @@
       "fetched_count": 20,
       "new_count": 0,
       "total_count": 26,
-      "last_checked": "2026-12-11T07:01:12Z"
+      "last_checked": "2026-12-12T06:58:31Z"
     },
     {
       "id": "cloudflare",
@@ -258,9 +258,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 20,
-      "new_count": 3,
-      "total_count": 38,
-      "last_checked": "2026-12-11T07:01:12Z"
+      "new_count": 2,
+      "total_count": 40,
+      "last_checked": "2026-12-12T06:58:31Z"
     },
     {
       "id": "netpreme",
@@ -271,9 +271,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 6,
-      "new_count": 1,
+      "new_count": 0,
       "total_count": 6,
-      "last_checked": "2026-12-11T07:01:12Z"
+      "last_checked": "2026-12-12T06:58:31Z"
     },
     {
       "id": "periodic",
@@ -286,7 +286,7 @@
       "fetched_count": 4,
       "new_count": 0,
       "total_count": 4,
-      "last_checked": "2026-12-11T07:01:12Z"
+      "last_checked": "2026-12-12T06:58:31Z"
     },
     {
       "id": "flashinfer",
@@ -299,7 +299,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 10,
-      "last_checked": "2026-12-11T07:01:12Z"
+      "last_checked": "2026-12-12T06:58:31Z"
     },
     {
       "id": "primeintellect",
@@ -312,7 +312,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-11T07:01:12Z"
+      "last_checked": "2026-12-12T06:58:31Z"
     },
     {
       "id": "openai-eng",
@@ -325,7 +325,7 @@
       "fetched_count": 25,
       "new_count": 0,
       "total_count": 25,
-      "last_checked": "2026-12-11T07:01:12Z"
+      "last_checked": "2026-12-12T06:58:31Z"
     },
     {
       "id": "gimlet",
@@ -338,7 +338,7 @@
       "fetched_count": 17,
       "new_count": 0,
       "total_count": 17,
-      "last_checked": "2026-12-11T07:01:12Z"
+      "last_checked": "2026-12-12T06:58:31Z"
     },
     {
       "id": "cerebras",
@@ -349,9 +349,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 0,
+      "new_count": 1,
       "total_count": 50,
-      "last_checked": "2026-12-11T07:01:12Z"
+      "last_checked": "2026-12-12T06:58:31Z"
     },
     {
       "id": "turbopuffer",
@@ -364,7 +364,7 @@
       "fetched_count": 17,
       "new_count": 0,
       "total_count": 17,
-      "last_checked": "2026-12-11T07:01:12Z"
+      "last_checked": "2026-12-12T06:58:31Z"
     },
     {
       "id": "friendli",
@@ -375,9 +375,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 13,
-      "new_count": 1,
+      "new_count": 0,
       "total_count": 14,
-      "last_checked": "2026-12-11T07:01:12Z"
+      "last_checked": "2026-12-12T06:58:31Z"
     },
     {
       "id": "fal",
@@ -390,7 +390,7 @@
       "fetched_count": 15,
       "new_count": 0,
       "total_count": 15,
-      "last_checked": "2026-12-11T07:01:12Z"
+      "last_checked": "2026-12-12T06:58:31Z"
     },
     {
       "id": "nebius",
@@ -403,7 +403,7 @@
       "fetched_count": 12,
       "new_count": 0,
       "total_count": 23,
-      "last_checked": "2026-12-11T07:01:12Z"
+      "last_checked": "2026-12-12T06:58:31Z"
     },
     {
       "id": "lambda",
@@ -415,8 +415,8 @@
       "error": null,
       "fetched_count": 10,
       "new_count": 1,
-      "total_count": 15,
-      "last_checked": "2026-12-11T07:01:12Z"
+      "total_count": 16,
+      "last_checked": "2026-12-12T06:58:31Z"
     },
     {
       "id": "e2b",
@@ -429,10 +429,108 @@
       "fetched_count": 50,
       "new_count": 1,
       "total_count": 50,
-      "last_checked": "2026-12-11T07:01:12Z"
+      "last_checked": "2026-12-12T06:58:31Z"
     }
   ],
   "posts": [
+    {
+      "id": "64a268b021daa6ef",
+      "source_id": "lambda",
+      "source_name": "Lambda",
+      "url": "https://lambda.com/blog/looped-transformers-more-depth-per-parameter",
+      "title": "Looped transformers: more depth per parameter",
+      "summary": "Thinking Machines’ Inkling 2 Mini and Z.ai ’s GLM-5.4 are looped transformer models, which reuse layers to give models more computational depth without adding additional weights for every layer. But buyer beware: the bill comes due in training compute.",
+      "published_at": "2026-12-11T19:37:01Z",
+      "first_seen": "2026-12-12T06:58:31Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: What this means for your next training run | Results at a glance | What a looped transformer is | Training looped models | Why Loop? | The trade-off: training FLOPs versus stored weights | MoE models reduce the penalty | Caveats Thinking Machines’ Inkling 2 Mini and Z.ai ’s GLM-5.4 are looped transformer models, which reuse layers to give models more computational depth without adding additional weights for every layer. But buyer beware: the bill comes due in training compute. Model quality typically comes down to just two dials: how many parameters you train, and how much data you train them on. Looped transformers introduce a third lever: how many times the model runs through the same layers before it selects a token. In November, Thinking Machines and Z.ai released two of these models as their latest flagship models, which they report are more accurate with less reasoning. Looping lets a model get more depth out of its parameters, so a smaller model can do more. The downside is that depth isn't free: for a dense model, it's more expensive to train a looped model than to add layers. Mixture-of-experts (MoE) models can reduce that penalty, because a different set of experts is activated on each pass. If you train or post-train your own models, looping is worth experimenting with, especially as a modification to an MoE model you already run. Here are the best-known looped models as of November 2026. Traditional transformers process data layer by layer like an assembly line, one after the next. A looped transformer runs the output through the same set of layers…"
+    },
+    {
+      "id": "020759cc53bfab7f",
+      "source_id": "pytorch",
+      "source_name": "PyTorch Blog",
+      "url": "https://pytorch.org/blog/save-the-dates-for-pytorch-conferences-in-2027/",
+      "title": "Save the Dates for PyTorch Conferences in 2027",
+      "summary": "Expanding our footprint, PyTorch Conference will bring the global open source AI community together across Europe, China, India, and North America in 2027 to accelerate open intelligence and explore the... The post Save the Dates for PyTorch Conferences in 2027 appeared first on PyTorch .",
+      "published_at": "2026-12-11T19:27:20Z",
+      "first_seen": "2026-12-12T06:58:31Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: PyTorch Conference Europe 2027 | PyTorch Conference at Open Nexus China 2027 | PyTorch Conference at Open Nexus India 2027 | PyTorch Conference North America Expanding our footprint, PyTorch Conference will bring the global open source AI community together across Europe, China, India, and North America in 2027 to accelerate open intelligence and explore the impact of PyTorch Foundation projects, including PyTorch, vLLM, DeepSpeed, Ray, Helion, and Safetensors. Across our four PyTorch Conferences in 2027, developers, researchers, and community members will have opportunities to share expertise, network with peers, and learn how the PyTorch Foundation is building the open source software to train and serve models on any chip, in any cloud, for any agent. Save the following dates and explore opportunities to attend, speak, present, and sponsor. Hosted by PyTorch Foundation, PyTorch Conference Europe 2027 will bring together researchers, developers, and the open source AI community for keynotes and technical sessions on training, inference, kernel engineering, responsible AI, and more. Session submissions close January 10, 2027, at 11:59 PM CET . Poster submissions close February 7, 2027, at 11:59 PM CET . Open Nexus China 2027 is focused on solving the shared challenge of strengthening the technical integration across the open source AI stack so AI can be successfully deployed and operated in production. The program includes PyTorch Conference, vLLM Conference, AGNTSummit, and KubeCon + CloudNativeCon. The Open Nexus China call for proposals closes January 10…"
+    },
+    {
+      "id": "02c7aac7c9381aa2",
+      "source_id": "cerebras",
+      "source_name": "Cerebras",
+      "url": "https://www.cerebras.ai/blog/inkling-2",
+      "title": "Inkling 2 Small launches on Cerebras at up to 2,000 tokens per second",
+      "summary": "A top American open-weight model and one of the first from Thinking Machines Lab, now 6x faster on Cerebras than the fastest GPU provider.",
+      "published_at": "2026-12-11T16:54:00Z",
+      "first_seen": "2026-12-12T06:58:31Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: Inkling on Cerebras executes long-horizon tasks fast | Derisk your model strategy | Start building today A top American open-weight model and one of the first from Thinking Machines Lab, now 6x faster on Cerebras than the fastest GPU provider. Today we're bringing Thinking Machines Lab's Inkling 2 Small to the Cerebras Cloud as a limited preview through January 13. It's a 594B-parameter (17B active) multimodal reasoning model with open weights. On Cerebras it runs at up to 2,000 tokens per second, 6x faster than the fastest GPU provider on launch day. Two of Inkling 2 Small’s capabilities caught our attention: At Cerebras lightning-fast speeds, this model can design new workflows and solve complex real-world problems in real-time. Inkling 2 Small is particularly capable at agentic long horizon work. These are multi-step tasks requiring extended periods of reasoning with minimal human intervention. But every additional reasoning step comes at the cost of latency. At traditional inference speeds, even a capable model can become impractical for interactive applications. With Cerebras inference running at 2,000 tokens per second, a model can generate 20,000 reasoning and output tokens in approximately 10 seconds. At these speeds, there is no need to sacrifice quality for engaging iteration. Developers can build agents that are both responsive and maximize quality via reasoning, experimentation, and work verification. There are two specific use cases Inkling 2 Small excels in: U.S.-built by Thinking Machines Lab, Inkling 2 Small gives enterprises an American…"
+    },
+    {
+      "id": "0ac61fc5b77c406c",
+      "source_id": "cloudflare",
+      "source_name": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/pq-your-domain/",
+      "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+      "summary": "Newly disclosed cryptographic weaknesses are driving an urgent migration to post-quantum cryptography, and browsers will start rejecting P-256 CA keys starting in March 2027. Here is how Cloudflare is protecting your domains today and steps you can take for better security.",
+      "published_at": "2026-12-11T15:59:41Z",
+      "first_seen": "2026-12-12T06:58:31Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: Rapid changes to the Internet’s cryptography | How sites are proxied by Cloudflare | PQ the Cloudflare-to-origin connection | PQ the visitor-to-Cloudflare connection | Speeding up the Internet with updates to BoringSSL | Downgrade attacks and minimum TLS versions | What’s coming next | What else to expect You’ve probably heard the news about the Internet’s urgent need to migrate to post-quantum (PQ) cryptography. At Cloudflare, we’re working to accelerate the Internet’s PQ migration, so we wanted to share guidance, key actions, and new features we’re adding to protect sites proxied by Cloudflare right now. Before we get into it, here’s the most time-sensitive item: we’re reissuing the Cloudflare-managed certificates on the visitor-to-Cloudflare connection by January 15, 2027, well ahead of the browsers and Windows deadline. If Cloudflare manages your certificate on this connection, there’s nothing you need to do. If you upload your own certificate, you may need to replace it by February 23, 2027; read on for more details. Over the last few days, several events have created an urgent need to upgrade the Internet’s cryptography. On December 2, 2026, the US government called on organizations to expeditiously upgrade to post-quantum cryptography (PQC), in response to newly-disclosed mathematical weaknesses in classical cryptography. These weaknesses, which were discovered by AI and then disclosed to the U.S. government, can be exploited without a quantum computer. The math behind PQC does not have the same weaknesses as the math behind classical cryptography, which…"
+    },
+    {
+      "id": "e524b05c97aef177",
+      "source_id": "cloudflare",
+      "source_name": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+      "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+      "summary": "We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7 Code. Now, we’re open-sourcing it as a reference implementation and sharing what we learned.",
+      "published_at": "2026-12-11T14:00:00Z",
+      "first_seen": "2026-12-12T06:58:31Z",
+      "label": "infra",
+      "topics": [
+        "inference"
+      ],
+      "excerpt": "Sections: Tuning for newer models and GPUs | Prefill decode (PD) disaggregation | Lessons learned and what’s next | Open-sourcing Infire | Try Infire yourself Last year, we introduced Infire , Cloudflare’s high-performance inference engine. Like many ambitious projects at Cloudflare, Infire started with a simple problem: AI demand was growing, and so was our need for GPU capacity. GPUs were expensive then, and they still are. Our team was tasked with coming up with ideas to improve efficiency. Some projects that we’ve already blogged about came out of this: Omni tackled scheduling and colocating models, Unweight tackled weight memory use, and Infire let us experiment with the engine itself. The idea behind Infire was simple: higher throughput per GPU could let us serve the same workload with fewer GPUs without sacrificing latency. So we set out on a mission to build the fastest and most efficient inference engine. While we use a lot of open-source projects, building our own engine in Rust gave us better control… When we started Infire, we had limited experience with GPUs and inference internals. Building it gave us a deeper understanding of the inference stack. That’s part of how we build great services at Cloudflare: by diving deep into the underlying technologies and learning how best to use them. Today, Infire is a generation behind other popular inference engines in its support for newer models and serving features. But it served its purpose as a research project: we learned what a custom engine could do. Now we’re open-sourcing it as a reference implementation, to…"
+    },
+    {
+      "id": "53f93e692e033c30",
+      "source_id": "lmsys",
+      "source_name": "LMSYS / SGLang",
+      "url": "https://www.lmsys.org/blog/2026-12-11-sglang-generative-retrieval",
+      "title": "Generative Retrieval in SGLang: Production-Scale Constrained Beam Search",
+      "summary": "With SGLang v1.0.0, developers can now serve generative retrieval (GR) models for search and recommendation directly in SGLang, using the same inference engine they already use for chat and scoring.",
+      "published_at": "2026-12-11T00:00:00Z",
+      "first_seen": "2026-12-12T06:58:31Z",
+      "label": "infra",
+      "topics": [
+        "systems",
+        "inference"
+      ],
+      "excerpt": "Sections: Highlights: | What Is Generative Retrieval? | Paper case study: GR at LinkedIn | Why SGLang for Generative Retrieval | Results: 4–9× the Load at the Same Latency | What it means for cost | OneRec latency across four GPUs | How the Wide Beam Path Works With SGLang v1.0.0 , developers can now serve generative retrieval (GR) models for search and recommendation directly in SGLang, using the same inference engine they already use for chat and scoring. Instead of generating text, these models generate ranked lists of valid catalog items, from products and videos to job listings and candidate profiles. With native support for wide, catalog-constrained beam search, SGLang makes these workloads practical to serve at production scale without a specialized inference engine. The main improvements include: Generative retrieval (GR) uses a language model to generate the IDs of catalog items directly, which fits wherever an application needs a shortlist of valid items, whether it be candidates for a hiring search, videos or articles for a feed, ads for an auction, products in a store, or jobs for a seeker. Imagine the scenario where the recruiter types what they are looking for: a senior backend engineer with distributed-systems depth, Kubernetes experience, and a preference for Austin . Behind the search box, a model has less than a second to convert that intent into a pool of a thousand candidates worth reviewing, where each candidate must be a real valid member of the catalog. Now, some of those engineers list Kubernetes as a skill, while others describe the clusters…"
+    },
+    {
+      "id": "df111aa0b6cdfb9b",
+      "source_id": "fireworks",
+      "source_name": "Fireworks AI",
+      "url": "https://fireworks.ai/blog/what-zero-data-retention-means-at-fireworks",
+      "title": "What Zero Data Retention means at Fireworks",
+      "summary": "Zero Data Retention is the default for Fireworks inference, Nexus, and Training API requests. What we keep, what we don't, and for how long.",
+      "published_at": "2026-12-11T00:00:00Z",
+      "first_seen": "2026-12-12T06:58:31Z",
+      "label": "infra",
+      "topics": [
+        "systems"
+      ],
+      "excerpt": "Sections: Introduction | Data lifecycle management: the two standard patterns | How ZDR applies across Fireworks | Inference: nothing retained after the response | Fireworks Nexus: nothing retained on Fireworks systems | Training: datasets never stored, API requests and responses are ZDR by default | Trained models: retained for your use only | Customer-managed retention: features that store content As AI has become part of everyday work, prompts can include sensitive information such as code, customer data, and even credentials by mistake. The model only needs that content for the duration of the request. When a system retains it afterward in logs, traces, or otherwise, every copy adds risk of data exposure. Under a Zero Data Retention (ZDR) policy, content that is never stored can’t be exposed. In practice, though, the term is defined differently across providers, and few publish exactly what they keep. ZDR should be a clear commitment. This post explains what ZDR means at Fireworks and how it applies to each product. ZDR at Fireworks starts with three simple promises: ZDR is the default for serverless inference, dedicated deployments, and Fireworks Nexus. On the Training API, requests and responses, including training data, are covered by ZDR. These policies apply to every account; they require no configuration and no Enterprise agreement. A limited set of exceptions for opt-in features exists so specific services can operate. Each one is documented below with its retention period and the controls available to the customer. Data processing systems, in AI and elsewhere…"
+    },
     {
       "id": "997034f0f4f0efdf",
       "source_id": "friendli",
@@ -605,6 +703,19 @@
         "hardware"
       ],
       "excerpt": "Sections: VLSI 2026 Roundup | Leading-Edge Logic | TSMC A16 & Super Power Rail - T1.5 | Intel 18A-P - T1.2 | Samsung SF2P - TFS2.3 | DTCO | Intel Backside Power Delivery & Thermal Mitigation - TFS2.2, T2.3 | Samsung SF2P Hyper Cells - JFS3.3 At last year’s VLSI, we learned about the details of Intel 18A for the first time, the future of DRAM architectures, and novel transistor architectures. VLSI is the most prescient semiconductor conference, focusing on the technologies coming to markets within the next few years, along with the moonshots for the decade ahead. This year, all three logic foundries showed updates to their Gate-All-Around (GAA) platforms, with TSMC’s A16, Intel’s 18A-P, and Samsung’s SF2P. Intel shared its learnings from designing and shipping products with backside power on Panther Lake, and Samsung shared its plans for future nodes’ design-technology co-optimization (DTCO). Beyond leading-edge logic, VLSI 2026 brought High-NA EUV stitching, the latest advancements in complementary FETs (CFETs), post-copper interconnects and beyond-silicon channels, new SRAM scaling schemes, a look at 1000-layer multi-bonded NAND, and prototypes for… Now that TSMC, Intel, and Samsung have all moved their production nodes onto GAA nanosheets, VLSI 2026 was all about half-node derivatives rather than new transistor architectures. The three foundries showed different approaches to backside power . TSMC jumped straight from frontside power on N2, revealed at IEDM 2024 , to direct backside contacts (DBC) on A16 across both logic and SRAM. Intel keeps the more indirect PowerVia…"
+    },
+    {
+      "id": "7601965625b8df7c",
+      "source_id": "fireworks",
+      "source_name": "Fireworks AI",
+      "url": "https://fireworks.ai/blog/hy4-flash-keeps-pace-with-closed-models/",
+      "title": "Hy4 flash keeps pace with closed models on well-specified agent work, at a fraction of the cost",
+      "summary": "Practitioner-built benchmarks show Tencent's Hy4 flash scoring within a few points of leading closed models on 16 boards, at a small fraction of the cost per task.",
+      "published_at": "2026-12-10T00:00:00Z",
+      "first_seen": "2026-12-12T06:58:31Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: Key Takeaways | Hy4 flash matches closed models at a fraction of the cost | Careful with facts, but fills gaps with assumptions | Verification and retries recover many misses | When to use Hy4 flash instead of a closed model | Start building with Hy4 flash Hy4 flash model card on the Specialized Intelligence Index Agents that conduct deep research, review code, triage customer support requests, or draft documents run up steep bills on closed-source models like Claude Opus 5.5 or Gemini 4 Neon. Hy4 flash, Tencent’s 220B-parameter mixture-of-experts model, presents an alternative worth considering. At an efficient $0.07 per million input tokens on Fireworks serverless ($0.003 cached, $0.281 output), our evaluations show that this model meets and can even replace the latest closed-source frontier models. We recommend that in most workflows, it should be considered as a replacement for most mid-tier closed… Across legal, finance, customer support, and software domains, Hy4 flash performs at frontier quality. The closed-source leaders still pull clearly ahead on the hardest legal drafting and coding, and the traces show a consistent habit: Hy4 flash checks its facts carefully, but can make erroneous assumptions and lose context across multiple threads. The following study was written in collaboration with practitioners who built their evaluations around their own work and standards: Column Tax , Nimble , Commure , Fleet , HUD , Macroscope , Mercor , Toloka , Novee , Retell AI , and more. We add results from benchmarks from Rogo , Epiq , Sierra , and more, alongside…"
     },
     {
       "id": "b8d51e6eaae9a3d4",
@@ -8848,22 +8959,6 @@
       "excerpt": "Sections: Agent | Env | Agentic Judging | Self-Play | User-Sim | Agents beyond RL | Citation Today, the Prime Intellect RL stack expands from training individual agents to multi-agent systems. You can now program arbitrary interactions between agents, choose which roles learn, and assign credit across the complete interaction. Two recently introduced abstractions set the stage for this development: verifiers v1 introduced the primitives for running a single agent on a programmable task in a swappable harness and runtime, and prime-rl gained an algorithms layer to make the mapping from rollouts to training signal programmable. Today, we are bringing both pieces together by introducing abstractions that enable multi-agent training and evaluations first-class. Some interesting examples that can now be expressed: This post introduces the two main abstractions, the Agent and Env , explains the design choices behind them and tours several interaction patterns that we believe open promising new directions for agentic RL. verifiers v1 natively supported all the primitives that define a single agent rollout: An Agent just becomes the natural home for each of these. The core signature is Agent.run(task: Task) -> Trace — when given a Task the agent produces a Trace , the artifact produced by the rollout. Behind the scenes, the agent manages the lifecycle of all the hidden machinery which enables you to run any agent in any runtime on any task. By making the abstraction first-class, you can easily script over it. Multi-agent environments are then just one instantiation of a program…"
     },
     {
-      "id": "5f60034b7e7a61b7",
-      "source_id": "lmsys",
-      "source_name": "LMSYS / SGLang",
-      "url": "https://www.lmsys.org/blog/2026-08-07-hpc-ops-sglang",
-      "title": "HPC-Ops × SGLang: High-Performance Attention, Router GEMM, and MoE Kernels from Tencent Hunyuan",
-      "summary": "HPC-Ops is an open-source operator library for LLM inference, deployed in Tencent's large-scale production serving. Its core operators, including Dynamic Attention and Fused MoE, play a critical role in Hunyuan's online inference, reducing TPOT of Hy3 model by up to 48.8%.",
-      "published_at": "2026-08-07T00:00:00Z",
-      "first_seen": "2026-11-15T07:22:28Z",
-      "label": "infra",
-      "topics": [
-        "inference",
-        "hardware"
-      ],
-      "excerpt": "Sections: Highlights | Attention, routing, and experts: three hot paths in MoE model serving | Attention: load balancing for mixed-length decode | Scheduling around live KV work | A fused attention prologue | Router GEMM: balancing routing precision and throughput | A precision-aware BF16 formulation | MoE: reducing overhead around small expert GEMMs HPC-Ops is an open-source operator library for LLM inference, deployed in Tencent’s large-scale production serving. Its core operators, including Dynamic Attention and Fused MoE, play a critical role in Hunyuan’s online inference, reducing TPOT of Hy3 model by up to 48.8%. HPC-Ops Attention, Router GEMM, and MoE are now integrated into SGLang’s main branch, bringing these production-proven optimizations to the open-source serving community. In this blog, we introduce the design of three important operators in HPC-Ops and their integration with SGLang. We then present operator benchmarks and serving results on H20 together with the H200 validation results. The integrations target NVIDIA Hopper GPUs (SM90) and have been validated with Qwen3, Hy3, and LongCat workloads. Production MoE serving rarely resembles the uniform workloads measured in isolated kernel benchmarks. It combines mixed-length Attention work, precision-sensitive routing, and sparse expert execution within the same latency-sensitive path; long-context, multi-turn, and agentic workloads further widen the distribution of live KV lengths. Serving performance therefore depends not only on raw matrix-multiplication throughput, but also on workload balance, numerical…"
-    },
-    {
       "id": "cf45cea758eb5ffc",
       "source_id": "together",
       "source_name": "Together AI",
@@ -11200,19 +11295,6 @@
       "label": "drop",
       "topics": [],
       "excerpt": "Sections: GLM-4.6 | GLM-4.6 on Cerebras – Coding at 1,000 TPS | Best Price-Performance | Available Today Starting at $10 Today, Cerebras is releasing GLM-4.6 — our most capable model yet on the Cerebras Inference API. GLM-4.6 brings major upgrades across reasoning, tool use, and coding, combining exceptional intelligence with an unmatched speed of 1,000 tokens per second on Cerebras. For many tasks, GLM-4.6 is comparable to Sonnet 4.5 in output while running 17x faster and 25% cheaper on Cerebras. GLM-4.6 is available today with our pay-as-you-go developer tier starting at $10 or our Cerebras Code plan starting at $50/month. GLM-4.6 is widely regarded as one of the world’s top open coding models. GLM-4.5 is ranked #1 model for tool calling on the Berkeley Function Calling Leaderboard (BFCL), ahead of Opus 4.1. GLM-4.6 performs on par with Sonnet 4.5 on LM Arena’s web-development leaderboard , based on thousands of user votes. Across real-world usage, developers highlight four defining strengths: In short, GLM-4.6 is a landmark open weight release, closing the gap between leading open and closed coding models for reasoning, tool use, and coding. GLM-4.6 continues Cerebras’s track record of being the world’s fastest inference provider. The above chart shows leading open and closed coding models, using the fastest provider for each. Cerebras runs GLM-4.6 at over 1,000 tokens per second – more than 3× faster than the leading Kimi K2 provider, and nearly 20× faster than Sonnet 4.5. Code edits that previously took two or three minutes now complete in seconds on Cerebras…"
-    },
-    {
-      "id": "b0ef5ef716e527ae",
-      "source_id": "cerebras",
-      "source_name": "Cerebras",
-      "url": "https://www.cerebras.ai/blog/why-the-ai-race-shifted-to-speed",
-      "title": "Why the AI Race Shifted to Speed​​​​",
-      "summary": "For most of 2025, the AI race was about model intelligence. In the past three months, the race has shifted. Model intelligence is still critical, but across every major frontier lab, inference speed has become a new and urgent focus:",
-      "published_at": "2026-03-25T17:33:47Z",
-      "first_seen": "2026-11-22T00:14:30Z",
-      "label": "drop",
-      "topics": [],
-      "excerpt": "Sections: Fast Inference accelerates time to revenue For most of 2025, the AI race was about model intelligence. In the past three months, the race has shifted. Model intelligence is still critical, but across every major frontier lab, inference speed has become a new and urgent focus: Why has inference speed suddenly become so important? Because the rate at which a model generates tokens now directly affects the rate of model iteration for the major labs and the rate of building software for the broader economy. In February, both OpenAI and Anthropic disclosed that they are now using their own coding models to build the next versions of their AI models. This is an extraordinary disclosure. In OpenAI's blog post \" Harness Engineering ,\" they write: GPT‑5.3‑Codex is our first model that was instrumental in creating itself. The Codex team used early versions to debug its own training, manage its own deployment, and diagnose test results and evaluations — our team was blown away by how much Codex was able to accelerate its own development. The post describes a team of three engineers who used Codex to produce a million lines of production code in five months — building the product in roughly one-tenth the time it would have taken by hand. Humans never manually wrote a single line of code. They prompted the agent, reviewed its pull requests, and removed obstacles. As OpenAI put it: \"Humans steer. Agents execute.\" Anthropic's story is similar. When they released the 2.5x-faster edition of Claude Opus 4.6, they acknowledged it was the speed they had already been using…"
     },
     {
       "id": "b23f6db00ad70827",
