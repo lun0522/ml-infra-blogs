@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T06:58:31Z",
-  "last_new_count": 17,
+  "generated_at": "2026-12-13T05:32:54Z",
+  "last_new_count": 10,
   "sources": [
     {
       "id": "vllm",
@@ -13,7 +13,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-12T06:58:31Z"
+      "last_checked": "2026-12-13T05:32:54Z"
     },
     {
       "id": "lmsys",
@@ -24,9 +24,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 1,
+      "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-12T06:58:31Z"
+      "last_checked": "2026-12-13T05:32:54Z"
     },
     {
       "id": "modal",
@@ -39,7 +39,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-12T06:58:31Z"
+      "last_checked": "2026-12-13T05:32:54Z"
     },
     {
       "id": "baseten",
@@ -52,7 +52,7 @@
       "fetched_count": 13,
       "new_count": 0,
       "total_count": 25,
-      "last_checked": "2026-12-12T06:58:31Z"
+      "last_checked": "2026-12-13T05:32:54Z"
     },
     {
       "id": "fireworks",
@@ -63,9 +63,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 15,
-      "new_count": 2,
+      "new_count": 0,
       "total_count": 26,
-      "last_checked": "2026-12-12T06:58:31Z"
+      "last_checked": "2026-12-13T05:32:54Z"
     },
     {
       "id": "together",
@@ -78,7 +78,7 @@
       "fetched_count": 50,
       "new_count": 8,
       "total_count": 50,
-      "last_checked": "2026-12-12T06:58:31Z"
+      "last_checked": "2026-12-13T05:32:54Z"
     },
     {
       "id": "anyscale",
@@ -91,7 +91,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-12T06:58:31Z"
+      "last_checked": "2026-12-13T05:32:54Z"
     },
     {
       "id": "skypilot",
@@ -104,7 +104,7 @@
       "fetched_count": 12,
       "new_count": 0,
       "total_count": 12,
-      "last_checked": "2026-12-12T06:58:31Z"
+      "last_checked": "2026-12-13T05:32:54Z"
     },
     {
       "id": "crusoe",
@@ -117,7 +117,7 @@
       "fetched_count": 12,
       "new_count": 0,
       "total_count": 20,
-      "last_checked": "2026-12-12T06:58:31Z"
+      "last_checked": "2026-12-13T05:32:54Z"
     },
     {
       "id": "pytorch",
@@ -128,9 +128,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 10,
-      "new_count": 1,
+      "new_count": 0,
       "total_count": 24,
-      "last_checked": "2026-12-12T06:58:31Z"
+      "last_checked": "2026-12-13T05:32:54Z"
     },
     {
       "id": "nvidia",
@@ -143,7 +143,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-12T06:58:31Z"
+      "last_checked": "2026-12-13T05:32:54Z"
     },
     {
       "id": "modular",
@@ -156,7 +156,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-12T06:58:31Z"
+      "last_checked": "2026-12-13T05:32:54Z"
     },
     {
       "id": "timdettmers",
@@ -169,7 +169,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 10,
-      "last_checked": "2026-12-12T06:58:31Z"
+      "last_checked": "2026-12-13T05:32:54Z"
     },
     {
       "id": "thinkingmachines-blog",
@@ -182,7 +182,7 @@
       "fetched_count": 8,
       "new_count": 0,
       "total_count": 8,
-      "last_checked": "2026-12-12T06:58:31Z"
+      "last_checked": "2026-12-13T05:32:54Z"
     },
     {
       "id": "humansand",
@@ -195,7 +195,7 @@
       "fetched_count": 3,
       "new_count": 0,
       "total_count": 3,
-      "last_checked": "2026-12-12T06:58:31Z"
+      "last_checked": "2026-12-13T05:32:54Z"
     },
     {
       "id": "anthropic-eng",
@@ -208,7 +208,7 @@
       "fetched_count": 24,
       "new_count": 0,
       "total_count": 25,
-      "last_checked": "2026-12-12T06:58:31Z"
+      "last_checked": "2026-12-13T05:32:54Z"
     },
     {
       "id": "lilianweng",
@@ -221,7 +221,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-12T06:58:31Z"
+      "last_checked": "2026-12-13T05:32:54Z"
     },
     {
       "id": "aleksagordic",
@@ -234,7 +234,7 @@
       "fetched_count": 15,
       "new_count": 0,
       "total_count": 15,
-      "last_checked": "2026-12-12T06:58:31Z"
+      "last_checked": "2026-12-13T05:32:54Z"
     },
     {
       "id": "semianalysis",
@@ -245,9 +245,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 20,
-      "new_count": 0,
-      "total_count": 26,
-      "last_checked": "2026-12-12T06:58:31Z"
+      "new_count": 1,
+      "total_count": 27,
+      "last_checked": "2026-12-13T05:32:54Z"
     },
     {
       "id": "cloudflare",
@@ -258,9 +258,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 20,
-      "new_count": 2,
+      "new_count": 0,
       "total_count": 40,
-      "last_checked": "2026-12-12T06:58:31Z"
+      "last_checked": "2026-12-13T05:32:54Z"
     },
     {
       "id": "netpreme",
@@ -273,7 +273,7 @@
       "fetched_count": 6,
       "new_count": 0,
       "total_count": 6,
-      "last_checked": "2026-12-12T06:58:31Z"
+      "last_checked": "2026-12-13T05:32:54Z"
     },
     {
       "id": "periodic",
@@ -286,7 +286,7 @@
       "fetched_count": 4,
       "new_count": 0,
       "total_count": 4,
-      "last_checked": "2026-12-12T06:58:31Z"
+      "last_checked": "2026-12-13T05:32:54Z"
     },
     {
       "id": "flashinfer",
@@ -299,7 +299,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 10,
-      "last_checked": "2026-12-12T06:58:31Z"
+      "last_checked": "2026-12-13T05:32:54Z"
     },
     {
       "id": "primeintellect",
@@ -312,7 +312,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-12T06:58:31Z"
+      "last_checked": "2026-12-13T05:32:54Z"
     },
     {
       "id": "openai-eng",
@@ -325,7 +325,7 @@
       "fetched_count": 25,
       "new_count": 0,
       "total_count": 25,
-      "last_checked": "2026-12-12T06:58:31Z"
+      "last_checked": "2026-12-13T05:32:54Z"
     },
     {
       "id": "gimlet",
@@ -338,7 +338,7 @@
       "fetched_count": 17,
       "new_count": 0,
       "total_count": 17,
-      "last_checked": "2026-12-12T06:58:31Z"
+      "last_checked": "2026-12-13T05:32:54Z"
     },
     {
       "id": "cerebras",
@@ -349,9 +349,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 1,
+      "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-12T06:58:31Z"
+      "last_checked": "2026-12-13T05:32:54Z"
     },
     {
       "id": "turbopuffer",
@@ -364,7 +364,7 @@
       "fetched_count": 17,
       "new_count": 0,
       "total_count": 17,
-      "last_checked": "2026-12-12T06:58:31Z"
+      "last_checked": "2026-12-13T05:32:54Z"
     },
     {
       "id": "friendli",
@@ -377,7 +377,7 @@
       "fetched_count": 13,
       "new_count": 0,
       "total_count": 14,
-      "last_checked": "2026-12-12T06:58:31Z"
+      "last_checked": "2026-12-13T05:32:54Z"
     },
     {
       "id": "fal",
@@ -390,7 +390,7 @@
       "fetched_count": 15,
       "new_count": 0,
       "total_count": 15,
-      "last_checked": "2026-12-12T06:58:31Z"
+      "last_checked": "2026-12-13T05:32:54Z"
     },
     {
       "id": "nebius",
@@ -403,7 +403,7 @@
       "fetched_count": 12,
       "new_count": 0,
       "total_count": 23,
-      "last_checked": "2026-12-12T06:58:31Z"
+      "last_checked": "2026-12-13T05:32:54Z"
     },
     {
       "id": "lambda",
@@ -414,9 +414,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 10,
-      "new_count": 1,
+      "new_count": 0,
       "total_count": 16,
-      "last_checked": "2026-12-12T06:58:31Z"
+      "last_checked": "2026-12-13T05:32:54Z"
     },
     {
       "id": "e2b",
@@ -429,10 +429,23 @@
       "fetched_count": 50,
       "new_count": 1,
       "total_count": 50,
-      "last_checked": "2026-12-12T06:58:31Z"
+      "last_checked": "2026-12-13T05:32:54Z"
     }
   ],
   "posts": [
+    {
+      "id": "875abf7820976c03",
+      "source_id": "semianalysis",
+      "source_name": "SemiAnalysis",
+      "url": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
+      "title": "Is the US Running Out of People to Build Datacenters?",
+      "summary": "Yes, there's a lot going on in the datacenter space right now. Even so, we haven't been shy about how bullish we are on the 2027 datacenter and AI infrastructure buildout, as we laid out last month in \" Datacenters 2027 \". The post-midterms political landscape and the state of the capital markets have led us to slightly revisit our forecast for the next few years, but 2027 is still the year datacenter construction…",
+      "published_at": "2026-12-12T08:22:29Z",
+      "first_seen": "2026-12-13T05:32:54Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: Demand Results | Modularization and How Datacenters Get Built | Debunking Misconceptions | Moving Workers: Travelers, Imports and Beds | Foreign Labor | Paying More, But How Much More? | Complementing the Solution Stack | Putting Everything Together Yes, there's a lot going on in the datacenter space right now. Even so, we haven't been shy about how bullish we are on the 2027 datacenter and AI infrastructure buildout, as we laid out last month in \" Datacenters 2027 \". The post-midterms political landscape and the state of the capital markets have led us to slightly revisit our forecast for the next few years, but 2027 is still the year datacenter construction activity inflects. Capacity at this scale doesn't show up without real bottlenecks, though. We covered the political one in our midterms piece, \" The Datacenter Backlash Goes… In our deep dive LEGO Datacenters , we unpacked modularization and what it actually takes to pull datacenter construction out of the field and into the factory. One of the big forces running underneath that whole trend is labor scarcity. With US critical IT capacity set to grow from 39 GW at the end of 2025 to 269 GW by 2030, and the 2028-29 pipeline shaping up as the biggest construction wave the industry has ever attempted, everyone seems to be asking the same thing: will there be enough people to build it all ? SemiAnalysis will be at PTC’27 in Honolulu this January. If you’re headed there, we’d love to meet. Join us on the water: PTC Ship 2027, Monday, January 18. We are hosting an evening cruise, more details to come. Please visit…"
+    },
     {
       "id": "64a268b021daa6ef",
       "source_id": "lambda",
