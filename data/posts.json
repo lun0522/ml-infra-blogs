@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T04:54:13Z",
-  "last_new_count": 9,
+  "generated_at": "2026-12-15T11:15:24Z",
+  "last_new_count": 17,
   "sources": [
     {
       "id": "vllm",
@@ -11,9 +11,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 0,
+      "new_count": 1,
       "total_count": 50,
-      "last_checked": "2026-12-14T04:54:13Z"
+      "last_checked": "2026-12-15T11:15:24Z"
     },
     {
       "id": "lmsys",
@@ -26,7 +26,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-14T04:54:13Z"
+      "last_checked": "2026-12-15T11:15:24Z"
     },
     {
       "id": "modal",
@@ -37,9 +37,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 0,
+      "new_count": 1,
       "total_count": 50,
-      "last_checked": "2026-12-14T04:54:13Z"
+      "last_checked": "2026-12-15T11:15:24Z"
     },
     {
       "id": "baseten",
@@ -49,10 +49,10 @@
       "monitor_url": "https://www.baseten.co/blog/",
       "status": "ok",
       "error": null,
-      "fetched_count": 13,
+      "fetched_count": 12,
       "new_count": 0,
       "total_count": 25,
-      "last_checked": "2026-12-14T04:54:13Z"
+      "last_checked": "2026-12-15T11:15:24Z"
     },
     {
       "id": "fireworks",
@@ -65,7 +65,7 @@
       "fetched_count": 15,
       "new_count": 0,
       "total_count": 26,
-      "last_checked": "2026-12-14T04:54:13Z"
+      "last_checked": "2026-12-15T11:15:24Z"
     },
     {
       "id": "together",
@@ -78,7 +78,7 @@
       "fetched_count": 50,
       "new_count": 8,
       "total_count": 50,
-      "last_checked": "2026-12-14T04:54:13Z"
+      "last_checked": "2026-12-15T11:15:24Z"
     },
     {
       "id": "anyscale",
@@ -91,7 +91,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-14T04:54:13Z"
+      "last_checked": "2026-12-15T11:15:24Z"
     },
     {
       "id": "skypilot",
@@ -104,7 +104,7 @@
       "fetched_count": 12,
       "new_count": 0,
       "total_count": 12,
-      "last_checked": "2026-12-14T04:54:13Z"
+      "last_checked": "2026-12-15T11:15:24Z"
     },
     {
       "id": "crusoe",
@@ -117,7 +117,7 @@
       "fetched_count": 12,
       "new_count": 0,
       "total_count": 20,
-      "last_checked": "2026-12-14T04:54:13Z"
+      "last_checked": "2026-12-15T11:15:24Z"
     },
     {
       "id": "pytorch",
@@ -130,7 +130,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 24,
-      "last_checked": "2026-12-14T04:54:13Z"
+      "last_checked": "2026-12-15T11:15:24Z"
     },
     {
       "id": "nvidia",
@@ -143,7 +143,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-14T04:54:13Z"
+      "last_checked": "2026-12-15T11:15:24Z"
     },
     {
       "id": "modular",
@@ -154,9 +154,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 0,
+      "new_count": 1,
       "total_count": 50,
-      "last_checked": "2026-12-14T04:54:13Z"
+      "last_checked": "2026-12-15T11:15:24Z"
     },
     {
       "id": "timdettmers",
@@ -169,7 +169,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 10,
-      "last_checked": "2026-12-14T04:54:13Z"
+      "last_checked": "2026-12-15T11:15:24Z"
     },
     {
       "id": "thinkingmachines-blog",
@@ -182,7 +182,7 @@
       "fetched_count": 8,
       "new_count": 0,
       "total_count": 8,
-      "last_checked": "2026-12-14T04:54:13Z"
+      "last_checked": "2026-12-15T11:15:24Z"
     },
     {
       "id": "humansand",
@@ -195,7 +195,7 @@
       "fetched_count": 3,
       "new_count": 0,
       "total_count": 3,
-      "last_checked": "2026-12-14T04:54:13Z"
+      "last_checked": "2026-12-15T11:15:24Z"
     },
     {
       "id": "anthropic-eng",
@@ -208,7 +208,7 @@
       "fetched_count": 24,
       "new_count": 0,
       "total_count": 25,
-      "last_checked": "2026-12-14T04:54:13Z"
+      "last_checked": "2026-12-15T11:15:24Z"
     },
     {
       "id": "lilianweng",
@@ -221,7 +221,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-14T04:54:13Z"
+      "last_checked": "2026-12-15T11:15:24Z"
     },
     {
       "id": "aleksagordic",
@@ -234,7 +234,7 @@
       "fetched_count": 15,
       "new_count": 0,
       "total_count": 15,
-      "last_checked": "2026-12-14T04:54:13Z"
+      "last_checked": "2026-12-15T11:15:24Z"
     },
     {
       "id": "semianalysis",
@@ -247,7 +247,7 @@
       "fetched_count": 20,
       "new_count": 0,
       "total_count": 27,
-      "last_checked": "2026-12-14T04:54:13Z"
+      "last_checked": "2026-12-15T11:15:24Z"
     },
     {
       "id": "cloudflare",
@@ -258,9 +258,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 20,
-      "new_count": 0,
-      "total_count": 40,
-      "last_checked": "2026-12-14T04:54:13Z"
+      "new_count": 2,
+      "total_count": 42,
+      "last_checked": "2026-12-15T11:15:24Z"
     },
     {
       "id": "netpreme",
@@ -273,7 +273,7 @@
       "fetched_count": 6,
       "new_count": 0,
       "total_count": 6,
-      "last_checked": "2026-12-14T04:54:13Z"
+      "last_checked": "2026-12-15T11:15:24Z"
     },
     {
       "id": "periodic",
@@ -286,7 +286,7 @@
       "fetched_count": 4,
       "new_count": 0,
       "total_count": 4,
-      "last_checked": "2026-12-14T04:54:13Z"
+      "last_checked": "2026-12-15T11:15:24Z"
     },
     {
       "id": "flashinfer",
@@ -299,7 +299,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 10,
-      "last_checked": "2026-12-14T04:54:13Z"
+      "last_checked": "2026-12-15T11:15:24Z"
     },
     {
       "id": "primeintellect",
@@ -312,7 +312,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-14T04:54:13Z"
+      "last_checked": "2026-12-15T11:15:24Z"
     },
     {
       "id": "openai-eng",
@@ -325,7 +325,7 @@
       "fetched_count": 25,
       "new_count": 0,
       "total_count": 25,
-      "last_checked": "2026-12-14T04:54:13Z"
+      "last_checked": "2026-12-15T11:15:24Z"
     },
     {
       "id": "gimlet",
@@ -338,7 +338,7 @@
       "fetched_count": 17,
       "new_count": 0,
       "total_count": 17,
-      "last_checked": "2026-12-14T04:54:13Z"
+      "last_checked": "2026-12-15T11:15:24Z"
     },
     {
       "id": "cerebras",
@@ -351,7 +351,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-14T04:54:13Z"
+      "last_checked": "2026-12-15T11:15:24Z"
     },
     {
       "id": "turbopuffer",
@@ -361,10 +361,10 @@
       "monitor_url": "https://turbopuffer.com/blog/rss.xml",
       "status": "ok",
       "error": null,
-      "fetched_count": 17,
-      "new_count": 0,
-      "total_count": 17,
-      "last_checked": "2026-12-14T04:54:13Z"
+      "fetched_count": 18,
+      "new_count": 1,
+      "total_count": 18,
+      "last_checked": "2026-12-15T11:15:24Z"
     },
     {
       "id": "friendli",
@@ -375,9 +375,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 13,
-      "new_count": 0,
-      "total_count": 14,
-      "last_checked": "2026-12-14T04:54:13Z"
+      "new_count": 1,
+      "total_count": 15,
+      "last_checked": "2026-12-15T11:15:24Z"
     },
     {
       "id": "fal",
@@ -390,7 +390,7 @@
       "fetched_count": 15,
       "new_count": 0,
       "total_count": 15,
-      "last_checked": "2026-12-14T04:54:13Z"
+      "last_checked": "2026-12-15T11:15:24Z"
     },
     {
       "id": "nebius",
@@ -401,9 +401,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 12,
-      "new_count": 0,
-      "total_count": 23,
-      "last_checked": "2026-12-14T04:54:13Z"
+      "new_count": 1,
+      "total_count": 24,
+      "last_checked": "2026-12-15T11:15:24Z"
     },
     {
       "id": "lambda",
@@ -416,7 +416,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 16,
-      "last_checked": "2026-12-14T04:54:13Z"
+      "last_checked": "2026-12-15T11:15:24Z"
     },
     {
       "id": "e2b",
@@ -429,10 +429,121 @@
       "fetched_count": 50,
       "new_count": 1,
       "total_count": 50,
-      "last_checked": "2026-12-14T04:54:13Z"
+      "last_checked": "2026-12-15T11:15:24Z"
     }
   ],
   "posts": [
+    {
+      "id": "19cf0cf455318809",
+      "source_id": "turbopuffer",
+      "source_name": "Turbopuffer",
+      "url": "https://turbopuffer.com/blog/dynamic-vector-rescoring",
+      "title": "Dynamically allocating vector search compute for 4× lower disk I/O",
+      "summary": "We use error bounds provided by RaBitQ to dynamically choose how many full-precision vectors to rescore, reducing disk I/O for faster queries in memory-constrained environments.",
+      "published_at": "2026-12-15T00:00:00Z",
+      "first_seen": "2026-12-15T11:15:24Z",
+      "label": "infra",
+      "topics": [
+        "systems"
+      ],
+      "excerpt": "Sections: How vector search works on turbopuffer, briefly | Quantizing vectors for better throughput | How do you know what to rescore? | Determining query complexity with RaBitQ | In production | Consistent recall without wasting compute | turbopuffer turbopuffer dynamically allocates compute to each vector search query based on its complexity, achieving consistently high recall (>90%) across all queries with up to 4× lower disk I/O and up to 30% lower end-to-end latency. turbopuffer uses a clustered vector search index built on SPFresh , a centroid-based approximate nearest neighbor (ANN) index that groups vectors into a hierarchical tree of clusters represented by their centroids. To find candidate vectors for a query, turbopuffer traverses the centroid tree to locate the clusters whose centroids are nearest the query vector, fetches those clusters' vectors, computes each vector's distance to the query vector, and returns the top k vectors by shortest distance. Object storage is the source of truth for the index, and object storage has great throughput but high read latency. Clustered indexes like SPFresh are well suited to this tradeoff because they minimize round trips: each cluster is stored contiguously, so a cold query fetches only the clusters it needs in few round trips. As a namespace is actively queried, turbopuffer warms the rest of the index into NVMe SSD and memory caches in the background, so the whole index eventually becomes hot. Once the index is warmed, we have to be mindful of where it is kept in the cache hierarchy. Scoring raw vectors is memory…"
+    },
+    {
+      "id": "8392378e243b1f48",
+      "source_id": "cloudflare",
+      "source_name": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+      "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+      "summary": "AI-driven attacks now move in minutes. We’ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy commitments intact.",
+      "published_at": "2026-12-14T17:16:25Z",
+      "first_seen": "2026-12-15T11:15:24Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: A threat landscape moving at machine speed | Changing services reflect changing times | Other changes to note | Looking to the future Both the Internet and the practice of cybersecurity are undergoing a massive shift. AI is rapidly changing the speed and scale of malicious activity online, shrinking the time between discovery and exploit of vulnerabilities. The urgent nature of these threats requires that solutions to detect, thwart, and respond to the threats evolve just as quickly, and that those solutions be easily and quickly accessible. Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our customers… What hasn’t changed are our fundamental privacy commitments. We are deeply committed to protecting the privacy of personal data. Our warrant canaries remain steadfast . We maintain a number of certifications demonstrating our compliance with data protection laws like the EU General Data Protection Regulation (GDPR). The privacy commitments we make about the personal data we process on behalf of our customers are captured exclusively in our Data Processing Addendum (DPA), which is incorporated by reference into our ESA and SSA. As we have seen throughout the past year, AI is fundamentally changing cybersecurity. Vulnerability discovery has accelerated, resulting in more vulnerabilities, found faster, and used against targets almost immediately. Daily requests of AI penetration testing and exploitation tools have exploded, growing by more than…"
+    },
+    {
+      "id": "f8fa86859db5c7a1",
+      "source_id": "cloudflare",
+      "source_name": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+      "title": "Programmable Flow Protection is now generally available",
+      "summary": "Programmable Flow Protection is now GA for Magic Transit, letting you filter custom UDP traffic with C programs verified via pfp-verifier. Test logic locally, replay PCAPs, and roll out rules safely for gaming, media, QUIC, and VPNs.",
+      "published_at": "2026-12-14T14:00:00Z",
+      "first_seen": "2026-12-15T11:15:24Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: A quick refresher | What's new since the beta | Checking a program before you upload it | Testing what a program decides | Sample programs for common protocols | Game servers | Voice, video, and conferencing | Live streaming and other QUIC services Generic DDoS protection works well for protocols it understands. Think about HTTP traffic: DDoS protection can access the full context of the application, such as headers and body, and fingerprint a surge in spurious traffic and block it. But when an application uses a custom protocol, for example for a gaming application or media stream, DDoS protection has limited context on what legitimate requests look like. It can still rely on network-layer signals such as packet rates, source reputation, and anomalies in the IP and UDP headers, but a UDP flood of random payloads can look a lot like… Meanwhile, the people who built the protocol know what a valid packet looks like and they could create the custom logic that separates valid from malicious traffic. Today, Programmable Flow Protection (PFP) is generally available (GA) for Magic Transit customers. With PFP, you turn that knowledge into a C program that decides, packet by packet, whether UDP traffic to your network passes or drops. The program is deployed straight onto the Cloudflare global network and it runs at the edge so your application only sees the clean traffic. We introduced Programmable Flow Protection in beta earlier this year, and it's already in production protecting traffic for gaming applications. It's the first DDoS mitigation service that runs code…"
+    },
+    {
+      "id": "5c5a810e9cce23bf",
+      "source_id": "modular",
+      "source_name": "Modular Blog",
+      "url": "https://www.modular.com/blog/modular-community-grant-program-ergonomic-data-serialization-in-mojo",
+      "title": "Modular Community Grant Program: Ergonomic Data Serialization in Mojo",
+      "summary": "Data serialization is one of the most ubiquitous tasks in any programming language. Of course we want to make it easy, this is far from novel, but Mojo’s flourishing metaprogramming capabilities open the door to some interesting improvements on the prior art.",
+      "published_at": "2026-12-14T00:00:00Z",
+      "first_seen": "2026-12-15T11:15:24Z",
+      "label": "infra",
+      "topics": [
+        "systems"
+      ],
+      "excerpt": "Sections: What inspired this? | The birth of EmberSerde | A journey down the rabbit hole | Implementing a format | Opt-in capabilities | SelfDescribingDeserializer | BorrowingDeserializer | Challenges This post was written by Brian Grenier, a member of the Mojo community whose project, EmberJSON, was sponsored by the Modular Community Grant Program . We love hiring from our community, and Brian has since joined us as an Open Source Community Engineer. The views and implementation details below come from his work on the project as a community contributor. Data serialization is one of the most ubiquitous tasks in any programming language. Of course we want to make it easy, this is far from novel, but Mojo’s flourishing metaprogramming capabilities open the door to some interesting improvements on the prior art. I have been working on EmberJSON since October 2024. JSON parsing was low-hanging fruit at the time, and building a parser sounded fun! The project started with simple unstructured parsing, but I knew I wanted to build something more powerful. serde is a hugely popular Rust library whose abstractions let any type that conforms to its high-level framework be serialized to, and deserialized from, any data format with a conforming implementation, with no extra effort. At the time, Mojo didn’t have the language plumbing to make building something like serde possible. I had to bide my time. Then along came the powerful std.reflection API in Janurary 2026, which allows compile-time inspection of field names and types, and lets users build logic that applies dynamically to…"
+    },
+    {
+      "id": "7d2787892ded9380",
+      "source_id": "vllm",
+      "source_name": "vLLM Blog",
+      "url": "https://vllm.ai/blog/2026-12-14-atlas-950-superpod-deepseek-v41-flash",
+      "title": "Serving DeepSeek-V4.1-Flash on Atlas 950 SuperPoD with vLLM Ascend",
+      "summary": "We evaluated DeepSeek-V4.1-Flash decode with vLLM Ascend on a 64-NPU Atlas 950 SuperPoD configuration. The 128K/1K benchmark covers six batch sizes.",
+      "published_at": "2026-12-14T00:00:00Z",
+      "first_seen": "2026-12-15T11:15:24Z",
+      "label": "infra",
+      "topics": [
+        "inference",
+        "hardware"
+      ],
+      "excerpt": "Sections: Decode performance on Atlas 950 SuperPoD | Measurement setup | Scaling decode with wider expert parallelism | Where wider EP saves time | What DEP64 delivers | Framework optimizations for decode | Reducing attention metadata overhead | Pinning CPU threads to boost wide-EP decoding We evaluated DeepSeek-V4.1-Flash decode with vLLM Ascend on a 64-NPU Atlas 950 SuperPoD configuration. The 128K/1K benchmark covers six batch sizes. We also measured how decode scales from DEP8 to DEP64 and examined the framework, MegaMoE, and hardware choices that shape those results. Figure 1 shows the measured decode operating points on Atlas 950 SuperPoD at DEP64. Each marker represents one batch size per NPU. Figure 1. vLLM-Ascend measurements (W4A4 path) on the 128K/1K workload, with official DeepInfer points for reference. DeepInfer values are approximate coordinates read from the official decode chart . We ran the DeepSeek-V4.1-Flash decode benchmark with vLLM-Ascend , using DEP64 across 64 NPUs on eight nodes. Here, DEP64 denotes DP64 with EP64 and TP1 . The target model had 384 routed experts and one replica per rank, for seven physical experts per NPU. The 128K/1K workload uses a logical input length of 131,072 tokens with Mock KV and an output length of 1,024 tokens per request. DSpark proposed three draft tokens per step with a synthetic acceptance length of 3.25. All six batch sizes are evaluated in steady state, where all 64 ranks operate at the target batch size with no queued requests. We report output throughput as generated tokens per second per NPU, and derive…"
+    },
+    {
+      "id": "56e7c2de14350ac5",
+      "source_id": "nebius",
+      "source_name": "Nebius",
+      "url": "https://nebius.com/blog/posts/timenet-hackathon-time-series-ai",
+      "title": "What can you build with TimeNet? Four real-world applications of hackathon teams building Temporal AI on their own data",
+      "summary": "More than 20 teams brought their own time-series data to the first TimeNet hackathon, from GPU traces and wind farms to ECGs and air-quality readings in Lima. Marouane Khoukh of Nebius and Dr. Martin Maritsch and Dr. Robert Jakob of Aionic Labs walk through the winners: a model that flags a GPU idle for 35% of one run, and one that caught roughly 92% of 2,556 turbine stops of an hour or more.",
+      "published_at": "2026-12-14T00:00:00Z",
+      "first_seen": "2026-12-15T11:15:24Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: Nebius backed TimeNet with compute credits, setup guidance, and Discord support Nebius backed… | TimeNet aims to do for time-series AI what ImageNet did for vision TimeNet aims to do for… | Launching TimeNet with a hackathon, backed by Nebius Launching TimeNet with a hackathon, backed by… | First place: Reading the traces of a slow GPU First place: Reading the traces of a slow GPU | Second place: Estimating wind energy loss when a turbine stops Second place: Estimating wind energy… | Third place: Replaying a stock-market shock Third place: Replaying a stock-market shock | Impact Award: six-hour air pollution forecasts for Lima Impact Award: six-hour air pollution… | Round two of the TimeNet hackathon starts in early January Round two of the TimeNet hackathon… The physical world generates vast amounts of time-series data, from heartbeats and industrial machinery to energy grids and financial markets. Yet much of it remains untapped by today’s AI models. TimeNet is an open-source initiative to change that. More than 20 teams brought their own data to the first TimeNet hackathon . The winning model identified a GPU sitting idle for 35% of a run, while the runner-up detected roughly 92% of 2,556 turbine stops lasting at least an hour. With Aionic Labs advancing Temporal AI and Nebius providing compute infrastructure, the TimeNet hackathon demonstrated their combined impact on real-world challenges. Round two starts in early January. Stay tuned for updates on the TimeNet challenge page . When I (Marouane) first heard about Aionic Labs’ plans for TimeNet, I wanted…"
+    },
+    {
+      "id": "66c1daf2ad2670fc",
+      "source_id": "modal",
+      "source_name": "Modal Blog",
+      "url": "https://modal.com/blog/windows-sandboxes-available-beta",
+      "title": "Windows Sandboxes: a window into the software that powers the world",
+      "summary": "Windows Sandboxes are isolated, fully licensed Windows Server 2025 microVMs with the same Sandbox API you already use for Linux. They’re now available to anyone in public Beta.",
+      "published_at": "2026-12-14T00:00:00Z",
+      "first_seen": "2026-12-15T11:15:24Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: Why Windows, why now | microVM Isolation | Scaling to hundreds of thousands of concurrent Sandboxes | Instant fan-out with Memory Snapshots | Resources and pricing | Try Windows Sandboxes today Windows Sandboxes are isolated, fully licensed Windows Server 2025 microVMs with the same Sandbox API you already use for Linux. They’re now available to anyone in public beta. Windows Sandboxes support the core features that make Modal Sandboxes great to work with like high concurrency, fast cold starts, and elastic resourcing. With them, your PowerShell and .NET code will work, you can build and test Windows apps, and Computer Use works out of the gate. Normally, running Windows in the cloud means provisioning fixed-size VMs, waiting minutes to boot, and paying for idle cores and licenses around the clock. Windows Sandboxes on Modal behave more like serverless infrastructure: fast to fan out, cheap when idle, and easy to isolate. There’s exactly one engineer on the Modal team who regularly works on Windows, and a few more who dabble in it for PC gaming here and there. Across AI-native companies, there’s nothing unusual about that. iOS leads the market for AI-obsessed software engineers, and Linux has the market for their agents, but most of the world runs on Windows. Around 71% of the world’s desktops run Windows (20% macOS). There are 1.4 billion monthly active Windows devices. Your doctors and nurses use Windows PowerChart. Your mortgage runs on Windows. The Excel models behind billion-dollar transactions were all built on Windows. Inside a Linux sandbox, coding agents…"
+    },
+    {
+      "id": "4c9ff3e3e1db8e75",
+      "source_id": "friendli",
+      "source_name": "FriendliAI",
+      "url": "https://friendli.ai/blog/how-agent-benchmarks-measure-success",
+      "title": "The Methods Behind AI Agent Benchmark Evaluations",
+      "summary": "An agent can score 98% without finishing a single task. Learn how benchmarks evaluate AI agents and how to measure progress and completion separately.",
+      "published_at": "2026-12-14T00:00:00Z",
+      "first_seen": "2026-12-15T11:15:24Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: How AI Agent Benchmarks Define and Score Tasks | Verifying Answers Across Different Representations | Evaluating Open-Ended Work Against Task Requirements | Verifying Task Completion Through Changes in Application State | Verifying Behavior Through Execution | Evaluating the Sequence of an Agent’s Actions | Measuring Task Progress and Completion Separately | What Counts as Success for an AI Agent? “I’ve moved,” a customer tells their personal agent. “Could you update my shipping address? I have an order on the way.” The agent says it’s taken care of, and a few days later the package arrives at the new home. But a month later, their next order goes to the old address. The agent had redirected the pending shipment without updating the account’s default shipping address. In the example above, the customer explained that they had moved, leaving the agent to determine what actions were necessary. In delegating the task, the customer expected the agent to fully understand the situation and update both the default shipping address and the shipping address for the current order. However, the agent failed to meet these expectations, leaving the customer frustrated. This example highlights the importance of accurately assessing an agent’s capabilities. A mismatch between what users expect an agent to accomplish and what it can reliably deliver can lead to misplaced trust and unintended consequences. When an agent acts on someone’s behalf, the consequences of a mistake may not become apparent until weeks after it declares the task complete. Therefore, before deciding how…"
+    },
     {
       "id": "875abf7820976c03",
       "source_id": "semianalysis",
@@ -7554,22 +7665,6 @@
       "excerpt": "Sections: A Different Setup for Each Agent | How FriendliLink Simplifies Agent Configuration | Getting Started with FriendliLink | Your Coding Agents to Friendli Model APIs | General FAQ | What is FriendliAI? | How does FriendliAI reduce inference costs? | Why should I choose FriendliAI over other inference providers? Coding agents such as Claude Code and Codex make Anthropic and OpenAI's default models easy to use. These models can deliver strong performance, but a strong default isn’t necessarily the best fit for every workload. Open-weight models offer another way to balance coding capability and cost while letting developers keep the coding agents they already use. However, trying and comparing different model alternatives takes more than choosing a model. Each agent requires a different setup: connecting inference endpoints, authentication, mapping model IDs, and configuring reasoning settings. Developers also have to track their own changes because none of these agents can undo them. We built FriendliLink to simplify this process. After installation, a single frlink on command connects your coding agent to Friendli Model APIs, making it easier to try open-weight models and undo its configuration changes when you want to switch back. Each coding agent exposes different controls for using an external inference provider. Beyond entering an API key, developers need to map model slots, define a provider, configure reasoning settings, or select the correct profile (Table 1). Table 1. Configuration required to integrate models into coding agents. Switching models requires…"
     },
     {
-      "id": "6f1921a30e7fdc1d",
-      "source_id": "vllm",
-      "source_name": "vLLM Blog",
-      "url": "https://vllm.ai/blog/2026-09-21-qwen38-pd-serving",
-      "title": "PD Serving of Qwen3.8-2.4T",
-      "summary": "How vLLM reaches 5K throughput and 180 interactivity on Qwen3.8-2.4T with GB300 NVL72 PD serving and how to reproduce results yourself.",
-      "published_at": "2026-09-21T00:00:00Z",
-      "first_seen": "2026-11-15T07:22:28Z",
-      "label": "infra",
-      "topics": [
-        "inference",
-        "hardware"
-      ],
-      "excerpt": "Sections: TL;DR | Introduction | Maximizing Throughput | KV cache estimation for single request | KV cache capacity | Measure prefill performance | Measure decode performance | Disaggregated Performance Results In this blog post we present our latest performance results on PD serving of the Qwen3.8-2.4T model using vLLM on a GB300 NVL72 cluster on 8K/1K workload. In high throughput scenario vLLM achieved 5000 total token throughput per GPU, and 180 generated tokens per user in the low latency scenario — both presented on pareto frontier below. In this blog post we explain in detail how we achieved these results, and give precise srt-slurm recipes to allow anyone to verify and reproduce them using local serving. But what is more important — we describe our decision making process we used to create… Recently, we presented our Qwen3.5 PD serving results and showed that vLLM could reach 25K Total TPS/GPU. Straight after that, a new frontier Qwen-family model was released: Qwen3.8-2.4T. In this post, we turn to PD serving for Qwen3.8-2.4T and present the full pareto frontier. In our previous Qwen3.5 study, we focused primarily on left part of pareto curve, where the goal was to maximize Total TPS/GPU. This time, we go further and build the complete pareto frontier, covering both its left (high throughput) and right (low latency) parts. In other words, besides throughput-oriented configurations, we also identify optimal PD recipes for maximizing interactivity, i.e. Gen TPS per user. Just as importantly, this blog post is not only about the final numbers. We also break down the…"
-    },
-    {
       "id": "15b0dd58726a55ee",
       "source_id": "fireworks",
       "source_name": "Fireworks AI",
@@ -10247,22 +10342,6 @@
       "excerpt": "Sections: The full startup lifecycle | Decreasing perceived latency | Optimizing for production systems: Sandbox pools | Readiness Probes | Observability for production systems | Get Started Container scheduling and boot time is the metric that gets quoted most often when people talk about sandbox startup, and it's what the benchmarks usually measure. But in production, it’s usually the smallest part of what your users actually wait through. The work that happens after the container boots, like cloning a repo or installing dependencies, is usually much larger. We’re working to make the whole startup chain faster, and investing both in the parts of startup we own as a provider, and in the tools you need to optimize the parts you own. Here, we’ll talk about what we mean by the full startup lifecycle, what to look for to optimize, and discuss the knobs we give you to build healthy production systems—including Readiness Probes , now generally available, which tell you exactly when a sandbox has finished initializing. It's tempting to think of a sandbox as \"running\" the moment its container is scheduled and booted. Many benchmarks, like ComputeSDK's sandbox leaderboard , report on this as time to interactive (TTI). This is often measured from the moment you call create() to the first successful command running inside the container. It's useful for understanding the floor of what a provider can do, but it’s often just the start of the full startup chain. Modal treats these pieces as several distinct events : The gap between Started and Ready is largely not included in most…"
     },
     {
-      "id": "9570dab180527068",
-      "source_id": "modal",
-      "source_name": "Modal Blog",
-      "url": "https://modal.com/blog/spec-is-all-u-need",
-      "title": "Speculation Is All You Need",
-      "summary": "We are all-in on speculative decoding, and we’d like to tell you why.",
-      "published_at": "2026-06-19T00:00:00Z",
-      "first_seen": "2026-11-15T07:22:28Z",
-      "label": "infra",
-      "topics": [
-        "inference",
-        "hardware"
-      ],
-      "excerpt": "Sections: What is speculative decoding and why is it so important? | Training speculators is ML on easy mode. | Intuition for the importance of acceptance length from three simple models | Mocking speculation in SGLang | A toy model of speculation | Better modeling with rooflines | What’s next? | Adaptive speculator training We are all-in on speculative decoding, and we’d like to tell you why. But first: we’re big fans of Z Lab’s DFlash draft model architecture. That’s why we released a state-of-the-art DFlash speculator for Qwen 3.5 397B-A17B this week and worked closely with SGLang to make sure its performance was world-beating. It’s also why we worked with Z Lab to train state-of-the-art speculators for more models in the Qwen series, which we’re releasing on Hugging Face today: On top of the strong baseline of existing DFlash speculators, these new draft models achieve an additional 5 - 20% speedup on a wide variety of workloads. That’s enough to run Qwen 3.5 122B-A10B at over 1000 tok/s at concurrency 1 on a B200 node. Here’s roughly what that looks like, compared to the model running without any speculation at 250 tok/s, using the token timing simulator from our LLM Engineer’s Almanac : Furthermore, they better preserve their acceptance lengths on very long context tasks, like agentic software engineering. Below, we explain why we’re bullish on speculation for LLM inference acceleration — and as part of the whole continuous improvement cycle for AI applications. But first, a tl;dr with the high-level takeaways . To first order, speculative decoding is the only engine…"
-    },
-    {
       "id": "032c994630433640",
       "source_id": "modular",
       "source_name": "Modular Blog",
@@ -12114,22 +12193,6 @@
       "label": "drop",
       "topics": [],
       "excerpt": "Sections: 01 Tool Search Tool | Tool Search Tool | The challenge | Our solution | How the Tool Search Tool works | When to use the Tool Search Tool | Programmatic Tool Calling | How Programmatic Tool Calling works The future of AI agents is one where models work seamlessly across hundreds or thousands of tools. An IDE assistant that integrates git operations, file manipulation, package managers, testing frameworks, and deployment pipelines. An operations coordinator that connects Slack, GitHub, Google Drive, Jira, company databases, and dozens of MCP servers simultaneously. To build effective agents , they need to work with unlimited tool libraries without stuffing every definition into context upfront. Our blog article on using code execution with MCP discussed how tool results and definitions can sometimes consume 50,000+ tokens before an agent reads a request. Agents should discover and load tools on-demand, keeping only what's relevant for the current task. Agents also need the ability to call tools from code. When using natural language tool calling, each invocation requires a full inference pass, and intermediate results pile up in context whether they're useful or not. Code is a natural fit for orchestration logic, such as loops, conditionals, and data transformations. Agents need the flexibility to choose between code execution and inference based on the task at hand. Agents also need to learn correct tool usage from examples, not just schema definitions. JSON schemas define what's structurally valid, but can't express usage patterns: when to include optional…"
-    },
-    {
-      "id": "b26309d55963aac0",
-      "source_id": "modular",
-      "source_name": "Modular Blog",
-      "url": "https://www.modular.com/blog/modular-25-7-faster-inference-safer-gpu-programming-and-a-more-unified-developer-experience",
-      "title": "Modular 25.7: Faster Inference, Safer GPU Programming, and a More Unified Developer Experience",
-      "summary": "Today, we’re excited to release Modular Platform 25.7, an update that deepens our vision of a unified, high-performance compute layer for AI. With a fully open MAX Python API, an experimental next-generation modeling API, expanded hardware support for NVIDIA Grace superchips, and a safer, more capable Mojo GPU programming experience, this release moves us closer to an ecosystem where developers spend less time…",
-      "published_at": "2025-11-20T00:00:00Z",
-      "first_seen": "2026-11-15T07:22:28Z",
-      "label": "infra",
-      "topics": [
-        "inference",
-        "hardware"
-      ],
-      "excerpt": "Sections: MAX: Great way to build high performance inference models | The New (Experimental) Model API and Development Workflow | Expanded Model and Hardware Support | Dynamic LoRA for Real-Time Specialization | Enhanced Apple Silicon GPU Support | Safer GPU Programming Today, we’re excited to release Modular Platform 25.7, an update that deepens our vision of a unified, high-performance compute layer for AI. With a fully open MAX Python API, an experimental next-generation modeling API, expanded hardware support for NVIDIA Grace superchips, and a safer, more capable Mojo GPU programming experience, this release moves us closer to an ecosystem where developers spend less time fighting infrastructure and more time advancing what AI can do. MAX continues to evolve into the fastest cross-vendor inference framework available. In 25.7, we’ve deepened MAX across three fronts: openness, modeling flexibility, and production-grade control. With this release, the entire Python interface to MAX is now fully open-source . This gives developers: We've been working hard to refine our APIs, enable a first class \"eager\" programming model, and really lean into the power of our next generation technology stack. It is now time to open up to more developers, so we are open sourcing the full API and starting to teach how to build MAX-native models. 25.7 introduces a redesigned Model API consisting of the new max.nn.module_v3 and max.experimental.tensor – together, they deliver our most significant modeling upgrade since MAX launched. Our new API gives developers an experience more aligned with…"
     },
     {
       "id": "be1a941a8f4b12c9",
