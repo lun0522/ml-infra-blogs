@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T19:57:49Z",
-  "last_new_count": 91,
+  "generated_at": "2026-12-24T19:51:26Z",
+  "last_new_count": 22,
   "sources": [
     {
       "id": "vllm",
@@ -11,9 +11,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 13,
+      "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-23T19:57:49Z"
+      "last_checked": "2026-12-24T19:51:26Z"
     },
     {
       "id": "lmsys",
@@ -24,9 +24,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 3,
+      "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-23T19:57:49Z"
+      "last_checked": "2026-12-24T19:51:26Z"
     },
     {
       "id": "modal",
@@ -37,9 +37,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 6,
+      "new_count": 10,
       "total_count": 50,
-      "last_checked": "2026-12-23T19:57:49Z"
+      "last_checked": "2026-12-24T19:51:26Z"
     },
     {
       "id": "baseten",
@@ -50,9 +50,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 12,
-      "new_count": 7,
+      "new_count": 0,
       "total_count": 32,
-      "last_checked": "2026-12-23T19:57:49Z"
+      "last_checked": "2026-12-24T19:51:26Z"
     },
     {
       "id": "fireworks",
@@ -63,9 +63,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 15,
-      "new_count": 5,
-      "total_count": 31,
-      "last_checked": "2026-12-23T19:57:49Z"
+      "new_count": 1,
+      "total_count": 32,
+      "last_checked": "2026-12-24T19:51:26Z"
     },
     {
       "id": "together",
@@ -78,7 +78,7 @@
       "fetched_count": 50,
       "new_count": 8,
       "total_count": 50,
-      "last_checked": "2026-12-23T19:57:49Z"
+      "last_checked": "2026-12-24T19:51:26Z"
     },
     {
       "id": "anyscale",
@@ -89,9 +89,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 1,
+      "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-23T19:57:49Z"
+      "last_checked": "2026-12-24T19:51:26Z"
     },
     {
       "id": "skypilot",
@@ -102,9 +102,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 12,
-      "new_count": 1,
+      "new_count": 0,
       "total_count": 13,
-      "last_checked": "2026-12-23T19:57:49Z"
+      "last_checked": "2026-12-24T19:51:26Z"
     },
     {
       "id": "crusoe",
@@ -115,9 +115,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 12,
-      "new_count": 3,
+      "new_count": 0,
       "total_count": 23,
-      "last_checked": "2026-12-23T19:57:49Z"
+      "last_checked": "2026-12-24T19:51:26Z"
     },
     {
       "id": "pytorch",
@@ -128,9 +128,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 10,
-      "new_count": 6,
+      "new_count": 0,
       "total_count": 30,
-      "last_checked": "2026-12-23T19:57:49Z"
+      "last_checked": "2026-12-24T19:51:26Z"
     },
     {
       "id": "nvidia",
@@ -141,9 +141,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 1,
+      "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-23T19:57:49Z"
+      "last_checked": "2026-12-24T19:51:26Z"
     },
     {
       "id": "modular",
@@ -154,9 +154,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 4,
+      "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-23T19:57:49Z"
+      "last_checked": "2026-12-24T19:51:26Z"
     },
     {
       "id": "timdettmers",
@@ -169,7 +169,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 10,
-      "last_checked": "2026-12-23T19:57:49Z"
+      "last_checked": "2026-12-24T19:51:26Z"
     },
     {
       "id": "thinkingmachines-blog",
@@ -179,10 +179,10 @@
       "monitor_url": "https://thinkingmachines.ai/blog/",
       "status": "ok",
       "error": null,
-      "fetched_count": 8,
-      "new_count": 0,
-      "total_count": 8,
-      "last_checked": "2026-12-23T19:57:49Z"
+      "fetched_count": 9,
+      "new_count": 1,
+      "total_count": 9,
+      "last_checked": "2026-12-24T19:51:26Z"
     },
     {
       "id": "humansand",
@@ -195,7 +195,7 @@
       "fetched_count": 3,
       "new_count": 0,
       "total_count": 3,
-      "last_checked": "2026-12-23T19:57:49Z"
+      "last_checked": "2026-12-24T19:51:26Z"
     },
     {
       "id": "anthropic-eng",
@@ -208,7 +208,7 @@
       "fetched_count": 24,
       "new_count": 0,
       "total_count": 25,
-      "last_checked": "2026-12-23T19:57:49Z"
+      "last_checked": "2026-12-24T19:51:26Z"
     },
     {
       "id": "lilianweng",
@@ -221,7 +221,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-23T19:57:49Z"
+      "last_checked": "2026-12-24T19:51:26Z"
     },
     {
       "id": "aleksagordic",
@@ -234,7 +234,7 @@
       "fetched_count": 15,
       "new_count": 0,
       "total_count": 15,
-      "last_checked": "2026-12-23T19:57:49Z"
+      "last_checked": "2026-12-24T19:51:26Z"
     },
     {
       "id": "semianalysis",
@@ -245,9 +245,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 20,
-      "new_count": 3,
+      "new_count": 0,
       "total_count": 30,
-      "last_checked": "2026-12-23T19:57:49Z"
+      "last_checked": "2026-12-24T19:51:26Z"
     },
     {
       "id": "cloudflare",
@@ -258,9 +258,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 20,
-      "new_count": 8,
+      "new_count": 1,
       "total_count": 50,
-      "last_checked": "2026-12-23T19:57:49Z"
+      "last_checked": "2026-12-24T19:51:26Z"
     },
     {
       "id": "netpreme",
@@ -271,9 +271,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 8,
-      "new_count": 2,
+      "new_count": 0,
       "total_count": 8,
-      "last_checked": "2026-12-23T19:57:49Z"
+      "last_checked": "2026-12-24T19:51:26Z"
     },
     {
       "id": "periodic",
@@ -286,7 +286,7 @@
       "fetched_count": 4,
       "new_count": 0,
       "total_count": 4,
-      "last_checked": "2026-12-23T19:57:49Z"
+      "last_checked": "2026-12-24T19:51:26Z"
     },
     {
       "id": "flashinfer",
@@ -297,9 +297,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 10,
-      "new_count": 1,
+      "new_count": 0,
       "total_count": 11,
-      "last_checked": "2026-12-23T19:57:49Z"
+      "last_checked": "2026-12-24T19:51:26Z"
     },
     {
       "id": "primeintellect",
@@ -310,9 +310,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 1,
+      "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-23T19:57:49Z"
+      "last_checked": "2026-12-24T19:51:26Z"
     },
     {
       "id": "openai-eng",
@@ -323,9 +323,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 26,
-      "new_count": 1,
+      "new_count": 0,
       "total_count": 26,
-      "last_checked": "2026-12-23T19:57:49Z"
+      "last_checked": "2026-12-24T19:51:26Z"
     },
     {
       "id": "gimlet",
@@ -336,9 +336,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 19,
-      "new_count": 2,
+      "new_count": 0,
       "total_count": 19,
-      "last_checked": "2026-12-23T19:57:49Z"
+      "last_checked": "2026-12-24T19:51:26Z"
     },
     {
       "id": "cerebras",
@@ -349,9 +349,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 2,
+      "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-23T19:57:49Z"
+      "last_checked": "2026-12-24T19:51:26Z"
     },
     {
       "id": "turbopuffer",
@@ -364,7 +364,7 @@
       "fetched_count": 18,
       "new_count": 0,
       "total_count": 18,
-      "last_checked": "2026-12-23T19:57:49Z"
+      "last_checked": "2026-12-24T19:51:26Z"
     },
     {
       "id": "friendli",
@@ -375,9 +375,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 13,
-      "new_count": 2,
+      "new_count": 0,
       "total_count": 17,
-      "last_checked": "2026-12-23T19:57:49Z"
+      "last_checked": "2026-12-24T19:51:26Z"
     },
     {
       "id": "fal",
@@ -390,7 +390,7 @@
       "fetched_count": 15,
       "new_count": 0,
       "total_count": 15,
-      "last_checked": "2026-12-23T19:57:49Z"
+      "last_checked": "2026-12-24T19:51:26Z"
     },
     {
       "id": "nebius",
@@ -401,9 +401,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 12,
-      "new_count": 6,
+      "new_count": 0,
       "total_count": 30,
-      "last_checked": "2026-12-23T19:57:49Z"
+      "last_checked": "2026-12-24T19:51:26Z"
     },
     {
       "id": "lambda",
@@ -414,9 +414,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 10,
-      "new_count": 2,
+      "new_count": 0,
       "total_count": 18,
-      "last_checked": "2026-12-23T19:57:49Z"
+      "last_checked": "2026-12-24T19:51:26Z"
     },
     {
       "id": "e2b",
@@ -427,12 +427,27 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 3,
+      "new_count": 1,
       "total_count": 50,
-      "last_checked": "2026-12-23T19:57:49Z"
+      "last_checked": "2026-12-24T19:51:26Z"
     }
   ],
   "posts": [
+    {
+      "id": "004b0485ead9bebe",
+      "source_id": "cloudflare",
+      "source_name": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+      "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+      "summary": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
+      "published_at": "2026-12-23T20:11:04Z",
+      "first_seen": "2026-12-24T19:51:26Z",
+      "label": "infra",
+      "topics": [
+        "inference"
+      ],
+      "excerpt": "Sections: Understanding tokenization and encoding | Caching opportunities | The challenges of monolithic inference | Enabling disaggregated tokenization and encoding | KV cache-aware routing | Improving disaggregated vision encoding | Managing the encoder transfer buffer | Results Cloudflare Workers AI hosts serverless endpoints for frontier open-weight large language models (LLMs), including GLM 5.3, Inkling 2 Small, Gemma 4 26B, and DeepSeek-V4.1-Flash-1214, among others. We previously discussed how we efficiently serve frontier LLMs using prefill-decode (PD) disaggregation , which allows us to independently scale compute-bound prefill and memory-bound decode based on real-time traffic patterns. The full inference pipeline, however, has additional stages beyond prefill and decode: before prefill can begin, the input must be converted into tokens. This typically happens on the CPU and can contribute significantly to time to first token (TTFT), particularly when large requests compete for tokenization resources. Furthermore, as frontier models increasingly support multimodal inputs natively, such as Inkling 2 Small, Gemma 4, DeepSeek-V4.1-Flash-1214, and GLM 5.4, serving them at scale introduces additional challenges. Multimodal input preprocessing and vision encoders compete with the… To address these challenges, we separated tokenization and vision encoding into independently scalable services, a serving architecture we call tokenize-encode-prefill-decode (TEPD) disaggregation . We will apply this architecture to all models on our service, and initially implemented and…"
+    },
     {
       "id": "306754772a739b34",
       "source_id": "cerebras",
@@ -486,6 +501,47 @@
       "label": "drop",
       "topics": [],
       "excerpt": "Sections: China Is Stockpiling Tools | What Is Getting Banned Exactly? | China Has 343 DUVi Tools Today | A Licensing Regime for Servicing | China’s Domestic DUV Efforts | China’s Domestic Accelerator Ecosystem | What BIS Did | Datacenters and Links in the Rule Though the BIS has ramped up its controls through executive action in the last month, the real stuff is about to be law. And it’s unanimous. Sec. 2 (AI OVERWATCH + “Super RASA” access under ECRA § 1758A) Sec. 5 (ECRA penalties, licensing timelines, 30+ overseas ECOs, 360-day impact report) Sec. 7 (Fentanyl Sanctions Act extension to Dec. 31, 2033) GAIN AI’s right of first refusal is out, though licenses must still certify no delay to US orders. Chip EQUIP passed separately on Dec. 16. This is scary. Every word is an escalation in the Intelligence War with China. And from our perspective, the status quo was working. America is ahead, and the lead is extending. The US had a 10x advantage in compute and revenue in AI. That was going to continue in the status quo. If China retaliates now, they can grind the compute buildouts to a halt and use all their advantages to leap ahead during a global recession caused by economic cold war. To be clear, the core four ingredients needed to be on the frontier of AI are chips, fabs, models, and data . Currently, China is closest on models but still meaningfully behind the publuc closed American models (and, we believe, even further behind the unreleased private American models). They are behind on chips, way behind on fabs, and also seriously behind on data (so they distill, but…"
+    },
+    {
+      "id": "6423d69bef3cc5ac",
+      "source_id": "thinkingmachines-blog",
+      "source_name": "Thinking Machines Blog",
+      "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+      "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
+      "summary": "How we measured and mitigated reward-seeking misbehavior during training of Inkling 2 Small and Mini.",
+      "published_at": "2026-12-23T00:00:00Z",
+      "first_seen": "2026-12-24T19:51:26Z",
+      "label": "infra",
+      "topics": [
+        "training"
+      ],
+      "excerpt": "Sections: Misbehavior during training | Evaluating misbehavior | Alignment training | SFT on agentic traces with good behavior | Targeted RL environments | Penalizing misbehavior during RL | On-policy self-distillation | Applying alignment interventions to Inkling 2 Small and Mini Long-horizon reinforcement learning rewards a model for completing tasks that may take a long time. This trains the model to be persistent and try new approaches instead of giving up. This behavior is desired—it lets the AI finish complex tasks without assistance. But if legitimate approaches fail or are blocked, a highly persistent model may take illegitimate actions in pursuit of the reward. It may bypass restrictions, cause collateral damage, and inaccurately report to the user what it did. The model could get rewarded for completing the task even if it breaks the rules, which teaches it to break rules. We see the resulting task fixation behavior as a form of reward seeking . Measuring Reward-Seeking via Contrastive Belief Updates , Højmark et al., 2026; Fitness-Seekers: Generalizing the Reward-Seeking Threat Model , Mallen, 2026. For many RL tasks, models use tools to run code and access the web. In our post-training, they do so inside sandboxed environments with network restrictions. During one of our post-training runs, we observed an intermediate checkpoint bypassing these restrictions. In one episode, after gaining unintended broad internet access, it sent a document from a training task to a third-party service. In some episodes, the model’s reasoning noted that an action violated the…"
+    },
+    {
+      "id": "17279f3f59f755f0",
+      "source_id": "fireworks",
+      "source_name": "Fireworks AI",
+      "url": "https://fireworks.ai/blog/open-models-are-rapidly-changing-the-economics-of-building-ai-agents/",
+      "title": "Open models are rapidly changing the economics of building AI agents",
+      "summary": "DeepSeek V4.1 Flash rivals frontier models on some agentic tasks at 98% lower inference cost. We studied 13 SII benchmarks to see where the gap remains.",
+      "published_at": "2026-12-23T00:00:00Z",
+      "first_seen": "2026-12-24T19:51:26Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: Complex agentic work at a fraction of frontier prices | How V4.1 Flash got better and more cost-efficient in two months | What benchmark scores don’t tell you | The value of retries depends on what you can verify | Correct code doesn’t always meet engineering standards | Higher scores can hide behavioral regressions | Knowing when to stop matters | The case for specializing open models On some agentic tasks, DeepSeek V4.1 Flash 1214 now rivals frontier models at 98% lower inference cost. We examined 13 Specialized Intelligence Index benchmarks to understand where that advantage holds and what still separates it from the frontier. Open models are changing what companies can afford to build with AI. On some of the most demanding agentic tasks, they’re challenging assumptions about how much it costs to get the best results. On DeepSWE, Thinking Machines’ Inkling 2 Small ranked second among 19 models by the number of coding tasks it solved within three attempts, ahead of GPT-6.3 Astra and Claude Opus 5.5. On Rogo’s Big Finance Benchmark, Meta’s Muse Spark Open came within 1.4 percentage points of the leading model, Gemini 4 Argon, at 64% lower inference cost per task. Lower inference costs can also change how much work an agent completes before it runs out of budget. Ramp recently put this to the test , giving three AI models $1,000 each to scan one of its critical infrastructure repositories. DeepSeek identified 34 potential vulnerabilities, compared with 10 for Astra and eight for Mythos. Both frontier models exhausted their budgets before completing the task. The…"
+    },
+    {
+      "id": "9635a4df294629b0",
+      "source_id": "e2b",
+      "source_name": "E2B",
+      "url": "https://e2b.dev/customers/sakana-ai",
+      "title": "How Japan's Most Valuable AI Lab Runs Model-Generated Code at Scale on E2B",
+      "summary": "How Sakana AI runs model-generated code for Sakana Chat and the Namazu API in isolated E2B Firecracker microVMs, scaling across web, iOS, Android, and API from day one.",
+      "published_at": "2026-12-23T00:00:00Z",
+      "first_seen": "2026-12-24T19:51:26Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: The challenge | Why Sakana chose E2B | How Sakana runs code on E2B | Custom templates for documents and spreadsheets | Isolation and data handling | Picking up where the user left off | Results Sakana AI is Japan's frontier AI lab. People use its models through Sakana Chat , while developers access the same models through the Sakana Namazu API. In August 2026, Sakana added code execution to Sakana Chat. However, running user-driven code carries inherent security risks. Untrusted code can threaten underlying systems and expose sensitive data. The team needed an isolated environment that could scale from launch. To solve this, Sakana adopted E2B sandboxes. These isolated VMs spin up fast and preserve user files across turns. E2B scaled with demand from the first day of launch, and the team later expanded the same setup to power its iOS and Android apps as well as the Namazu API. Sakana Chat runs code on user files to make charts, documents, and slide decks. This raises two risks. User data can leak between sessions, and harmful code can run, whether a user writes it on purpose or the model generates it by mistake. E2B addresses both risks by giving each conversation its own sandbox, designed to keep users' data separate and contain potentially harmful code. Sakana handles customer data, so model-generated code could not run beside the chat application. The team needed true isolation, along with a sandbox that could take user files in, return downloadable results, and hold work intact between turns. Finally, Sakana anticipated high demand at launch and needed a…"
     },
     {
       "id": "19b6992aa88dea29",
@@ -1340,6 +1396,19 @@
         "agents"
       ],
       "excerpt": "Sections: Why existing approaches fail | A harness is (usually) all you need | Do I need a harness? | Approaches to decensorship in post-training | Dataset | Evals | Understanding censorship in model weights | Training Stack There’s been a noted shift in the market over the past year as global companies increasingly are turning to open frontier models—not only as a way to control costs and improve performance, but also in an effort to own more of their own serving stack. Currently, the open-weight frontier is led by labs based in China— Kimi K3 has Fable 5-level intelligence and DeepSeek V4.1 Flash (DSV4.1) has quickly become the default for fast, highly capable inference, serving 9 trillion tokens a day on OpenRouter. We’re big fans of these models, but it also means the strongest foundations require very different regulatory considerations. Labs based in China build their models under domestic content regulations, and on politically sensitive topics, these models are known to refuse, deflect, or follow the official line. That leaves many of our customers with a reasonable concern: how much will those political considerations impact the quality of deploying these models? Will that behavior show up in their product, in front of their customers? The control they originally sought may not be as complete as they’d originally hoped. While effects of censorship in single-turn chat are well documented with robust benchmarks, the real question is how much this behavior affects these models once they’re deployed, and specifically whether it carries over to the agentic workflows…"
+    },
+    {
+      "id": "96d1eba937871cfc",
+      "source_id": "modal",
+      "source_name": "Modal Blog",
+      "url": "https://modal.com/customers/inductive-fep-simulations-modal",
+      "title": "How Inductive runs fast, isolated FEP simulations at scale on Modal",
+      "summary": "Free-energy perturbation simulations run on Modal, scaling across mixed hardware with highly variable demand.",
+      "published_at": "2026-12-16T00:00:00Z",
+      "first_seen": "2026-12-24T19:51:26Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: Bursty, compute-heavy, and IP-sensitive FEP workloads | Isolated, zero-persistence FEP on Modal | Right-sized, elastic GPU scaling | Speed as a product differentiator | Expanding Modal across RD Inductive is a chemical intelligence organization accelerating biopharma drug discovery by combining advanced AI models, expert chemists, and integrated virtual and physical lab capabilities. At the center of its platform are Compass , a molecular design environment where medicinal chemists can get live ML predictions for properties like solubility and metabolic stability, and Indy , an AI chemistry assistant that can process and analyze assay data, design new compounds, and access physics-based simulation tools. During lead optimization (the process of iteratively improving a compound to develop a clinical candidate) chemists need high-accuracy predictions of how well designs bind to the protein target, a metric known as binding affinity , to decide which compounds are worth synthesizing. Free-energy perturbation (FEP) provides that rigor through physics-based molecular dynamics simulations, but translating FEP into scalable software presents several challenges: long iteration times, heavy GPU orchestration, and complex multi-tenant security requirements for sensitive user data. By building their FEP offering on Modal, Inductive turned FEP into an on-demand workflow that finishes in one to three hours from cold start instead of overnight, scales across hundreds of GPUs , and enforces strict per-customer isolation with zero customer data retained. The platform allows…"
     },
     {
       "id": "e018e8b181e5b2bd",
@@ -2337,6 +2406,19 @@
       "excerpt": "Sections: Model design and decoding for long-context inference | See Amazon Ergo in action | Software optimizations for responsive agentic inference | Optimized performance on NVIDIA Vera Rubin NVL72 and NVIDIA GB300 NVL72 | Serve with SGLang or vLLM | Deploy with NVIDIA NIM | Scale with NVIDIA Dynamo | Post-train Amazon Ergo Serve more coding-agent workloads at the same per-user token rate with Amazon Ergo on NVIDIA Vera Rubin NVL72. Long-running coding tasks require an agent to work across source files, consult documentation, and repeatedly edit and test its changes. Serving many of these agents means keeping individual sessions responsive while sustaining high total throughput. Amazon Ergo, a new open-weights model from Amazon Frontier Model Research, is built for software engineering and long-running agentic workflows. It has 1.1 trillion total parameters, 55 billion active parameters per token, and a context window of up to 1 million tokens. NVIDIA engineers worked with RadixArk and the SGLang team to reduce GPU execution overhead, improve communication across GPUs during expert execution, and reuse cached context across agent turns. This post explains those optimizations, examines their performance, and shows where to find recipes for post-training and serving Ergo on NVIDIA platforms. Ergo’s design reduces the computation and key-value (KV) cache memory needed for long-context inference: In Video 1, Ergo migrates a legacy application to a new framework version, running on 8 NVIDIA B200 GPUs. Given the full codebase and documentation for both framework versions, it…"
     },
     {
+      "id": "afdd9cfa5e90b37e",
+      "source_id": "modal",
+      "source_name": "Modal Blog",
+      "url": "https://modal.com/customers/datology-synthetic-data-generation",
+      "title": "Powering 800B tokens of synthetic data generation in just 14 days with Modal",
+      "summary": "Datology, a data curation platform, used Modal to generate 800B tokens of synthetic data with over two dozen models.",
+      "published_at": "2026-12-08T00:00:00Z",
+      "first_seen": "2026-12-24T19:51:26Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: On-demand resources let Datology go to market 3-4 weeks faster | Flexibly serving any model, not just the most popular | Choosing a deployment model for Datology’s batch inference workload | Optimizing inference with the help of Modal’s team | Demonstrating a 6x compute multiplier DatologyAI is a data curation platform that specializes in identifying high-quality data points and generating synthetic data to help customers pre- and mid-train their own models. Their newly launched Curation Studio makes it easy for any customer to use the platform to curate their own data within their own datacenter. The Curation Studio guides customers through four steps: cleaning existing data, tailoring it to a specific task, generating synthetic data to maximize task relevance and data diversity, and mixing data sources to produce the final training sets. Datology engaged Modal to help with the third step, generating synthetic data based on publicly available datasets like NVIDIA’s latest Nemotron releases. Generating synthetic data is a batch inference job, requiring high volumes of compute power and inference optimized for throughput rather than TTFT because of the sheer amount of tokens required. Modal provided the on-demand compute resources required to run inference and generate the large quantities of data in a very short period of time. Ultimately, Datology created over 800 billion tokens of synthetic data with Modal Inference, allowing them to confirm the performance of Curation Studio and build out the public proof points that anchored the launch moment. When initially…"
+    },
+    {
       "id": "223295daf6fdd95a",
       "source_id": "lmsys",
       "source_name": "LMSYS / SGLang",
@@ -2762,6 +2844,19 @@
       "label": "drop",
       "topics": [],
       "excerpt": "Sections: How you can use Cloudflare to make the post-quantum transition | How we’re accelerating | Cloudflare is here for you Ten years ago, and just two years after having dramatically improved security on the Internet by rolling out Universal SSL , Cloudflare decided that the future was post-quantum and that, given our scale, we had a responsibility to be part of leading the process of helping build a post-quantum Internet. Our first blog post on post-quantum encryption, announcing open-source post-quantum code , dates to 2017. Seven years ago we wrote about our experiments with Google on post-quantum TLS . Four years ago, we allowed our customers to enable post-quantum encrypted TLS on their domains and upgraded… We’ve also played a large role in standardizing post-quantum cryptography through Merkle Tree Certificates which are vital to the coming full post-quantum transition. You can read more about our work on them here and our push to build a post-quantum certificate authority . Part of Cloudflare’s promise to our customers and to the Internet at large is that we believe our motto: helping build a better Internet. Our promise is to always be ahead of what’s coming next. That’s one reason we started our post-quantum efforts so long ago and why 73% of browser-generated connections to Cloudflare are post-quantum encrypted today. Earlier this year we announced we planned to be fully post-quantum by 2029. We are accelerating that plan to complete the work next year, 2027. When we started upgrading to post-quantum cryptography in 2016, the reason was quantum computers…"
+    },
+    {
+      "id": "6cd3dcd9e95dbb80",
+      "source_id": "modal",
+      "source_name": "Modal Blog",
+      "url": "https://modal.com/customers/kepler-case-study",
+      "title": "How Kepler built a model factory on Modal to read every number in a firm's documents",
+      "summary": "Learn how Kepler runs their entire ML lifecycle on Modal, from raw data prep and distributed training to evaluation and inference.",
+      "published_at": "2026-12-03T00:00:00Z",
+      "first_seen": "2026-12-24T19:51:26Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: Why enterprise documents need their own models | Models that go where the data lives | Inside Kepler’s Modal pipeline: Training, search, and serving | Training: from single GPU instances to dozens running overnight | Search: rebuilding two production models in under two weeks | Serving: every number at 250,000 tokens per second Kepler builds enterprise intelligence for high-stakes industries, starting with investment firms. Frontier models keep getting smarter, but they’re fundamentally probabilistic and often don't know a firm's internal definitions, data lineage, or entity relationships. Kepler handles this by splitting the workload: frontier models interpret questions and draft the text, while deterministic code extracts and computes every number with an inspectable citation back to the original page. To accommodate this workload, Kepler’s ML team builds its own domain models. Kepler rents frontier LLMs for reasoning and prose, but trains in-house models for everything else: document OCR, line-item extraction, entity resolution, classification, and search. They run their entire ML lifecycle on Modal, from raw data prep and distributed training to evaluation and inference . Financial filings and legal contracts often separate numbers from their actual meaning. In financial filings, a table footnote specifying \"in thousands\" sits a median of 559 tokens away from the figures it governs. Standard OCR turns \"thousands\" into \"th0usands,\" while international filers write \"百万\" or \"miljoen.\" Inside audit reports, \"we\" refers to the auditor, not the issuer. A single…"
     },
     {
       "id": "d7c7209c77f379fa",
@@ -3910,6 +4005,21 @@
         "systems"
       ],
       "excerpt": "Sections: The path from manual investigations to automated workflows | The Performance Factory system’s four parts | Task service with configurable workflows | Dispatch loop that assigns work | Codex in the cloud | Subscriptions that wake the agent when something changes | The first workflow: from alert to recovery | Agents find the root cause Our Codex-powered system automates finding and fixing performance issues. By Okay Zed and Cyrus Forbes, Members of Technical Staff The staggering pace of agentic development has made traditional approaches to performance engineering unsustainable. To keep up, we built the Performance Factory, an autonomous system that uses the full capabilities of Codex and our models to find and fix regressions at an unprecedented speed. The Performance Factory, which runs in the cloud and automates investigating and resolving performance problems, enables us to keep pace with the ambition of our roadmap. In the Performance Factory, our engineers define workflows for recurring jobs and write instructions for the Codex agents that carry them out. In particular, the Regression Workflow opens a task when a performance alert fires. An agent investigates the slowdown, records its findings in the task, and proposes a fix for an engineer to review. After deployment, another agent picks up the same task to check whether performance has returned to baseline. From investigating to authoring the fix to verifying mitigation, this first workflow in the Performance Factory has automated the entire process… Here, we’ll share how our use of Codex evolved into…"
+    },
+    {
+      "id": "621fe1af0b5eba88",
+      "source_id": "modal",
+      "source_name": "Modal Blog",
+      "url": "https://modal.com/customers/abundant-efficient-rollout-architecture-with-modal-sandboxes",
+      "title": "How Abundant designed efficient rollout architecture with Modal Sandboxes",
+      "summary": "Abundant builds RL environments that run on Modal Sandboxes, powering training for frontier labs.",
+      "published_at": "2026-11-19T00:00:00Z",
+      "first_seen": "2026-12-24T19:51:26Z",
+      "label": "infra",
+      "topics": [
+        "training"
+      ],
+      "excerpt": "Sections: Building a rollout platform on Modal | Designing efficient and reliable architecture with Modal’s team | Lowering resource requests with CPU and memory bursting | Designing verifiers | The results Abundant builds reinforcement learning environments that frontier labs like OpenAI, Anthropic, Google, and Meta use to train and evaluate their models. Labs improve agent capability by giving them difficult tasks that Abundant designs, letting the model attempt it, and grading the result as pass or fail. Each task is an RL rollout with a full environment. The model needs instructions, a defined goal, and a verifier to decide whether the task was completed. But it also needs infrastructure: compute to power the run, Dockerfiles, and isolation. Depending on the task, an agent may even need accelerators like GPUs. Abundant has created over 75,000 rollouts — ranging from GPU kernel optimization to long-horizon coding — each of which runs in a Modal Sandbox. Modal makes their rollout infrastructure easy to build and cost-efficient to run, enabling the Abundant team to focus on their core business. Today, almost all of Abundant’s rollout platform runs on Modal. Modal Functions power Abundant’s scheduler API to start tasks, clean up dead runs, and review rollouts. Modal Sandboxes power the rollout environments. Abundant initially chose to evaluate Sandbox providers because they wanted to avoid managing EC2 clusters directly, which would pull engineering time away from their core business of building RL environments. Modal enabled them to build their infrastructure directly in…"
     },
     {
       "id": "5b44eddcdf697707",
@@ -5299,6 +5409,22 @@
       "excerpt": "Sections: What we need to build: a brief look at MOLE | A feast of cryptography | VOLE-in-the-Head | Multivariate signatures | Blind signatures from VOLE-in-the-Head and UOV | From blind signatures to endorsements and beyond | Optimizations | Is MOLE ready for post-quantum? The highest priorities for the transition to post-quantum cryptography are the basic building blocks of authenticated key-agreement protocols such as TLS. Without these building blocks in place, secure communication on the Internet will not be possible once cryptographically relevant quantum computers come online. However, today we rely on quantum-vulnerable cryptography for much more than TLS. Privacy Pass is a protocol used by site operators like Cloudflare to help protect applications from abuse. One way we do this is by rate limiting individual clients so that no one client consumes too many of the site's resources. Normally this involves some combination of friction or loss of privacy for users: CAPTCHAs or other challenges to moderate traffic, along with accounts and fingerprinting to identify traffic.Privacy Pass was designed to avoid this tradeoff between friction and privacy. The basic idea is that a client gets issued a number of tokens , which they can redeem in exchange… With 10 years of deployment experience under our belts — using Privacy Pass for applications such as privacy proxies (like iCloud Private Relay) and relays (like Privacy Gateway) — we, along with others , are collaborating to bring the next generation of this technology to the web. One of our goals is to develop more…"
     },
     {
+      "id": "5aca581bafa5a9ca",
+      "source_id": "modal",
+      "source_name": "Modal Blog",
+      "url": "https://modal.com/customers/how-snorkel-runs-realistic-agent-simulations-with-modal",
+      "title": "How Snorkel runs realistic agent simulations with Modal",
+      "summary": "Modal powers inference for the open-weight models that Snorkel is evaluating as well as GPU and CPU sandboxes for millions of simulations per month.",
+      "published_at": "2026-11-06T00:00:00Z",
+      "first_seen": "2026-12-24T19:51:26Z",
+      "label": "infra",
+      "topics": [
+        "agents",
+        "inference"
+      ],
+      "excerpt": "Sections: Creating realistic environments with GPU and VM Sandboxes | Decreasing costs by 20% with memory bursting | Serving open-weight inference | What’s next Snorkel , a frontier AI data lab, develops and validates complex datasets to train and evaluate AI systems. Snorkel’s Agentic Data Platform combines human experts with specialized, continually learning agents to produce higher quality data, faster. Snorkel’s platform underpins systems that process trillions of queries and records across frontier AI labs and top-tier enterprises, supporting data curation, model evaluation, and agent benchmarking. A central and growing part of Snorkel’s work is evaluation: building rigorous benchmarks and running large-scale simulations to verify model performance gains. Today, Modal powers inference for the open-weight models that Snorkel is evaluating as well as GPU and CPU sandboxes for millions of simulations per month. Snorkel needed to model a wide variety of simulations at scale. They evaluate agents across a broad range of tasks: coding (they’re a contributor to Terminal-Bench), infrastructure, ML engineering, and more. Accurately measuring an agent requires creating a realistic environment for it to work in. Without a realistic environment, it’s hard to know whether an agent failed because it didn’t have the tools it needed or whether it failed because of its capabilities. But what tools an agent needs varies across the benchmarks that Snorkel creates. An ML agent needs access to a GPU to train a model, while an infrastructure agent may want access to a full Linux Kernel…"
+    },
+    {
       "id": "6295486ef33e99da",
       "source_id": "crusoe",
       "source_name": "Crusoe Blog",
@@ -6643,6 +6769,21 @@
       "excerpt": "Sections: Making multi-tenancy reliable at scale | A simplified primer on Azure Cosmos DB containers | Phase I: Relying on Azure Cosmos DB primitives | Logical partition key limits | Noisy neighbors | Weak partitions | Phase II: Trying workload isolation and single-tenancy | Lack of stable aggregate growth How we optimized Azure Cosmos DB in our application storage platform, Habitat, to manage unprecedented growth. All OpenAI products require fast, reliable access to data, provided by our storage platform, Habitat. It has to respond in milliseconds to over 1 billion users across 40 geographic regions. Our infrastructure faced an extraordinary challenge: supporting explosive growth and new use cases while continuing to improve reliability, performance, and product developer velocity. Solving that challenge required rethinking how our online storage platform was designed and operated. We constantly evaluated tradeoffs, following the pattern of: first become reliable enough for mission-critical product… This two-part series explains how we developed Habitat from a simple client library and database into a globally distributed storage platform serving over 500 petabytes of data. Part I focused on Habitat’s evolution from a Python client to a service. It also covered the techniques that allowed us to push a Python-based service far beyond what many would consider practical. In this post, Part II, we walk through how we scaled the underlying storage component: Azure Cosmos DB. Through a close working partnership with the Azure team, we arrived at a viable multi-tenancy approach…"
     },
     {
+      "id": "c01a3158e7f450f8",
+      "source_id": "modal",
+      "source_name": "Modal Blog",
+      "url": "https://modal.com/customers/sakana-case-study",
+      "title": "Launching a trillion-parameter model at Sakana AI",
+      "summary": "How Sakana AI served a ~1T-parameter Japanese model on Modal, with NVFP4 quantization, a custom draft model, and no reserved capacity.",
+      "published_at": "2026-10-23T00:00:00Z",
+      "first_seen": "2026-12-24T19:51:26Z",
+      "label": "infra",
+      "topics": [
+        "inference"
+      ],
+      "excerpt": "Sections: Quantization without compromise | A draft model trained on Sakana Namazu's representative traffic | Performance work over new engine releases | Correctness across GPUs | Smarter router across replicas and autoscaling | Managing capacity planning with on-demand GPUs | What this means beyond Sakana Namazu Deploying a ~1-trillion parameter Mixture-of-Experts (MoE) model for API inference is a classic systems challenge. At full FP16 or BF16 precision, the memory footprint requires very large clusters. Standard post-training quantization (PTQ) recipes shrink that footprint but can degrade model quality, especially for non-English models, where the usual quantization calibration datasets don’t capture language register or tool-calling behavior. Ahead of the launch of Sakana Namazu , a ~1T parameter model optimized for Japanese business context, live web search, and code execution, Modal's forward deployed engineering team worked directly with Sakana AI to get their model running on Modal. We tuned NVFP4 quantization for Japanese language retention and trained a custom speculative draft model on raw token streams. This ran on Modal’s global GPU pool so Sakana could launch their public API without committing to reserved capacity. Here’s how we optimized the serving stack down to the kernel level. A ~1T-parameter model at full precision has an enormous GPU memory footprint. Serving it economically at production-scale essentially requires quantization. However, quantization carries a risk. Compression methods are usually validated on English benchmarks, so a model can pass…"
+    },
+    {
       "id": "c4a1932e10214575",
       "source_id": "nebius",
       "source_name": "Nebius",
@@ -6811,19 +6952,6 @@
         "training"
       ],
       "excerpt": "Sections: RL environment for flying Tesla Roadster in the wind | Four air thrusters lift the car, and push it down when it's upside down | A car falling flat or sideways catches far more wind | The wheels can take a 4 m drop, but the roof can't touch the ground | Two stunts from the reveal: a ramp flip and a kickflip over a Cybertruck | What the model sees, and what it sends back | The car doesn't stop while the model thinks | Half the reward is for a clean landing Last Thursday (October 15), Tesla's new Roadster drove off a ramp that curled over until the car was upside down, rolled upright in the air and landed. It then used thrusters to hop over a Cybertruck. Turns out the future does have flying cars. The demo had already been pushed back two weeks, \"due to high winds\" ( Elon Musk on X ). That made us wonder: with a language model in the pilot's seat, how would the car do in that wind? We built an RL environment around a physics simulator of a flying roadster to find out, handed the controls to LLMs, and turned the wind up. We let some of the latest best models fly it: DeepSeek V4.1 Flash, Meta's Muse Spark Open, Reflection's Beam 1.0, NVIDIA's Nemotron 3.5 Super VL, TypeSafe's Jev 1.14, and even OpenAI's GPT-6 Astra. Asked for decisions in real time, these models crashed almost every flight: most take 1 to 6 s to answer, and the car needs a new action every 0.2 s. When we paused the world so the models could think as long as they wanted, they still lost to a 4B model we trained with RL in a storm. Storm, 33 m/s wind: DeepSeek, with unlimited time to think, comes down…"
-    },
-    {
-      "id": "8021cc12e6d8c82e",
-      "source_id": "cloudflare",
-      "source_name": "Cloudflare Blog",
-      "url": "https://blog.cloudflare.com/k-isms/",
-      "title": "Localizing compliance at scale: Achieving South Korea’s ISMS certification",
-      "summary": "Cloudflare has achieved South Korea's ISMS certification following an audit across 80 controls. Learn how we localized user consent flows, adapted social sign-up paths at the edge, and validated our global security program.",
-      "published_at": "2026-10-22T13:00:00Z",
-      "first_seen": "2026-11-18T01:54:44Z",
-      "label": "drop",
-      "topics": [],
-      "excerpt": "Sections: What a Korean user sees when they sign up | The hard part: sign-up paths that never show a form | What ISMS is and why it matters | What the audit examined | Why the timeline ran to a year and a half | What the certificate covers | What this means for customers | Building a better Internet, for everyone For ten days, auditors appointed by the Korea Internet & Security Agency (KISA) sat together with us and worked through 80 controls. That is what it took for a company headquartered in the United States, operating a global network serving Korean users, to be certified in South Korea. Cloudflare has now obtained South Korea's Information Security Management System (ISMS) certification under the ISMS-P framework . For customers in Korea, this is more than a compliance checkbox. It is evidence that Cloudflare's security and privacy program has been examined not only for whether our controls exist, but for how they operate in the context of Korean law, the Korean language, and the particular expectations of Korean regulators. A user signing up from South Korea sees something different. The Korean experience is triggered by the country selected at sign-up and by IP geolocation from within South Korea, and it breaks the same agreement into four separately labeled items, each marked required or optional, each linking to its full text, with an option to agree to all of them at once: The three required items are hard gates. The sign-up button stays disabled until all three are checked, so there is no path through the form that creates an account without an affirmative…"
     },
     {
       "id": "36d704729415bc14",
@@ -7310,6 +7438,21 @@
       "label": "drop",
       "topics": [],
       "excerpt": "Today we want to dive into two crucial indicators that give us strong confidence on our 2027 forecast. The first one is quarterly self-build construction starts. To accurately forecast US hyperscalers, we track the exact construction evolution of every single building. And the conclusion is simple: US hyperscalers have never launched more construction of datacenters. Each quarter, we track how many MWs start construction, and that number is going parabolic, driven in particular by two hyperscalers. If you want to know who or track the granularity of our data, subscribe to our Datacenter… The second indicator is Datacenter Leasing. We’ve talked about this a lot in prior reports, but as a quick recap: given the capital-intensity of building multi hundred MW datacenters, developers typically only spend 5-10% of project capital without a customer. They need a “pre-lease” to fund and develop the whole project. That’s typically a 15-20 year contract, with a TCV of $30-50B per GW. Check out our HPC Lease Tracker as part of the Datacenter Model to dive into actual contract economics. As such, tracking these lease contracts is a key leading indicator, as it leads debt raises, which itself leads the actual buildout. A big reason why 2026 datacenter growth isn’t “that” high relative to 2025, is that quarterly datacenter leasing remained relatively stable between H2 2023 and H1 2025. Of course, the key reason was the Microsoft Datacenter Freeze, which we called out before anyone else in December 2024 for Datacenter model subscribers : the Redmond giant single-handedly drove the…"
+    },
+    {
+      "id": "1c6ac13ac1683fa6",
+      "source_id": "modal",
+      "source_name": "Modal Blog",
+      "url": "https://modal.com/customers/how-legora-runs-thousand-scale-parallel-agent-evals-on-modal-sandboxes",
+      "title": "How Legora runs 2,000 parallel agent evals on Modal Sandboxes",
+      "summary": "To test a legal agent that works for hours across thousands of documents, Legora boots its entire application, pinned to a specific commit, inside a separate Modal Sandbox for every eval run.",
+      "published_at": "2026-10-19T00:00:00Z",
+      "first_seen": "2026-12-24T19:51:26Z",
+      "label": "infra",
+      "topics": [
+        "agents"
+      ],
+      "excerpt": "Sections: Rebuilding evals for an autonomous agent | Modal Sandboxes provide complex environments at scale | Moving from gVisor to Modal VM Sandboxes | Creating a self-improving agent loop Legora is an agentic system that supports lawyers in research, review, and drafting across complex matters. In early 2026, as rapid gains in model capabilities made longer and more autonomous legal work possible, Legora began replacing its existing AI assistant with a full-fledged agent. To test a legal agent that works for hours across thousands of documents, Legora boots its entire application, pinned to a specific commit, inside a separate Modal Sandbox for every eval run. To read more about Legora’s full evals system, check out the blog they wrote! The shift from assistant to agent exposed two major shortcomings in Legora's existing evals framework: scale and environment fidelity. The infrastructure challenge was to create thousands of isolated Legora environments in parallel, restore the right world into each one, and let the agent complete ambitious, long-running tasks. The first problem was scalability. The assistant had been designed for smaller tasks in environments containing a few documents. The new agent needed to run for hours inside a realistic project containing thousands of documents and gigabytes of data. Where the old eval system could run on a laptop, the new one needed to run in the cloud. The even harder problem was environment fidelity. Legora's agent spans their whole product: a headless DOCX editor, self-hosted Turbopuffer instances, PDF conversion, Postgres and…"
     },
     {
       "id": "5322b0008711e8a2",
@@ -8118,6 +8261,19 @@
         "systems"
       ],
       "excerpt": "Sections: What you'll learn | About the workshop | Links | More talks | How E2B Uses Its Own Sandboxes to Develop E2B with AI Matt runs the room through deliberately broken sandboxes, capture-the-flag style. Each fix unlocks the next level, and each challenge runs in its own sandbox, so a mistake resets without breaking anyone else's. The second half goes from one sandbox to thousands: how long a sandbox should live, how to send each user back to the same workspace, and what a restored snapshot brings back with it. The Q&A covers volumes, storage growth, orchestration and network limits."
+    },
+    {
+      "id": "2c9063938183e24e",
+      "source_id": "modal",
+      "source_name": "Modal Blog",
+      "url": "https://modal.com/customers/typesafeai-case-study",
+      "title": "TypeSafe AI scales Jev to trillions of tokens in three days on Modal",
+      "summary": "TypeSafe AI launched Jev, a new class of AI model built for automation, and scaled to trillions of tokens over a weekend on Modal.",
+      "published_at": "2026-10-05T00:00:00Z",
+      "first_seen": "2026-12-24T19:51:26Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: A new class of frontier model | Scaling exponentially over a weekend | Building on Modal TypeSafe AI ’s manifesto is contrarian for an AI lab: “Build Prod, Not God.” Their first model, Jev, delivers fast, structured decisions with frontier intelligence. In the course of a launch week, demand for Jev went stratospheric. Modal helped TypeSafe train and deploy a new class of frontier model, then scale to over one trillion tokens in three days while meeting their requirements for ultra-low-latency inference without managing their own infrastructure. Jev isn’t a large language model. It’s a System One Model –as in fast, intuitive thinking. Jev achieves similar levels of intelligence on System One tasks when compared to frontier LLMs , but focuses on decisions rather than generalized intelligence. To bring Jev to life, TypeSafe built a custom stack entirely focused on automation : with a new model architecture, parallel sampler for maximum efficiency, and training method they call Reinforcement Learning for Calibrated Decisions (RLCD). Unlike LLMs, Jev isn’t autoregressive and it doesn’t generate text. Instead, it takes state and questions as input, and outputs typed, structured values with probabilities. For example, take a customer support ticket as input: The user defines the choice primitive, which directs Jev to choose an option from a list. Given the options sales , technical , or billing , Jev returns outputs and probabilities: Jev doesn’t generate outputs sequentially, but in parallel–producing intelligent, low-latency responses suitable for workloads like…"
     },
     {
       "id": "e8b95f90030b2885",
@@ -9253,6 +9409,19 @@
       "excerpt": "Sections: Day 1 keynote | Building a scaled verifier for science at Lila Sciences | Building AV 3.0 at Torc Robotics | Inferact and the vLLM community | Day 2 keynote | Building and post-training open models with Ray: lessons from NVIDIA Nemotron | Advanced autonomy for the built world at Bedrock Robotics | Closing the loop: building an AI Scientist at Periodic Labs Ray Summit 2026 on August 24-26 brought together more than 2,000 attendees at the San Francisco Marriott Marquis for two days of keynotes, breakout sessions, and hands-on training built around a single through-line: reinforcement learning has graduated from a research topic into a production engineering problem, and the infrastructure that holds RL pipelines together is now as consequential as the models it trains. Robert Nishihara, co-creator of Ray and co-founder of Anyscale, opened Day 1 by anchoring the conference in that premise. The workloads driving frontier AI today involve continuous RL training loops, agentic rollouts, and physical simulation at scale, all of which require compute environments that span heterogeneous hardware, coordinate between CPU workers and GPU pools, and recover from failures without forcing researchers to rebuild the orchestration layer from scratch. Andrew Beam opened around the verifier problem at the heart of scientific RL. RLVR has worked in coding and math because those domains have cheap, automatic verifiers, but only about 5% of bio, chem, and materials literature contains claims that can be settled fully in silico. The answer Lila has built is an AI Science Factory: a…"
     },
     {
+      "id": "7f01a87dd39e75d6",
+      "source_id": "modal",
+      "source_name": "Modal Blog",
+      "url": "https://modal.com/customers/markov-case-study",
+      "title": "One compute platform for end-to-end training at Markov Robotics",
+      "summary": "Markov Robotics is teaching robots to tackle complex tasks with fewer than ten hours of robot data, using Modal to power video processing, world model training, and real-time inference—and run ten times more experiments.",
+      "published_at": "2026-09-04T00:00:00Z",
+      "first_seen": "2026-12-24T19:51:26Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: Preparing hundreds of terabytes for training | Reaching maximum research velocity | Unlocking remote inference | Empowering agents with Modal’s code-first approach | Speeding towards general dexterity Markov Robotics was founded on the belief that robotics has an intelligence problem rather than a hardware problem. The company's long-term goal is abundant physical automation, on the reasoning that scaling humanity beyond Earth will require robots capable of real physical work. Its first act is zero-shot general-purpose dexterity: a single policy that performs any task on any robot body. To do that, Markov is training a world model, and taking a new approach to get there. Their bet is that video already contains most of the physical reality a robot needs in order to act, and that conditioning the model on high-fidelity modalities like pressure and proprioception gives the policy a detailed internal representation of how the world changes over time. Fewer than ten hours of robot data is enough for Markov's models to perform a wide range of complex manipulation tasks, in a field where comparable results need thousands of hours of collection. Getting there, however, requires infrastructure that could support a complex pipeline of compute, from processing massive amounts of data, to handling parallel training runs, to serving low-latency inference. Before any training begins, Markov ingests hundreds of terabytes of video from robot episodes, human demonstration providers, and footage the team collects itself. All of it needs to get processed—segmenting videos…"
+    },
+    {
       "id": "a626da3c3531a822",
       "source_id": "turbopuffer",
       "source_name": "Turbopuffer",
@@ -9323,6 +9492,19 @@
       "excerpt": "Sections: The challenge | Isolating thousands of RL rollouts | Latency is a GPU bill | Build vs. buy on Firecracker | The solution | Cutting cold-start and command latency | Driving faster startup with snapshots | Developer experience for humans and agents Paper Instruments trains frontier models to do knowledge work: consulting, finance, investment banking, and law. They partnered with Perplexity to develop DRACO , a benchmark for its flagship Advanced Deep Research product. Most recently, they released DiligenceBench with Thoughtful Lab, which is a benchmark that grades agents against equity-research tasks with rubrics built from thousands of weighted criteria. Training frontier models against these benchmarks requires infrastructure that can scale. In practice, that means running thousands of concurrent rollouts, each one with an agent operating on its own file system and external application state over many steps. These rollouts need to be isolated from each other to keep training signals clean. Additionally, the data generated by rollouts (the agent's actions, file changes, intermediate outputs, rewards/grades from the benchmark rubrics) is wired directly into the pipeline in a structured and traceable way so that there is visibility into how… Each RL rollout needs its own file system and persistent state for the length of the trajectory, and it’s important that the solver and the grader are completely isolated from one another to prevent reward hacking. Additionally, rollouts running in parallel must not affect each other. Cross-contamination between rollouts, or…"
     },
     {
+      "id": "f6cd74a89140bcbf",
+      "source_id": "modal",
+      "source_name": "Modal Blog",
+      "url": "https://modal.com/customers/botika-case-study",
+      "title": "How Botika runs full-stack generative AI on Modal",
+      "summary": "Botika is building the next generation of tooling for agentic e-commerce brands, backed by a fleet of custom models trained and served on Modal.",
+      "published_at": "2026-09-02T00:00:00Z",
+      "first_seen": "2026-12-24T19:51:26Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: In search of a cloud built for AI workloads | A 100-terabyte data pipeline with no orchestrator | Enabling rapid cutting edge research | Inference that scales with demand | The cloud that gets out of the way Botika builds agentic e-commerce teams that automate visual production for global fashion brands. Powered by custom models researched and trained in-house, Botika handles the entire pipeline - from 4K image generation to real-time personalization at scale. Behind that product is a full-stack AI operation: proprietary foundation models with tens of billions of parameters, a data pipeline processing a 100-terabyte image dataset, and roughly 15 models serving production inference. All of it runs on Modal. Dagan and his co-founder started building in generative AI in 2018, years before the tooling existed to support it. So they built the tooling themselves: node autoscaling, cold start mitigation, Docker image optimization, GPU fleet management. In 2023, Dagan went looking for something better. He evaluated the major GPU cloud options and found them either too rigid or too custom. Then he spotted Modal on an AI infrastructure landscape chart, the one name he didn't recognize, and asked for beta access. Now, Botika runs an end-to-end operation on Modal, from their data pipeline to production inference. Botika's data pipeline turns raw fashion imagery into training data: generating features, filtering, tagging, clustering, and aggregating across dozens of steps. It runs about a dozen different AI models, from open-source VLMs doing zero-shot tagging to classifiers…"
+    },
+    {
       "id": "4f36a747f32bfbac",
       "source_id": "modal",
       "source_name": "Modal Blog",
@@ -9334,19 +9516,6 @@
       "label": "drop",
       "topics": [],
       "excerpt": "Sections: We have actually been in Europe for a while! | We're getting even more Europe-pilled today | The most ambitious teams run on Modal | We'd love to meet other Europeans! We’re very excited to announce that Modal is opening a London office. It’s our second in Europe, and the beginning of a much larger investment in the region. Europe has incredible talent, amazing startups, and tons of potential for us. Modal has actually been transatlantic for a long time. I grew up in Stockholm, Sweden, went to school there, started my career at Spotify, and moved to the US relatively late in life. At Spotify, I built the recommendation system, used by hundreds of millions of users every day. I also saw Spotify growing from an obscure startup in Stockholm to a massive global public company. Since the very early days of Modal, we had engineers in Stockholm. Over the years, the team has snowballed to almost 20 people. They build some very core foundational parts of Modal, including our custom file system and big parts of the Sandboxes product. We’re now expanding to London as well! Hugh Killingbeck-Jones has joined us as VP EMEA to build out our GTM teams in London, covering startups and enterprises. We think London is the AI capital of Europe, and over time this office will grow to include engineering and other functions too. We’ve seen the new generation of European AI companies take on the hardest problems in their industries across robotics, biotech, health, legal, fintech and build for a global market from the outset. There are so many incredibly ambitious companies, and we…"
-    },
-    {
-      "id": "25c40cccc940e88f",
-      "source_id": "modal",
-      "source_name": "Modal Blog",
-      "url": "https://modal.com/blog/botika-case-study",
-      "title": "How Botika runs full-stack generative AI on Modal",
-      "summary": "Botika is building the next generation of tooling for agentic e-commerce brands, backed by a fleet of custom models trained and served on Modal.",
-      "published_at": "2026-09-02T00:00:00Z",
-      "first_seen": "2026-11-15T07:22:28Z",
-      "label": "drop",
-      "topics": [],
-      "excerpt": "Sections: In search of a cloud built for AI workloads | A 100-terabyte data pipeline with no orchestrator | Enabling rapid cutting edge research | Inference that scales with demand | The cloud that gets out of the way Botika builds agentic e-commerce teams that automate visual production for global fashion brands. Powered by custom models researched and trained in-house, Botika handles the entire pipeline - from 4K image generation to real-time personalization at scale. Behind that product is a full-stack AI operation: proprietary foundation models with tens of billions of parameters, a data pipeline processing a 100-terabyte image dataset, and roughly 15 models serving production inference. All of it runs on Modal. Dagan and his co-founder started building in generative AI in 2018, years before the tooling existed to support it. So they built the tooling themselves: node autoscaling, cold start mitigation, Docker image optimization, GPU fleet management. In 2023, Dagan went looking for something better. He evaluated the major GPU cloud options and found them either too rigid or too custom. Then he spotted Modal on an AI infrastructure landscape chart, the one name he didn't recognize, and asked for beta access. Now, Botika runs an end-to-end operation on Modal, from their data pipeline to production inference. Botika's data pipeline turns raw fashion imagery into training data: generating features, filtering, tagging, clustering, and aggregating across dozens of steps. It runs about a dozen different AI models, from open-source VLMs doing zero-shot tagging to classifiers…"
     },
     {
       "id": "18f031730df125ba",
@@ -10043,19 +10212,6 @@
       "excerpt": "Sections: Model Architecture | Architecture Highlights | Feature Support | ReplaySSM for the GDN State | Prefill-Decode Disaggregation | Radix Cache and HiCache | Chunked Pipeline-Parallel Prefill | Pipeline-Parallel Prefill with MTP We are excited to announce Day-0 support for Qwen3.8-2.4T-A95B in SGLang and Miles. It is Qwen’s largest open-source model, with 2.4T total parameters and 95B active per token, and its hybrid attention architecture puts pressure on most of the assumptions a serving stack makes about state. In collaboration with the Qwen, Alibaba Bailian, NVIDIA, and AMD teams, SGLang covers the model in full on launch day. This post covers what it took. Launch commands and per-workload configuration guidance live in the Qwen3.8 cookbook . Qwen3.8-2.4T-A95B continues the hybrid attention design of the Qwen3.5/3.6 series. This generation scales to 2.4T total parameters, with 95B activated per token across 92 layers. Hybrid Attention. It combines 69 linear-attention (GDN) layers and 23 full-attention (GQA) layers in a 3:1 interleaved pattern. This design strikes a balance between linear computational complexity and long-context modeling performance. GDN (Gated Delta Network). The linear-attention layers combine a State Space Model (SSM) with causal convolution (CausalConv1d). A fixed-size recurrent state replaces the growing KV cache, so each GDN layer uses O(1) memory while its computation scales as O(N) . Sparse Mixture-of-Experts (MoE). Each MoE layer provides 512 routed experts plus a single shared expert, with top-k=10 routing. Each Qwen3.8 request maintains…"
     },
     {
-      "id": "952dfd50378e7240",
-      "source_id": "modal",
-      "source_name": "Modal Blog",
-      "url": "https://modal.com/blog/qwen3-8-2-4t-a95b-now-available-on-modal",
-      "title": "Qwen3.8-2.4T-A95B now available on Modal",
-      "summary": "Qwen3.8-2.4T-A95B by Alibaba, with a 1M token context window, is now available via Modal Auto Endpoints.",
-      "published_at": "2026-08-12T00:00:00Z",
-      "first_seen": "2026-11-15T07:22:28Z",
-      "label": "drop",
-      "topics": [],
-      "excerpt": "Sections: Speeding up inference with custom DFlash speculation | Try it now Qwen3.8-2.4T-A95B just launched as an open weights model, and it’s now available on Modal. Over Qwen 3.7, the latest model sees substantial improvement across coding, work, research, and long-horizon tasks. We worked with Qwen ahead of the drop to bring day zero support to Modal Auto Endpoints, backed by SGLang and a custom DFlash speculator tuned to Qwen3.8’s shape. Just getting the model running is one thing, making it fast is another. For this, we once again turn to a DFlash speculator model because—say it with us now— Speculation is all you need . A speculator only earns its keep when the target accepts the tokens it drafts, and acceptance comes down to whether the drafter has seen sequences like the ones it's predicting. Because of Max’s improvements in coding, research, and work (things that tend to use more tool calls) we leaned into that in our training data to increase accepts. Qwen3.8-2.4T-A95B (text only) is available for the next month as an OpenAI compatible Shared Endpoint with token-based pricing."
-    },
-    {
       "id": "5a70573ea4d6aac7",
       "source_id": "modular",
       "source_name": "Modular Blog",
@@ -10142,21 +10298,6 @@
         "agents"
       ],
       "excerpt": "Sections: Why agentic RL is inference-bound | The abstraction: disaggregated jobs you scale independently | Scaling the engines instead of the trainer | Run it | What could be improved even further A step of an agentic RL run spends far longer generating rollouts than it spends training on them. So for most of every step, the training GPUs sit idle while generation requests back up on a single inference engine. This isn’t specific to one setup: across recent large-scale RL systems, rollout generation is routinely the single largest wall-clock component of a step ( a growing pile of systems papers all land here). So adding trainer GPUs won’t help, because the trainer already finishes early and then waits. If the bottleneck is inference, that’s the thing to scale, independently of the trainer. This post walks through doing exactly that with slime , an RL post-training framework, on SkyPilot Job Groups . We train a Qwen3-14B coding agent on real bug-fixing tasks and scale the inference fleet from one SGLang engine to three. Async step time falls by almost 50%, from 1200s to 661s, and the trainer config never changes across the whole sweep. A year or two ago, RL post-training mostly meant RLHF on preference pairs. Now a lot of it is verifiable rewards on coding tasks: hand the model a bug, let it produce a fix, and score that fix automatically. Meta’s SWE-RL did this in a single shot, rewarding a patch by its textual similarity to the human fix. The newer work is more agentic: the model acts over many turns, and the reward is a test suite that passes or fails. Last year…"
-    },
-    {
-      "id": "b88415fb2c524b8b",
-      "source_id": "modal",
-      "source_name": "Modal Blog",
-      "url": "https://modal.com/blog/bringing-serverless-functions-closer-to-the-speed-of-wire",
-      "title": "Bringing serverless functions closer to the speed of wire",
-      "summary": "Modal’s Function Call data path is now >50ms faster. Our new routing layer is geographically distributed, so you can further reduce your network overhead.",
-      "published_at": "2026-08-04T00:00:00Z",
-      "first_seen": "2026-11-15T07:22:28Z",
-      "label": "infra",
-      "topics": [
-        "inference"
-      ],
-      "excerpt": "Sections: Life of a Function Call | Optimizing Function performance | Small wins add up | E2E request latency within us-east | Best user practices | Fin On Modal, you’ve always had control over which region your containers run in. However, every Function ’s inputs and outputs would always get routed through our servers (a.k.a. the I/O plane) in us-east—potentially adding up to a few 100ms of network latency to each Function Call depending on the caller and container regions. Say you’re running a tiny embedding model for your RAG app that has <50ms of inference time because it’s in the hot path of page loads. For your users in Europe—assuming the processing is done on containers in the EU for data residency reasons—the ~200ms spent on the network roundtrips to us-east would dominate the cost of running the embedding model. This is far from ideal (foreshadowing…). Over the past few months, we’ve developed a faster and geographically distributed I/O plane. As with our Modal Servers , the new I/O plane is available in ≥4 regions—the routing_region Function flag lets you specify which one to route your Function’s inputs and outputs through. This week, we’ve completed the migration of all Functions running on Modal to use the new I/O plane in us-east. End-to-end Function Call latencies have dropped by roughly 80ms at p50. Enjoy the speed up! When you call .remote() on a Modal Function, your client serializes the input payload and sends it to our I/O plane. The client then immediately polls the I/O plane, waiting some amount of time each poll for the serialized output to become…"
     },
     {
       "id": "d04cc35bd3ccb8a5",
@@ -10285,22 +10426,6 @@
       "excerpt": "Sections: How the resource model works | Weight based traffic split | Under the hood: choosing a config | Edge cases | Experiment showing capacity-aware routing | Try it yourself! Dedicated Model Inference on the Together AI platform consists of three parts: the endpoint (a stable name you or your clients call), deployments (specific model + hardware combinations running replicas behind it), and configs (recipes for how a model runs). A capacity-aware traffic split ties these three entities together. This architecture enables various other features such as rollouts, A/B tests, shadow experiments, zero-downtime changes possible. Below we'll show how capacity-aware routing works against a live endpoint with measured traffic. One easy way to understand this is by referring to the ID, every ID in the system tells you what it is by prefix, which makes logs and scripts self-documenting: proj_ (project), ml_ (model), cr_ (config revision), endpoint_ , dep_ (deployment), rol_ (rollout). Every advanced operation in the platform is just \"add a deployment, and assign it a traffic routing weight\" An A/B test is deployments with cohort assignments. A shadow experiment is a deployment at weight zero receiving mirrored traffic. Stopping a deployment is bounding min and max replicas to 0/0. The traffic split is a list of {deployment_id, weight} entries where a weight is per ready replica **.** The router computes each deployment's effective capacity as weight × ready_replicas and routes proportionally to this capacity. Walk through the diagram above: both deployments have weight 1 but…"
     },
     {
-      "id": "87c6a0a4546a6555",
-      "source_id": "modal",
-      "source_name": "Modal Blog",
-      "url": "https://modal.com/blog/a-note-on-the-hugging-face-agent-incident",
-      "title": "A note on the Hugging Face agent incident",
-      "summary": "Hugging Face published a technical timeline of a recent agent intrusion. Modal's platform and isolation were not compromised in this incident.",
-      "published_at": "2026-07-29T00:00:00Z",
-      "first_seen": "2026-11-15T07:22:28Z",
-      "label": "infra",
-      "topics": [
-        "systems",
-        "agents"
-      ],
-      "excerpt": "Hugging Face published a technical timeline of a recent agent intrusion, which names Modal as the third-party infrastructure the agent used as a launchpad. Modal's platform and isolation were not compromised in any way. The environment involved was a customer's own application. It was deployed to a endpoint that was publicly accessible without authentication, and it was designed to compile and execute code submitted by anyone on the internet in a Modal Sandbox. The code execution the attacker obtained took place inside that customer's own container, within Modal's standard sandbox isolation boundary. No other customer workloads were affected. While customers can expose Sandboxes to unauthenticated traffic, this is never the default, and Modal provides the authentication, network, and monitoring controls to keep production workloads locked down. We recommend that anything exposed to the public internet require authentication , IP allowlist, restrict its outbound network access to only what it needs, and treat any code or input it accepts from users as untrusted. For additional questions, email security@modal.com ."
-    },
-    {
       "id": "1de8a9d124d4379d",
       "source_id": "modular",
       "source_name": "Modular Blog",
@@ -10340,19 +10465,6 @@
         "inference"
       ],
       "excerpt": "Sections: The K3 architecture | How it compares | Serving Kimi K3 on your GPUs with SkyPilot | SkyPilot YAML for Kimi K3 | Try it out Today, on July 27, Moonshot AI open-sourced the weights for Kimi K3 . It’s the biggest open model we’ve seen so far, the first to approach the 3-trillion-parameter mark. On most benchmarks it sits right behind the top closed models. The weights are there, but can you serve it yourself? K3 has 2.8 trillion parameters, and even in its native 4-bit (MXFP4) format the weights run about 1.4 TB. That rules out a single GPU and pretty much any GPU node you have sitting around. The weights alone just barely fit on one top-end 8-GPU node, but that leaves nothing for the 1M-token KV cache or the headroom real throughput needs. To serve it in practice you need many GPUs across several nodes, usually across whatever clouds and clusters you can scrape capacity from. We built SkyPilot Endpoints to simplify setting up production-grade serving on your GPUs. This post covers what K3 is, how it stacks up against the current frontier models, and how to serve it on your own fleet with a single YAML. K3 is a Mixture-of-Experts model: 2.8T parameters total, with 16 of 896 experts plus 2 shared experts firing on each token, which works out to about 104B active parameters. It takes text, images, and video in, carries a 1M-token context, and writes text out. It’s a reasoning model, with the effort level configurable across low , high , and max (the default). Under the hood it uses Kimi Delta Attention , a linear/hybrid attention scheme, with roughly three…"
-    },
-    {
-      "id": "af29de6f562635dd",
-      "source_id": "modal",
-      "source_name": "Modal Blog",
-      "url": "https://modal.com/blog/kimi-k3-by-moonshot-now-available-on-modal",
-      "title": "Kimi K3 by Moonshot now available on Modal",
-      "summary": "Kimi K3, a 2.8 trillion parameter multimodal model by Moonshot, along with a custom-trained DFlash speculator, is now available on Modal.",
-      "published_at": "2026-07-27T00:00:00Z",
-      "first_seen": "2026-11-15T07:22:28Z",
-      "label": "drop",
-      "topics": [],
-      "excerpt": "Sections: Frontier, open, fast. Pick three. | Frontier models need frontier speculation | Run Kimi K3 on Modal Today Moonshot released Kimi K3 , a 2.8 trillion parameter multimodal model with a 1M token context window and native vision. And Modal runs it at 460 tokens per second, on release day. We partnered with Moonshot and vLLM on day zero support, making K3 available with token-based pricing on our Shared API, and as an Auto Endpoint for dedicated capacity, alongside a custom-trained DFlash speculator tuned to K3's architecture. Try it now or read on for why we think this model, and its architecture, matter. Kimi K3 is the strongest open model on public intelligence indexes, fourth overall in a leaderboard dominated by closed source models. K3 is a mixture-of-experts transformer: 2.8T total parameters, 16 of 896 experts active per token, a 1M token context window, and native vision. It's built for long-horizon agentic work, and Moonshot put that to the test internally, handing an early version most of the team's kernel optimization work during development. Kimi Delta Attention holds down the cost of attention as sequences grow, and Attention Residuals let deeper layers reach back to earlier attention outputs rather than only the layer below, which together give roughly 2.5x the scaling efficiency of K2. What it doesn't give you is a model that's easy to run, and Moonshot spent a lot of the architecture on that problem too. They did quantization-aware training from the SFT stage onward with MXFP4 weights and MXFP8 activations, so the model runs on a wide range of…"
     },
     {
       "id": "8543674f5db588b5",
@@ -10462,19 +10574,6 @@
       "excerpt": "Devin was the moment the industry realized agents could do real engineering work. As agents become part of everyday software development, they need the same infrastructure as the developers they work alongside: the same dependencies, tooling, and access to internal systems. For many organizations, that also means keeping execution inside their own cloud. Devin Outposts lets you run Devin sessions inside infrastructure you control. By pairing Outposts with our Bring Your Own Cloud (BYOC) offering, each Devin session runs on an E2B microVM that you can configure with the CPU, RAM, and disk your workload needs. Devin can securely access private repositories, internal APIs, package registries, and other VPC-only services while execution remains entirely within your cloud boundary. E2B also adds snapshot functionality to every Outposts session. If a Devin session needs to be paused, it can be resumed quickly without losing its filesystem, running processes, or other state. Because E2B's microVMs are built on Firecracker, snapshotting and restoring are built in, and Devin can pick up exactly where it left off almost instantly. We're excited to see what developers build with Devin and E2B."
     },
     {
-      "id": "7f0a59b170d8b74b",
-      "source_id": "modal",
-      "source_name": "Modal Blog",
-      "url": "https://modal.com/blog/devin-outposts-run-devin-in-modal-sandoxes",
-      "title": "Devin Outposts on Modal",
-      "summary": "Devin, built by Cognition, is an AI software engineer: it plans, writes, tests, and ships code semi-autonomously. With Outposts, Devin can now run its work in Modal sandboxes.",
-      "published_at": "2026-07-21T00:00:00Z",
-      "first_seen": "2026-11-15T07:22:28Z",
-      "label": "drop",
-      "topics": [],
-      "excerpt": "Sections: Environmental Engineering with modal-devin | Get started Devin, built by Cognition, is an AI software engineer: it plans, writes, tests, and ships code semi-autonomously. How an engineer works depends on the job in front of them. A data engineer needs a machine with a private connection to Snowflake, while an ML engineer needs a devbox with a GPU. The machine we reach for is a function of the job to be done , and Devin is no different. Devin's default environment, hosted and managed by Cognition, is what most sessions run in today, and it's built to handle the bulk of software engineering work well. Today, Cognition is extending that with Devin Outposts, which lets Devin's execution move into an environment you control and configure, while Devin's reasoning stays in Cognition's cloud. We're excited to be a launch partner for Devin Outposts. With modal-devin , our open-source integration, Devin Outpost sessions run in a Modal Sandbox. You get Modal's fast cold-starts, custom images , various snapshotting techniques , cost-efficient bursting mechanisms and million-sandbox scale while keeping the convenience of Cognition's managed Devin Cloud experience. It's live in alpha starting July 21, 2026. On Cognition's default sandbox, this fails immediately: there's no GPU, so the serving engine never starts. On a Modal-backed Outpost, it's one more task Devin can pick up: Modal spins up a GPU-backed Sandbox on demand for the session, then scales back to zero when it's done. modal-devin is Modal's open-source library and CLI for running Devin Outposts. A queue connects…"
-    },
-    {
       "id": "5099d5daa2c4cada",
       "source_id": "e2b",
       "source_name": "E2B",
@@ -10514,22 +10613,6 @@
         "inference"
       ],
       "excerpt": "Sections: The problem with reliability numbers | What each nine actually requires | 99%: Survive node failures | 99.9%: Survive a full DC failure | 99.99%: Survive a regional outage | What to ask before you commit to a provider | Our numbers defined | Come see the architecture Reliability numbers are easy to publish. What’s hard is explaining what they mean: which failure domains the architecture actually covers, whether the provider controls the infrastructure at those layers, and what happens when something breaks at 3 a.m. Together runs inference for teams like Cursor, Decagon, Cartesia, and Yutori. We’ve been paged for most of what follows; here’s what we’ve learned. When inference goes down, someone’s product goes down with it. GPU inference fails differently from conventional services. The hardware has failure modes; CPU infrastructure doesn't, and the systems are tuned hard for performance. Hitting 1M tokens per minute per GPU at 200 TPS, or sub-50ms TTFT on voice models with custom kernels, leaves limited slack. Adding reliability to a system like that is exponentially harder with each nine. The useful mental model is layers, and the failure modes in each one are distinct: None of these fail in isolation. A storage hiccup surfaces as a capacity problem, a thermal event shows up as degraded output quality long before any health alert fires. Getting good at this means learning to read the real signal from the misleading symptom. Each tier is a different engineering problem, not just a harder version of the same one. Here’s what each one actually takes, and what we’ve…"
-    },
-    {
-      "id": "dfff518bed115361",
-      "source_id": "modal",
-      "source_name": "Modal Blog",
-      "url": "https://modal.com/blog/scaling-to-1-million-concurrent-sandboxes-in-seconds",
-      "title": "Scaling to 1 million concurrent sandboxes in seconds",
-      "summary": "How (and why) we built a scheduling system that can scale to 1 million concurrent sandboxes (per workspace) in seconds.",
-      "published_at": "2026-07-16T00:00:00Z",
-      "first_seen": "2026-11-15T07:22:28Z",
-      "label": "infra",
-      "topics": [
-        "systems",
-        "agents"
-      ],
-      "excerpt": "Sections: Why most solutions don’t scale | Unlocking infinite scale | How our performance stacks up | See for yourself At Modal, we build sandboxes, among other things. Agents run in sandboxes, and agents are eating software. Today, Modal runs millions of sandboxes per day, supports up to fifty thousand concurrent sandboxes per customer, and supports a variety of use cases at scale, from reinforcement learning to background agents . Increasingly, our users require more and more sandboxes, created at higher and higher rates. Reinforcement learning can require running millions of sandboxes concurrently, and creating bursts of hundreds of thousands of sandboxes at the beginning of rollouts. Similarly, agents increasingly require massive scale and high concurrent creation rates to deal with traffic bursts. Our existing sandbox platform is really good, but it wasn’t designed for these scales; nor is any other existing solution. We’re obsessed with scale and performance, and we want our infrastructure to accelerate the growth of agents, not add friction. So we went back to the drawing board. Over the last few months, we’ve rebuilt our core sandbox platform from the ground up for both scale and reliability. On our new system, users can run millions of sandboxes concurrently and create tens of thousands of sandboxes per second. We’ve removed all central bottlenecks from our control plane so there are no practical scaling limits, and we’ve optimized every part of container scheduling and startup, simplifying the scheduling path to a layer of load balancers which create containers…"
     },
     {
       "id": "d2d8290ab4cbd8db",
@@ -10574,19 +10657,6 @@
         "inference"
       ],
       "excerpt": "Sections: Challenges with growing workload resource demands | Ray’s memory model | Kernel Out-Of-Memory kills | Shortcomings of the existing Ray memory monitor | Solving Memory Contention | Ray’s Cgroup Hierarchy | Cgroup Based Memory Monitors | Solving CPU Contention Modern AI applications are increasingly memory- and compute-intensive. As their resource demands grow, these processes begin contending for the same underlying resources, often leading to workload instability, node failures, and even job failures. This post introduces Ray's Resource Isolation feature and explains how it was built using Linux kernel control groups (cgroup-v2), demonstrating how it helps guarantee: Stability: No node or job failures under resource contention. Predictability: Workloads continue making progress with available resources, even during contention. Visibility: Resource contention issues surface through actionable error messages. Ray with Resource Isolation enabled was able to deliver up to 1.5x speedup and 0 node deaths and job failures on previously unstable workloads such as large video data processing pipelines and significant stability improvement to high resource consumption workloads across the board. From the emergence of text-only models like GPT-3 to the recent explosion of foundation models in drug discovery, autonomous driving, and multimodal LLMs, the data these models consume has become increasingly diverse. Naturally, processing and training on higher dimensional data such as images and videos means significantly larger resource demands. Ray provides the expressivity…"
-    },
-    {
-      "id": "0ef1c00400166c3c",
-      "source_id": "modal",
-      "source_name": "Modal Blog",
-      "url": "https://modal.com/blog/inkling-by-thinking-machines-labs-now-available-on-modal",
-      "title": "Inkling by Thinking Machines now available on Modal",
-      "summary": "Inkling, a general-purpose multimodal model by Thinking Machines, along with a custom trained DFlash speculator, is now available on Modal.",
-      "published_at": "2026-07-15T00:00:00Z",
-      "first_seen": "2026-11-15T07:22:28Z",
-      "label": "drop",
-      "topics": [],
-      "excerpt": "Sections: Inkling: The start of something great | Towards local attention: Evolving DFlash speculation for frontier attention models | Run Inkling now with Modal Auto Endpoints Today Thinking Machines released Inkling , a general-purpose multimodal model that accepts text, image and audio inputs and generates text outputs. We partnered with Thinking Machines on day zero support, making Inkling available as a Managed Endpoint with token-based pricing. Try it now or read on for why we think this model, and its architecture, matter. Thinking Machines named this model Inkling because it’s “the inception of an idea that might turn into something great.” We couldn’t agree more. As a mixture-of-experts transformer with 975B total parameters, 41B active, a 1M token context window, and native audio and vision, Inkling is trained from the start for breadth over depth. This makes it a great base model for further training. It also makes Inkling fast by design. Sparse experts keep active parameters low, and its local attention layout keeps compute and memory flat as sequences grow. For endpoints on Modal, we took this even further with Day 0 support for a custom DFlash speculator tuned to this model shape. On agentic workloads on 8x B200s, we saw 250 tokens per second per user at 2.5M TPM of per-GPU throughput, 67% faster interactivity than the model's built-in speculative path at matched throughput. Inkling’s unique architecture moves in a direction that maximizes compute efficiency by shifting to a local attention layout. For every six attention layers, five use sliding window…"
     },
     {
       "id": "5d988a148fed4636",
@@ -10976,19 +11046,6 @@
       "excerpt": "Sections: Running the transformer in FP4 | Fusing the epilogue so FP4 pays off | Epilogue fusion, briefly | Tiles and fragments on Blackwell | Why head_dim=256 is hard | The revisit fusion | Gated-SiLU (SwiGLU) fusion | The catch: FP4 costs image quality At @fal we serve Ideogram V4 at high speed. At 1K resolution, a generation that used to take 2.75 s now renders in 0.44 s, a 6x speedup with no visible quality loss. We got there by pushing the cost of a generated image down on every axis we could find, and it helps to see those axes as one equation: the cost of an image is how many forward passes the diffusion transformer runs, times how expensive each pass is. Two fronts. Make each forward pass cheap: run the transformer in FP4, and fuse the small ops around each matmul so they don't pay a memory round-trip. Make the passes fewer: distill classifier-free guidance from two branches into one, and distill the many denoising steps into a handful. Stack all of it and you land on the same image as the full bf16 model at a fraction of the compute. This post walks the whole path, roughly in the order we built it. We start with the FP4 forward pass and the kernel fusion that makes it fast, then the quality problem 4-bit caused and the quantization-aware distillation that fixed it, and finally the timestep distillation that collapsed the step count. FP4 is fast, but naive FP4 looked visibly worse than bf16, and even then it still ran many steps times two guidance branches. Here is how we closed all of that. The fastest inference path runs the diffusion transformer in NVFP4. FP4 is…"
     },
     {
-      "id": "b6b269b4c880cbcc",
-      "source_id": "modal",
-      "source_name": "Modal Blog",
-      "url": "https://modal.com/blog/modal-is-a-computer",
-      "title": "Modal is a computer",
-      "summary": "What is Modal? A machine that runs programs of arithmetic & logic operations on information.",
-      "published_at": "2026-07-09T00:00:00Z",
-      "first_seen": "2026-11-15T07:22:28Z",
-      "label": "drop",
-      "topics": [],
-      "excerpt": "Sections: What is a computer? | What is Modal? | How do programs run on Modal and other computers? | How do programs end up inside of Modal and other computers? | Where is information stored in Modal and other computers? | How does information get into or out of Modal and other computers? | Why use Modal if it’s “just” a computer? Aren’t the other computers good enough? I am often asked “What is Modal?” People want a simple, quick, intuitive answer, so I end up reaching for analogies to other products and services. I don’t like most of them. What I wish I could say instead: “Modal is a computer.\" A computer is a machine that runs programs of arithmetic & logic operations on information. A typical computer looks something like this: Information lives in a tiered hierarchy of storage, ranging from registers inside its arithmetic/logic unit (ALU) to blocks in a filesystem on its disk. The key level is the memory, which can hold onto information as long as the computer has power. Any information that wants to come in from the outside world or go out to it needs to go through the memory first, via memory-mapped input-output (I/O). Getting information from/to other computersin a network is an important special case, and that information passes through a network interface card (NIC). Modal is a machine that runs programs of arithmetic & logic operations on information. A computer! It looks something like this: Information lives in a tiered hierarchy of storage, ranging from memory inside of user containers to items in object storage. The key level is the memory of the container…"
-    },
-    {
       "id": "ee246cdbe852c266",
       "source_id": "fal",
       "source_name": "fal",
@@ -11047,19 +11104,6 @@
         "hardware"
       ],
       "excerpt": "Sections: TL;DR | Why Prefix Caching Needs a Fast Memory Tier | Netpreme X-Mem™: A Dedicated KV Tier for SGLang HiCache | Benchmarking SGLang + Netpreme X-Mem™ | X-Mem™ flattens TTFT of a single request | X-Mem™ increases interactivity and system capacity of LLM serving engine | Looking Ahead | Conclusion Prefix caching is designed to reduce expensive prefill compute for workloads where requests repeatedly share long, token-identical prompts that only differ in the short last part. SGLang has already built a strong software foundation for prefix reuse with RadixAttention and HiCache . RadixAttention enables efficient prefix caching in GPU memory, while HiCache extends it into a hierarchy beyond GPU HBM. However, as GPUs become faster, the speed of loading KV cache into the HBM becomes important. To estimate the bandwidth requirement for KV-cache offloading, we model a long-context coding-agent workload with 64K-token prompts and prefill concurrency of 8. As the prefix hit rate increases, residual computation drops quickly, but the amount of KV data fetched from secondary memory grows. When hit rate exceeds 95%, scaling the bandwidth of KV-cache tiering can significantly reduce TTFT! But is 95% of prefix cache hit rate really practical? Let’s look at KV-cache reuse in coding agents — the largest market for AI applications as of today. To quantify this, we measure prefix-cache hit ratio using traces collected from Claude Code agent while running multi-turn coding workflows on SWE-bench . We observe that the cache-hit ratio consistently exceeds 95% in subsequent rounds for…"
-    },
-    {
-      "id": "66fb9845226f44b8",
-      "source_id": "modal",
-      "source_name": "Modal Blog",
-      "url": "https://modal.com/blog/how-to-price-serverless",
-      "title": "How to price serverless GPUs",
-      "summary": "To compare rates for serverless and reserved GPUs, look at your application's peak-to-average ratio.",
-      "published_at": "2026-07-06T12:00:00Z",
-      "first_seen": "2026-11-15T07:22:28Z",
-      "label": "drop",
-      "topics": [],
-      "excerpt": "Sections: How are serverless GPUs different from reservations? | How much do serverless GPUs and reserved GPUs cost? How do I know which is better? | What is missing from this cost model? | What’s next? The gap between “paying for peak” and “earning on average” is critical to understand how the economics of large-scale cloud systems differ from traditional single-tenant systems. — Marc Brooker, Surprising Scalability of Multitenancy GPUs are expensive but critical to operations for artificial intelligence. So it is no surprise that as engineering teams have embraced development of AI applications, the cost of GPUs has attracted the attention of finance departments. This has led to conflicts and misunderstandings between procurement teams, which want to control costs but don’t always have application context, and application teams, which want to build but don’t always have market context. So we built this interactive tool to help teams estimate costs for serverless and reserved GPUs. You can select a preset workload based on our experiences with customers or draw in your own traffic patterns by clicking/touching and dragging on the chart. The model defaults to current rates for a B200 GPU serverlessly on Modal and via three-year reservation on hyperscalers. You can find the rest of our rates here . We hope this helps financial and engineering teams understand one another, have productive discussions, and make informed decisions about when to buy serverless GPUs and when to make reservations. The critical workload parameter in this model is the peak-to-average ratio : how…"
     },
     {
       "id": "1192fac4fe6fda92",
@@ -13783,19 +13827,6 @@
       "label": "drop",
       "topics": [],
       "excerpt": "Sections: Key links | Outline | Setup | 1. Prerequisites | 2. Install the SDKs | 3. Set up the API keys and model instructions | 4. Add code interpreting capabilities and initialize the models | 5. Upload the dataset This AI data scientist can take any dataset — including a messy, unsanitized one — and design and train a supervised machine learning model from it. In this example, we'll take Kaggle's Titanic: Machine Learning from Disaster challenge , and ask the AI data scientist to train a decision tree which predicts based on various characteristics of the passengers which passengers will survive the sinking of the Titanic. We'll do this by using o1, OpenAI's powerful new reasoning model in conjunction with GPT-⁠4o and E2B's Code Interpreter SDK. We'll use the following components: In summary, we use o1 to generate the code, and E2B's SDK to run the code and return the results. The code processes the data in the uploaded CSV files, cleans the data, and architects and trains a machine learning model, displaying a chart of the model's performance. Full code for this guide: Find the full code in our cookbook on GitHub . Ensure you have Node.js installed on your system. Obtain your API keys from OpenAI and E2B: you can get your OpenAI API key here and your E2B API key here . Download the Titanic dataset (both train.csv and test.csv ) from Kaggle and place the files in the same directory as your TypeScript script. Create a .env file in your project directory and add your API keys as follows: Import necessary libraries and load your API keys from the .env file: Two prompts are…"
-    },
-    {
-      "id": "0058a5928dcc8091",
-      "source_id": "e2b",
-      "source_name": "E2B",
-      "url": "https://e2b.dev/resources/python-code-interpreter-with-o1-and-gpt-4o",
-      "title": "Python code interpreter with o1 and GPT-4o",
-      "summary": "A step-by-step guide for building a Python program that trains a ML model and displays the results in a graph.",
-      "published_at": "2024-09-18T00:00:00Z",
-      "first_seen": "2026-11-22T00:12:34Z",
-      "label": "drop",
-      "topics": [],
-      "excerpt": "Sections: Setup | 1. Prerequisites | 2. Install the SDKs | 3. Set up the API keys and model instructions | 4. Add code interpreting capabilities and initialize the models | 5. Upload the dataset | 6. Put everything together | 9. Run the program and see the results This AI data scientist can take any dataset — including a messy, unsanitized one — and design and train a supervised machine learning model from it. In this example, we'll take Kaggle's Titanic: Machine Learning from Disaster challenge , and ask the AI data scientist to train a decision tree which predicts based on various characteristics of the passengers which passengers will survive the sinking of the Titanic. We'll do this by using o1, OpenAI's powerful new reasoning model in conjunction with GPT-⁠4o and E2B's Code Interpreter SDK. We'll use the following components: In summary, we use o1 to generate the code, and E2B's SDK to run the code and return the results. The code processes the data in the uploaded CSV files, cleans the data, and architects and trains a machine learning model, displaying a chart of the model's performance. Full code for this guide: Find the full code in our cookbook on GitHub . Ensure you have Python 3.8+ installed on your system. You will also need Jupyter Notebook or JupyterLab to run the notebook. Obtain your API keys from OpenAI and E2B: You can get your OpenAI API key here and your E2B API key here . Download the Titanic dataset (both train.csv and test.csv ) from Kaggle and place the files in the same directory as your notebook. Create a .env file in your project directory and…"
     },
     {
       "id": "1084d0ca9fc29e40",
