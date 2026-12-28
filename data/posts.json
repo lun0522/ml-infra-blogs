@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T18:45:14Z",
-  "last_new_count": 18,
+  "generated_at": "2026-12-28T23:41:56Z",
+  "last_new_count": 22,
   "sources": [
     {
       "id": "vllm",
@@ -11,9 +11,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 0,
+      "new_count": 2,
       "total_count": 50,
-      "last_checked": "2026-12-27T18:45:14Z"
+      "last_checked": "2026-12-28T23:41:56Z"
     },
     {
       "id": "lmsys",
@@ -24,9 +24,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 0,
+      "new_count": 1,
       "total_count": 50,
-      "last_checked": "2026-12-27T18:45:14Z"
+      "last_checked": "2026-12-28T23:41:56Z"
     },
     {
       "id": "modal",
@@ -39,7 +39,7 @@
       "fetched_count": 50,
       "new_count": 9,
       "total_count": 50,
-      "last_checked": "2026-12-27T18:45:14Z"
+      "last_checked": "2026-12-28T23:41:56Z"
     },
     {
       "id": "baseten",
@@ -52,7 +52,7 @@
       "fetched_count": 12,
       "new_count": 0,
       "total_count": 32,
-      "last_checked": "2026-12-27T18:45:14Z"
+      "last_checked": "2026-12-28T23:41:56Z"
     },
     {
       "id": "fireworks",
@@ -65,7 +65,7 @@
       "fetched_count": 15,
       "new_count": 0,
       "total_count": 32,
-      "last_checked": "2026-12-27T18:45:14Z"
+      "last_checked": "2026-12-28T23:41:56Z"
     },
     {
       "id": "together",
@@ -78,7 +78,7 @@
       "fetched_count": 50,
       "new_count": 8,
       "total_count": 50,
-      "last_checked": "2026-12-27T18:45:14Z"
+      "last_checked": "2026-12-28T23:41:56Z"
     },
     {
       "id": "anyscale",
@@ -91,7 +91,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-27T18:45:14Z"
+      "last_checked": "2026-12-28T23:41:56Z"
     },
     {
       "id": "skypilot",
@@ -104,7 +104,7 @@
       "fetched_count": 12,
       "new_count": 0,
       "total_count": 13,
-      "last_checked": "2026-12-27T18:45:14Z"
+      "last_checked": "2026-12-28T23:41:56Z"
     },
     {
       "id": "crusoe",
@@ -117,7 +117,7 @@
       "fetched_count": 12,
       "new_count": 0,
       "total_count": 23,
-      "last_checked": "2026-12-27T18:45:14Z"
+      "last_checked": "2026-12-28T23:41:56Z"
     },
     {
       "id": "pytorch",
@@ -130,7 +130,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 30,
-      "last_checked": "2026-12-27T18:45:14Z"
+      "last_checked": "2026-12-28T23:41:56Z"
     },
     {
       "id": "nvidia",
@@ -143,7 +143,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-27T18:45:14Z"
+      "last_checked": "2026-12-28T23:41:56Z"
     },
     {
       "id": "modular",
@@ -154,9 +154,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 0,
+      "new_count": 1,
       "total_count": 50,
-      "last_checked": "2026-12-27T18:45:14Z"
+      "last_checked": "2026-12-28T23:41:56Z"
     },
     {
       "id": "timdettmers",
@@ -169,7 +169,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 10,
-      "last_checked": "2026-12-27T18:45:14Z"
+      "last_checked": "2026-12-28T23:41:56Z"
     },
     {
       "id": "thinkingmachines-blog",
@@ -182,7 +182,7 @@
       "fetched_count": 9,
       "new_count": 0,
       "total_count": 9,
-      "last_checked": "2026-12-27T18:45:14Z"
+      "last_checked": "2026-12-28T23:41:56Z"
     },
     {
       "id": "humansand",
@@ -195,7 +195,7 @@
       "fetched_count": 3,
       "new_count": 0,
       "total_count": 3,
-      "last_checked": "2026-12-27T18:45:14Z"
+      "last_checked": "2026-12-28T23:41:56Z"
     },
     {
       "id": "anthropic-eng",
@@ -208,7 +208,7 @@
       "fetched_count": 24,
       "new_count": 0,
       "total_count": 25,
-      "last_checked": "2026-12-27T18:45:14Z"
+      "last_checked": "2026-12-28T23:41:56Z"
     },
     {
       "id": "lilianweng",
@@ -221,7 +221,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-27T18:45:14Z"
+      "last_checked": "2026-12-28T23:41:56Z"
     },
     {
       "id": "aleksagordic",
@@ -234,7 +234,7 @@
       "fetched_count": 15,
       "new_count": 0,
       "total_count": 15,
-      "last_checked": "2026-12-27T18:45:14Z"
+      "last_checked": "2026-12-28T23:41:56Z"
     },
     {
       "id": "semianalysis",
@@ -247,7 +247,7 @@
       "fetched_count": 20,
       "new_count": 0,
       "total_count": 30,
-      "last_checked": "2026-12-27T18:45:14Z"
+      "last_checked": "2026-12-28T23:41:56Z"
     },
     {
       "id": "cloudflare",
@@ -260,7 +260,7 @@
       "fetched_count": 20,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-27T18:45:14Z"
+      "last_checked": "2026-12-28T23:41:56Z"
     },
     {
       "id": "netpreme",
@@ -273,7 +273,7 @@
       "fetched_count": 8,
       "new_count": 0,
       "total_count": 8,
-      "last_checked": "2026-12-27T18:45:14Z"
+      "last_checked": "2026-12-28T23:41:56Z"
     },
     {
       "id": "periodic",
@@ -286,7 +286,7 @@
       "fetched_count": 4,
       "new_count": 0,
       "total_count": 4,
-      "last_checked": "2026-12-27T18:45:14Z"
+      "last_checked": "2026-12-28T23:41:56Z"
     },
     {
       "id": "flashinfer",
@@ -299,7 +299,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 11,
-      "last_checked": "2026-12-27T18:45:14Z"
+      "last_checked": "2026-12-28T23:41:56Z"
     },
     {
       "id": "primeintellect",
@@ -312,7 +312,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-27T18:45:14Z"
+      "last_checked": "2026-12-28T23:41:56Z"
     },
     {
       "id": "openai-eng",
@@ -325,7 +325,7 @@
       "fetched_count": 26,
       "new_count": 0,
       "total_count": 26,
-      "last_checked": "2026-12-27T18:45:14Z"
+      "last_checked": "2026-12-28T23:41:56Z"
     },
     {
       "id": "gimlet",
@@ -338,7 +338,7 @@
       "fetched_count": 19,
       "new_count": 0,
       "total_count": 19,
-      "last_checked": "2026-12-27T18:45:14Z"
+      "last_checked": "2026-12-28T23:41:56Z"
     },
     {
       "id": "cerebras",
@@ -351,7 +351,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-27T18:45:14Z"
+      "last_checked": "2026-12-28T23:41:56Z"
     },
     {
       "id": "turbopuffer",
@@ -364,7 +364,7 @@
       "fetched_count": 18,
       "new_count": 0,
       "total_count": 18,
-      "last_checked": "2026-12-27T18:45:14Z"
+      "last_checked": "2026-12-28T23:41:56Z"
     },
     {
       "id": "friendli",
@@ -377,7 +377,7 @@
       "fetched_count": 13,
       "new_count": 0,
       "total_count": 17,
-      "last_checked": "2026-12-27T18:45:14Z"
+      "last_checked": "2026-12-28T23:41:56Z"
     },
     {
       "id": "fal",
@@ -390,7 +390,7 @@
       "fetched_count": 15,
       "new_count": 0,
       "total_count": 15,
-      "last_checked": "2026-12-27T18:45:14Z"
+      "last_checked": "2026-12-28T23:41:56Z"
     },
     {
       "id": "nebius",
@@ -403,7 +403,7 @@
       "fetched_count": 12,
       "new_count": 0,
       "total_count": 30,
-      "last_checked": "2026-12-27T18:45:14Z"
+      "last_checked": "2026-12-28T23:41:56Z"
     },
     {
       "id": "lambda",
@@ -416,7 +416,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 18,
-      "last_checked": "2026-12-27T18:45:14Z"
+      "last_checked": "2026-12-28T23:41:56Z"
     },
     {
       "id": "e2b",
@@ -429,10 +429,67 @@
       "fetched_count": 50,
       "new_count": 1,
       "total_count": 50,
-      "last_checked": "2026-12-27T18:45:14Z"
+      "last_checked": "2026-12-28T23:41:56Z"
     }
   ],
   "posts": [
+    {
+      "id": "ebfaf5e11cd14b29",
+      "source_id": "lmsys",
+      "source_name": "LMSYS / SGLang",
+      "url": "https://www.lmsys.org/blog/2026-12-29-magi-2-day0-support",
+      "title": "SGLang Diffusion and Miles Add Day-0 Support for MAGI-2",
+      "summary": "We are excited to announce Day-0 support for MAGI-2 (482B) in SGLang Diffusion and Miles-Diffusion, launching simultaneously on NVIDIA (B300, B200, H200) and AMD (MI355X, MI350X) GPUs.",
+      "published_at": "2026-12-29T00:00:00Z",
+      "first_seen": "2026-12-28T23:41:56Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: Highlights | Cost Analysis | Architecture: Why Serving MAGI-2 Is Hard | How We Solved It | Lossless BF16 foundation across NVIDIA and AMD | Protecting the 0.3% audio tokens | Audio-protected Sol-Attn sparse attention | Accelerating the Qwen3.5-27B multimodal encoder We are excited to announce Day-0 support for MAGI-2 (482B) in SGLang Diffusion and Miles-Diffusion , launching simultaneously on NVIDIA (B300, B200, H200) and AMD (MI355X, MI350X) GPUs. On the released sand-ai/MAGI-2 weights, SGLang Diffusion generates a 10-second 720p video with synchronized 44.1 kHz stereo audio in 115.5 s on 8× H200 and 122.6 s on 4× B300, and down to 68.5 s (speech-safe Balanced FP8) or 56.6 s (Fast MXFP4) on 8× MI355X. This brings self-hosted cost down to $0.031–$0.044/sec ( $1.89–$2.64/min ) — 4.8×–8.0× below Seedance 2.5/2.6 720p API pricing. Unit cost per generated video-second determines commercial viability. Below we compare Seedance 2.6 and Seedance 2.5 public API pricing against verified self-hosted MAGI-2 recipes on SGLang Diffusion (10-second 720p joint video+audio clips): Methodology: Steady-state compute cost across representative cloud GPU bands (B300 $6.00–$9.50, H200 $3.50–$4.50, MI355X $2.50–$3.50/GPU-hr) on warm 10 s 720p (250 frames, 16 steps, 44.1 kHz stereo) clips using the released sand-ai/MAGI-2 weights through decoding, excluding cold load and MP4 muxing. Seedance 2.5/2.6 720p API ranges reflect official Volcengine and BytePlus pay-as-you-go token rates without video input (Seedance 2.5 Flash 720p is $0.14–$0.15/s; Seedance 2.6 1080p is $0.47–$0.62/s). On…"
+    },
+    {
+      "id": "aa6b5f67c1da08e2",
+      "source_id": "vllm",
+      "source_name": "vLLM Blog",
+      "url": "https://vllm.ai/blog/2026-12-29-magi2-day0",
+      "title": "MAGI-2 on vLLM-Omni: Day-0 Support for OpenSource Largest MoE Diffusion Model",
+      "summary": "Serving MAGI-2 on vLLM-Omni. We measured how expert precision, sparse attention and weight prefetching affect memory use and generation time.",
+      "published_at": "2026-12-29T00:00:00Z",
+      "first_seen": "2026-12-28T23:41:56Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: Joint video and audio denoising | Expert placement and routing | All-to-all communication on eight GPUs | FlashInfer routed experts | Expert precision on B300 | Sol-Attn on RTX | Single-GPU attention latency | Video generation on eight GPUs vLLM-Omni now supports Sand.ai’s MAGI-2, a 482B-parameter diffusion transformer that generates video and stereo audio together. We ran the same ten-second café prompt on eight B300s with four different configurations of the routed experts. Switching FlashInfer’s routed experts from BF16 to NVFP4 cut peak GPU memory by 84.01 GiB . Generation time barely moved, from 113.36 to 111.58 seconds. We timed each configuration once, so we wouldn’t count on a repeatable 1.78-second speedup. Sand.ai’s café prompt, 1280×720 at 25 fps, 16 steps, seed 42. All four runs used the same encoded prompt, development weights and dense attention. The MAGI-2 prompt guide places camera movement, action and sound on a common timeline. This prompt specifies two cues. These times come from the prompt. The Cup contact and Dialogue buttons start playback just before each cue. Architecture · Routing · Precision · Sol-Attn · Offload · Latency · Quick start For the café shot, 250 frames at 720p correspond to a latent grid with 63 temporal slices of 45 × 80 positions, or 226,800 video tokens . The corresponding audio takes 431 tokens . MAGI-2 packs both streams into one sequence along with the text and any reference inputs. The 40-layer transformer updates both streams at each of 16 denoising steps. Audio and video use different noise schedules, but attention…"
+    },
+    {
+      "id": "8a618ac113722e4e",
+      "source_id": "modular",
+      "source_name": "Modular Blog",
+      "url": "https://www.modular.com/blog/mojo-language-design-the-case-for-enum-and-union",
+      "title": "Mojo Language Design: The Case for enum and union",
+      "summary": "Some types represent a choice: a value is one of a fixed set of cases, and the compiler checks that you handled each. When the cases are only names, that is an enumeration: hearts, diamonds, clubs or spades. When each case carries data of its own type, it is a sum type: a value or nothing, a result or an error, a number or a span or the end of the input.",
+      "published_at": "2026-12-28T00:00:00Z",
+      "first_seen": "2026-12-28T23:41:56Z",
+      "label": "infra",
+      "topics": [
+        "agents"
+      ],
+      "excerpt": "Sections: Contention 1: Enumerating names is not unioning over types | Contention 2: What parentheses mean is not decided case by case | Contention 3: Adding a payload is not adding a case | Contention 4: Holding nothing is not holding no thing | Contention 5: The future of enum is not the future of union | We rest our case — in either enum or union Some types represent a choice: a value is one of a fixed set of cases, and the compiler checks that you handled each. When the cases are only names, that is an enumeration: hearts, diamonds, clubs or spades. When each case carries data of its own type, it is a sum type: a value or nothing, a result or an error, a number or a span or the end of the input. Here is one of each, in Rust and in Mojo. Rust declares both with enum . Mojo uses enum for the names and union for the sum type, and writes eof() where Rust writes Eof . Why? Mojo borrows freely from earlier languages, but a design is hard to change once it is locked in. So we try things in the open, live with them, and listen before we commit. One release ago, in 1.2, both types were an __enum , a single construct. Living with it left us discontented in five ways. Each is a contention below: a claim that is false under one keyword and true under two. Together they are our case for the design we shipped in Mojo 1.3 . An enum is a fixed set of named values, and nothing more. An integer is the efficient way to encode that, so an enum copies, compares and hashes as cheaply as an integer. A union declares constructors: each case builds a value from a payload. Its cases have names…"
+    },
+    {
+      "id": "2eaec0b3ceb4eeba",
+      "source_id": "vllm",
+      "source_name": "vLLM Blog",
+      "url": "https://vllm.ai/blog/2026-12-28-vllm-ascend-hardware-plugin",
+      "title": "From Vendor Forks to Native Plugins: Inside vLLM Ascend's Plugin Architecture and Evolution",
+      "summary": "Two years after vLLM's hardware plugin RFC, here is how vLLM Ascend evolved across multi-process hooks, CustomOp and PluggableLayer dispatch, customized KV cache, ACLGraph, and cross-repo CI.",
+      "published_at": "2026-12-28T00:00:00Z",
+      "first_seen": "2026-12-28T23:41:56Z",
+      "label": "infra",
+      "topics": [
+        "inference",
+        "hardware"
+      ],
+      "excerpt": "Sections: 1. What the Plugin Model Delivers for Ascend Users | 1.1 The Standard vLLM Experience with Zero Extra Learning Curve | 1.2 Day-0 Model Support with Native NPU Performance | 1.3 Predictable Upgrades Without Lagging Vendor Forks | 2. Inside the Architecture: How vLLM Ascend Plugs In Across the Stack | 2.1 Platform & Multi-Process Runtime Layer | 2.2 Model & Operator Layer: Scoped Hooks and Governed Day-0 Patches | 2.3 Customized KV Cache: Pluggable Dtypes, Specs, and Placement Two years ago, when we co-authored vLLM's original hardware plugin RFC and launched vLLM Ascend ( vllm-ascend ), our goal was straightforward: run Ascend NPUs natively on vLLM without maintaining a lagging fork or scattering if/else device branches across vllm core. By the time we published our May 2025 progress report , vllm-ascend had proven that an out-of-tree Python package could boot cleanly by implementing Platform , Worker , ModelRunner , AttentionBackend , and Communicator . That same out-of-tree plugin model now underpins TPU, Gaudi, Spyre, and Tenstorrent backends across the… At the end of that May 2025 post, we listed four open challenges for vllm-ascend 's next phase: Running vLLM on 310P, Atlas A2, Atlas A3, and A5 taught us how much the placement of a hook matters. Well-placed operator, layer, and KV cache hooks let shared models pick up NPU fusions directly, while out-of-tree ModelRegistry hooks let recent frontier architectures ship Ascend-tailored model definitions on Day 0 without forking vllm core. Upstream vLLM owns the API server, request scheduler, core KV cache…"
+    },
     {
       "id": "004b0485ead9bebe",
       "source_id": "cloudflare",
@@ -7668,38 +7725,6 @@
       "excerpt": "Sections: Model architecture | Attention | MoE and residual stream | Agent-driven optimization | The fused graph | Attention DP + MegaMoE | DFlash2 speculative decoding | AgentX benchmark TL;DR: Reflection's Beam is a 501B-parameter MoE with 23B active parameters per token. vLLM supports it from day 0 and optimizes it on NVIDIA Blackwell: To try it, use our Docker image vllm/vllm-openai:reflection-beam : Beam is a 52-layer MoE decoder with hidden size 5120. The MoE routing follows DeepSeek-V3. The main differences are in the attention layers and in how the residual stream is normalized. Figure 1: Beam's layer stack and one sparse decoder layer. Gold marks the parts that differ from a standard pre-norm MoE. Open it full-screen . Our initial version of implementation was an unoptimized, almost pure PyTorch version of the model. We then optimized it autonomously with coding agents: they profiled the model, wrote the kernels, and benchmarked each change. On TP8, the seven changes below brought batch-1 decode from 8.95 ms to 3.30 ms per step, and an 8 × 2K prefill from 328 ms to 176 ms. Figure 2: TP8 model-forward latency on GB200 after each change, for batch-1 decode and an 8 × 2,048-token prefill at ~100K context. The two panels use different scales. Show the table for exact values, or open it full-screen . After these changes, one MoE layer runs as 13 kernels in batch-1 decode on TP8. Figure 3: Kernels in launch order for one MoE layer, from a rank-0 trace of batch-1 TP8 decode. Gold kernels were written, fused, or extended for Beam. Each kernel lists the operations it…"
     },
     {
-      "id": "1fe6c221b2499b63",
-      "source_id": "vllm",
-      "source_name": "vLLM Blog",
-      "url": "https://vllm.ai/blog/2026-10-16-kimi-k3-mi355x",
-      "title": "Scaling Kimi K3 on AMD Instinct MI355X: Matching NVIDIA HGX B300 Throughput per GPU on AgentX",
-      "summary": "Inside the Kimi K3 optimization effort: understanding the bottlenecks and the decisions that made inference faster",
-      "published_at": "2026-10-16T00:00:00Z",
-      "first_seen": "2026-11-15T07:01:16Z",
-      "label": "infra",
-      "topics": [
-        "hardware",
-        "inference"
-      ],
-      "excerpt": "Sections: AgentX: the workload and results | Inside Kimi K3: experts, attention and recurrent state | 1. Cache: keep conversation state available for reuse | DCP: share the history across GPUs | CPU offload: keep state that no longer fits in HBM | 2. MoE: remove duplicate work across GPUs | Free up GPU memory to keep more cached state | 3. Memory traffic: fuse operations and remove unnecessary copies Inside the Kimi K3 optimization effort: understanding the bottlenecks and the decisions that made inference faster On AgentX, an eight-GPU AMD Instinct MI355X system serving Kimi K3 with vLLM delivers 24.4% more total tokens per second per GPU than NVIDIA HGX B300 at 50 tokens/s/user P90 interactivity. Under the benchmark’s ownership-cost model, it delivers 87.4% more tokens per dollar . In this post, we’ll unpack the engineering behind Kimi K3 on AMD Instinct MI355X, connecting vLLM’s serving decisions to GPU kernels and the hardware underneath. We’ll explain why the optimizations worked and build the intuition to spot wasted work, identify bottlenecks and find the next optimization in your own inference stack. Published dense matrix peaks are 10.1 PFLOP/s MXFP4 for AMD Instinct MI355X and 13.5 PFLOP/s FP4 for NVIDIA B300. Both have 288 GB HBM3E and 8 TB/s peak memory bandwidth. Reaching this serving performance reflects sustained software engineering by AMD and collaborators across the vLLM community. The public AgentX benchmark replays real coding-agent session traces with synthetic tokens, retaining request lengths, timing and prefix-sharing patterns. The workload offers…"
-    },
-    {
-      "id": "14ecbf378f3dcffd",
-      "source_id": "vllm",
-      "source_name": "vLLM Blog",
-      "url": "https://vllm.ai/blog/2026-10-16-kimi-k3-megakernel",
-      "title": "Hyper Optimizing Kimi K3 in vLLM: Moving Fast and Responsibly",
-      "summary": "How agent-assisted CuTe DSL optimizations accelerate Kimi K3 decode on NVIDIA GB300, and how scoped changes, correctness tests, and reproducible benchmarks help ship them responsibly.",
-      "published_at": "2026-10-16T00:00:00Z",
-      "first_seen": "2026-11-15T07:01:16Z",
-      "label": "infra",
-      "topics": [
-        "inference",
-        "hardware"
-      ],
-      "excerpt": "Sections: Part 1: Optimizing Kimi K3 | 1. Tune shapes for the workload | 2. Overlap computation and communication | 3. Improve MoE scheduling and overlap | 4. Prefetching upcoming weights into cache | Part 2: Moving Fast and Responsibly | 1. Isolate changes | 2. Bound the scope, but preserve the user’s features Coding agents can now help with some of the hardest parts of model optimization: writing complex GPU kernels, performing cross-operator fusions, overlapping computation with communication, and tuning execution across different batch sizes and GPU configurations. For Kimi K3, we used agent-assisted development to build a unified CuTe DSL decode path on the NVIDIA GB300, covering attention, MoE, and communication across 8 or 16 GPUs. The optimizations deliver over 840 tokens/s at batch 1 on 16 NVIDIA GB300 GPUs with DSpark (synthetic AL=6), 1.5–2× higher decode throughput in several tested… Agent-optimized inference code is outpacing our review and maintenance workflow. The manual review process of understanding every line of every kernel, mapping out potential issues, and testing every supported configuration, is very time-consuming work. On the other hand, if we omit this work then we risk shipping buggy software that could fail in production. There is a clear line-of-sight on how to achieve both goals: we need to change how we organize performance work. Alongside agentic optimization, we need to design systems that allow automatic verification of reliability and performance, and we need to structure the software to enforce isolation and risk minimization by design…"
-    },
-    {
       "id": "0b51696300284111",
       "source_id": "semianalysis",
       "source_name": "SemiAnalysis",
@@ -10197,19 +10222,6 @@
         "systems"
       ],
       "excerpt": "Sections: The multi-cluster pain points | No unified view of resources | Manual failover when clusters are full | Inconsistent environments across clusters | Bad observability = low utilization | What about native Slurm multi-cluster support? | SkyPilot’s unified interface for Slurm | Getting started Slurm dominates large-scale computing - 60% of Top500 supercomputers rely on it for workload management. If you’re working in ML research or HPC, having access to multiple GPU clusters sounds like a good problem to have. More resources = more compute, which means faster experiments and shorter iteration cycles. In practice, however, managing multiple Slurm clusters is anything but enjoyable, it’s a manual, error-prone process that becomes a bottleneck as your team scales. Imagine this: your primary cluster is full, so you SSH to a different login node, remember which partition names are different there, tweak your job script, and resubmit. You rinse and repeat across three, four, or five different clusters. You start thinking “there’s gotta be a better way.” What if you could treat all your Slurm clusters as a single resource pool? What if your jobs could automatically find and run on whichever cluster has available GPUs? That’s exactly what SkyPilot enables. So what makes managing multiple Slurm clusters difficult? Each Slurm cluster is self-contained. To see what GPUs are available across your clusters, you need to: This becomes especially time consuming when you’re looking for specific GPU types (e.g. H200s vs H100 vs B300s) or need multi-node allocations. There’s no single…"
-    },
-    {
-      "id": "b1c106b3ce5af186",
-      "source_id": "lmsys",
-      "source_name": "LMSYS / SGLang",
-      "url": "https://www.lmsys.org/blog/2026-08-12-qwen3-8-day0-support",
-      "title": "SGLang and Miles Add Day-0 Support for Qwen3.8",
-      "summary": "We are excited to announce Day-0 support for Qwen3.8-2.4T-A95B in SGLang and Miles. It is Qwen's largest open-source model, with 2.4T total parameters and 95B active per token, and its hybrid attention architecture puts pressure on most of the assumptions a serving stack makes about state.",
-      "published_at": "2026-08-12T00:00:00Z",
-      "first_seen": "2026-11-15T07:22:28Z",
-      "label": "drop",
-      "topics": [],
-      "excerpt": "Sections: Model Architecture | Architecture Highlights | Feature Support | ReplaySSM for the GDN State | Prefill-Decode Disaggregation | Radix Cache and HiCache | Chunked Pipeline-Parallel Prefill | Pipeline-Parallel Prefill with MTP We are excited to announce Day-0 support for Qwen3.8-2.4T-A95B in SGLang and Miles. It is Qwen’s largest open-source model, with 2.4T total parameters and 95B active per token, and its hybrid attention architecture puts pressure on most of the assumptions a serving stack makes about state. In collaboration with the Qwen, Alibaba Bailian, NVIDIA, and AMD teams, SGLang covers the model in full on launch day. This post covers what it took. Launch commands and per-workload configuration guidance live in the Qwen3.8 cookbook . Qwen3.8-2.4T-A95B continues the hybrid attention design of the Qwen3.5/3.6 series. This generation scales to 2.4T total parameters, with 95B activated per token across 92 layers. Hybrid Attention. It combines 69 linear-attention (GDN) layers and 23 full-attention (GQA) layers in a 3:1 interleaved pattern. This design strikes a balance between linear computational complexity and long-context modeling performance. GDN (Gated Delta Network). The linear-attention layers combine a State Space Model (SSM) with causal convolution (CausalConv1d). A fixed-size recurrent state replaces the growing KV cache, so each GDN layer uses O(1) memory while its computation scales as O(N) . Sparse Mixture-of-Experts (MoE). Each MoE layer provides 512 routed experts plus a single shared expert, with top-k=10 routing. Each Qwen3.8 request maintains…"
     },
     {
       "id": "5a70573ea4d6aac7",
@@ -12731,22 +12743,6 @@
         "agents"
       ],
       "excerpt": "Sections: Why we needed a custom tool | How it works | Context is everything | Layer #1: Table Usage | Layer #2: Human Annotations | Layer #3: Codex Enrichment | Layer #4: Institutional Knowledge | Layer #5: Memory Data powers how systems learn, products evolve, and how companies make choices. But getting answers quickly, correctly, and with the right context is often harder than it should be. To make this easier as OpenAI scales, we built our own bespoke in-house AI data agent that explores and reasons over our own platform . Our agent is a custom internal-only tool (not an external offering), built specifically around OpenAI’s data, permissions, and workflows. We’re showing how we built and use it to help surface examples of the real, impactful ways AI can support day-to-day work across our teams. The OpenAI tools we used to build and run it ( Codex , our GPT‑5 flagship model , the Evals API ⁠ (opens in a new window) , and the Embeddings API ⁠ (opens in a new window) ) are the same tools we make available to developers everywhere. Our data agent lets employees go from question to insight in minutes, not days. This lowers the bar to pulling data and nuanced analysis across all functions, not just by our data team. Today, teams across Engineering, Data Science, Go-To-Market, Finance, and Research at OpenAI lean on the agent to answer high-impact data questions. For example, it can help answer how to evaluate launches and understand business health, all through the intuitive format of natural language. The agent combines Codex-powered table-level knowledge with product and…"
-    },
-    {
-      "id": "4c91c17b7ca6edf9",
-      "source_id": "modular",
-      "source_name": "Modular Blog",
-      "url": "https://www.modular.com/blog/modular-26-1-a-big-step-towards-more-programmable-and-portable-ai-infrastructure",
-      "title": "Modular 26.1: A Big Step Towards More Programmable and Portable AI Infrastructure",
-      "summary": "Today we’re releasing Modular 26.1, a major step toward making high-performance AI computing easier to build, debug, and deploy across heterogeneous hardware. This release is focused squarely on developer velocity and programmability—helping advanced AI teams reduce time to market for their most important innovations.",
-      "published_at": "2026-01-29T00:00:00Z",
-      "first_seen": "2026-11-15T07:22:28Z",
-      "label": "infra",
-      "topics": [
-        "inference",
-        "hardware"
-      ],
-      "excerpt": "Sections: 26.1 release highlights include: | A More Natural Python Modeling Experience | A Hands-On Guide to Building an LLM with MAX | Expanded Apple Silicon GPU Support | A Growing Community of MAX Models Today we’re releasing Modular 26.1, a major step toward making high-performance AI computing easier to build, debug, and deploy across heterogeneous hardware. This release is focused squarely on developer velocity and programmability—helping advanced AI teams reduce time to market for their most important innovations. Modular 26.1 centers on a new MAX Python API that simplifies building and deploying high-performance GenAI models across heterogeneous hardware. This release also improves the strength and ergonomics of our APIs within Mojo and includes new DevEx improvements to error reporting, language features to catch more bugs at compile time, and expanded Apple silicon GPU support. We generally describe MAX as an AI modeling and serving framework that delivers state-of-the-art performance and cost efficiency for production inference. But one of MAX’s most distinctive strengths is its programmability and extensibility, and Modular 26.1 brings that into sharper focus. The MAX Python API makes it easy to port custom GenAI models — often trained in PyTorch — into a high-performance format that runs across diverse hardware. With 26.1, the eager execution APIs graduate out of experimental, offering a PyTorch-like modeling interface backed by more robust documentation and a growing developer community. The result is that MAX is no longer just a faster way to serve models —…"
     },
     {
       "id": "5218ed54403c352c",
