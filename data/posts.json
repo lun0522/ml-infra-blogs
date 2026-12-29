@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T23:41:56Z",
+  "generated_at": "2026-12-29T21:06:18Z",
   "last_new_count": 22,
   "sources": [
     {
@@ -11,9 +11,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 2,
+      "new_count": 3,
       "total_count": 50,
-      "last_checked": "2026-12-28T23:41:56Z"
+      "last_checked": "2026-12-29T21:06:18Z"
     },
     {
       "id": "lmsys",
@@ -24,9 +24,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 1,
+      "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-28T23:41:56Z"
+      "last_checked": "2026-12-29T21:06:18Z"
     },
     {
       "id": "modal",
@@ -39,7 +39,7 @@
       "fetched_count": 50,
       "new_count": 9,
       "total_count": 50,
-      "last_checked": "2026-12-28T23:41:56Z"
+      "last_checked": "2026-12-29T21:06:18Z"
     },
     {
       "id": "baseten",
@@ -52,7 +52,7 @@
       "fetched_count": 12,
       "new_count": 0,
       "total_count": 32,
-      "last_checked": "2026-12-28T23:41:56Z"
+      "last_checked": "2026-12-29T21:06:18Z"
     },
     {
       "id": "fireworks",
@@ -65,7 +65,7 @@
       "fetched_count": 15,
       "new_count": 0,
       "total_count": 32,
-      "last_checked": "2026-12-28T23:41:56Z"
+      "last_checked": "2026-12-29T21:06:18Z"
     },
     {
       "id": "together",
@@ -78,7 +78,7 @@
       "fetched_count": 50,
       "new_count": 8,
       "total_count": 50,
-      "last_checked": "2026-12-28T23:41:56Z"
+      "last_checked": "2026-12-29T21:06:18Z"
     },
     {
       "id": "anyscale",
@@ -91,7 +91,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-28T23:41:56Z"
+      "last_checked": "2026-12-29T21:06:18Z"
     },
     {
       "id": "skypilot",
@@ -104,7 +104,7 @@
       "fetched_count": 12,
       "new_count": 0,
       "total_count": 13,
-      "last_checked": "2026-12-28T23:41:56Z"
+      "last_checked": "2026-12-29T21:06:18Z"
     },
     {
       "id": "crusoe",
@@ -117,7 +117,7 @@
       "fetched_count": 12,
       "new_count": 0,
       "total_count": 23,
-      "last_checked": "2026-12-28T23:41:56Z"
+      "last_checked": "2026-12-29T21:06:18Z"
     },
     {
       "id": "pytorch",
@@ -128,9 +128,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 10,
-      "new_count": 0,
-      "total_count": 30,
-      "last_checked": "2026-12-28T23:41:56Z"
+      "new_count": 1,
+      "total_count": 31,
+      "last_checked": "2026-12-29T21:06:18Z"
     },
     {
       "id": "nvidia",
@@ -143,7 +143,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-28T23:41:56Z"
+      "last_checked": "2026-12-29T21:06:18Z"
     },
     {
       "id": "modular",
@@ -154,9 +154,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 1,
+      "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-28T23:41:56Z"
+      "last_checked": "2026-12-29T21:06:18Z"
     },
     {
       "id": "timdettmers",
@@ -169,7 +169,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 10,
-      "last_checked": "2026-12-28T23:41:56Z"
+      "last_checked": "2026-12-29T21:06:18Z"
     },
     {
       "id": "thinkingmachines-blog",
@@ -182,7 +182,7 @@
       "fetched_count": 9,
       "new_count": 0,
       "total_count": 9,
-      "last_checked": "2026-12-28T23:41:56Z"
+      "last_checked": "2026-12-29T21:06:18Z"
     },
     {
       "id": "humansand",
@@ -195,7 +195,7 @@
       "fetched_count": 3,
       "new_count": 0,
       "total_count": 3,
-      "last_checked": "2026-12-28T23:41:56Z"
+      "last_checked": "2026-12-29T21:06:18Z"
     },
     {
       "id": "anthropic-eng",
@@ -208,7 +208,7 @@
       "fetched_count": 24,
       "new_count": 0,
       "total_count": 25,
-      "last_checked": "2026-12-28T23:41:56Z"
+      "last_checked": "2026-12-29T21:06:18Z"
     },
     {
       "id": "lilianweng",
@@ -221,7 +221,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-28T23:41:56Z"
+      "last_checked": "2026-12-29T21:06:18Z"
     },
     {
       "id": "aleksagordic",
@@ -234,7 +234,7 @@
       "fetched_count": 15,
       "new_count": 0,
       "total_count": 15,
-      "last_checked": "2026-12-28T23:41:56Z"
+      "last_checked": "2026-12-29T21:06:18Z"
     },
     {
       "id": "semianalysis",
@@ -247,7 +247,7 @@
       "fetched_count": 20,
       "new_count": 0,
       "total_count": 30,
-      "last_checked": "2026-12-28T23:41:56Z"
+      "last_checked": "2026-12-29T21:06:18Z"
     },
     {
       "id": "cloudflare",
@@ -260,7 +260,7 @@
       "fetched_count": 20,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-28T23:41:56Z"
+      "last_checked": "2026-12-29T21:06:18Z"
     },
     {
       "id": "netpreme",
@@ -273,7 +273,7 @@
       "fetched_count": 8,
       "new_count": 0,
       "total_count": 8,
-      "last_checked": "2026-12-28T23:41:56Z"
+      "last_checked": "2026-12-29T21:06:18Z"
     },
     {
       "id": "periodic",
@@ -286,7 +286,7 @@
       "fetched_count": 4,
       "new_count": 0,
       "total_count": 4,
-      "last_checked": "2026-12-28T23:41:56Z"
+      "last_checked": "2026-12-29T21:06:18Z"
     },
     {
       "id": "flashinfer",
@@ -299,7 +299,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 11,
-      "last_checked": "2026-12-28T23:41:56Z"
+      "last_checked": "2026-12-29T21:06:18Z"
     },
     {
       "id": "primeintellect",
@@ -312,7 +312,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-28T23:41:56Z"
+      "last_checked": "2026-12-29T21:06:18Z"
     },
     {
       "id": "openai-eng",
@@ -325,7 +325,7 @@
       "fetched_count": 26,
       "new_count": 0,
       "total_count": 26,
-      "last_checked": "2026-12-28T23:41:56Z"
+      "last_checked": "2026-12-29T21:06:18Z"
     },
     {
       "id": "gimlet",
@@ -338,7 +338,7 @@
       "fetched_count": 19,
       "new_count": 0,
       "total_count": 19,
-      "last_checked": "2026-12-28T23:41:56Z"
+      "last_checked": "2026-12-29T21:06:18Z"
     },
     {
       "id": "cerebras",
@@ -351,7 +351,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-28T23:41:56Z"
+      "last_checked": "2026-12-29T21:06:18Z"
     },
     {
       "id": "turbopuffer",
@@ -364,7 +364,7 @@
       "fetched_count": 18,
       "new_count": 0,
       "total_count": 18,
-      "last_checked": "2026-12-28T23:41:56Z"
+      "last_checked": "2026-12-29T21:06:18Z"
     },
     {
       "id": "friendli",
@@ -377,7 +377,7 @@
       "fetched_count": 13,
       "new_count": 0,
       "total_count": 17,
-      "last_checked": "2026-12-28T23:41:56Z"
+      "last_checked": "2026-12-29T21:06:18Z"
     },
     {
       "id": "fal",
@@ -390,7 +390,7 @@
       "fetched_count": 15,
       "new_count": 0,
       "total_count": 15,
-      "last_checked": "2026-12-28T23:41:56Z"
+      "last_checked": "2026-12-29T21:06:18Z"
     },
     {
       "id": "nebius",
@@ -403,7 +403,7 @@
       "fetched_count": 12,
       "new_count": 0,
       "total_count": 30,
-      "last_checked": "2026-12-28T23:41:56Z"
+      "last_checked": "2026-12-29T21:06:18Z"
     },
     {
       "id": "lambda",
@@ -416,7 +416,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 18,
-      "last_checked": "2026-12-28T23:41:56Z"
+      "last_checked": "2026-12-29T21:06:18Z"
     },
     {
       "id": "e2b",
@@ -429,10 +429,57 @@
       "fetched_count": 50,
       "new_count": 1,
       "total_count": 50,
-      "last_checked": "2026-12-28T23:41:56Z"
+      "last_checked": "2026-12-29T21:06:18Z"
     }
   ],
   "posts": [
+    {
+      "id": "8226824eac57f0ec",
+      "source_id": "pytorch",
+      "source_name": "PyTorch Blog",
+      "url": "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/",
+      "title": "From Atomic Contention to 100x Speedups: Redesigning PyTorch’s index_select Backward on AMD GPUs",
+      "summary": "TL;DR To eliminate severe atomic-addition contention on duplicate-heavy recommendation model batches, Meta and AMD contributors redesigned PyTorch’s index_select backward path on AMD GPUs (AMD Instinct™ MI300X and MI350X) by replacing... The post From Atomic Contention to 100x Speedups: Redesigning PyTorch’s index_select Backward on AMD GPUs appeared first on PyTorch .",
+      "published_at": "2026-12-29T17:55:00Z",
+      "first_seen": "2026-12-29T21:06:18Z",
+      "label": "infra",
+      "topics": [
+        "inference",
+        "systems"
+      ],
+      "excerpt": "Sections: TL;DR | index_select math | The optimizations | 1. Replacing atomics with sorted reduction | 2. Improving the compact reduction kernel | 3. Reducing sorting and conversion overhead | 4. Increasing parallelism for hot rows | Performance benchmarks To eliminate severe atomic-addition contention on duplicate-heavy recommendation model batches, Meta and AMD contributors redesigned PyTorch’s index_select backward path on AMD GPUs (AMD Instinct MI300X and MI350X) by replacing direct atomic scatter-adds with a sorted, chunked reduction strategy wired underneath index_add_. The new path achieves up to 119x speedups and geometric-mean speedups of 5.6x–6.7x across eligible calls. Recommendation models often process batches containing repeated user or item IDs. Deduplicating these IDs lets the model perform embedding lookups and other per-ID computations once per unique ID, avoiding redundant work. index_select then maps the results back to their original batch positions, as illustrated in Figure 1. Figure 1. Deduplication avoids repeated per-ID computation. index_select uses the inverse mapping to expand back to their original batch positions. During training, index_select backward pass is a scatter-add into the unique rows. Every position that points to the same unique row adds into it, using atomic additions. When many IDs map to the same row, those atomic updates contend for the same memory locations, making duplicate-heavy batches particularly costly (See Figure 2). Figure 2. Stock index_select’s forward (top) and backward (bottom) math. Atomics have notoriously been a…"
+    },
+    {
+      "id": "b1817f9acbe1217e",
+      "source_id": "vllm",
+      "source_name": "vLLM Blog",
+      "url": "https://vllm.ai/blog/2026-12-29-vime-v0-4-0",
+      "title": "vime v0.4.0 — High-Performance, Reliable RL Training Across Hardware Platforms",
+      "summary": "Following our initial announcement , vime v0.4.0 brings tighter integration with vLLM and faster, more reliable RL training.",
+      "published_at": "2026-12-29T00:00:00Z",
+      "first_seen": "2026-12-29T21:06:18Z",
+      "label": "infra",
+      "topics": [
+        "training",
+        "systems"
+      ],
+      "excerpt": "Sections: Introduction | Highlights | 1. Accelerating the RL Training Loop | Distributed Fully Async Rollout | vLLM-Native Weight Updates | 2. Faster Rollouts with Online Speculative Decoding | 3. Making RL Training More Reliable | Train-Rollout Consistency Following our initial announcement , vime v0.4.0 brings tighter integration with vLLM and faster, more reliable RL training. This release extends fully asynchronous rollout to multiple nodes. Online speculative decoding speeds up generation, and sparse delta weight synchronization reduces the volume of data transferred after policy updates. It also introduces new tools for train-rollout consistency and improves fault tolerance and recovery. With native Ascend NPU support and continued improvements to AMD ROCm, vime brings a unified RL training workflow to more hardware platforms. In fully asynchronous RL training, vime dynamically batches completed sample groups so training and rollout can run in parallel. As the inference cluster grows, a single worker can become a bottleneck when scheduling requests and processing results. Distributed Fully Async Rollout spreads request scheduling, scoring, and sample filtering across Ray nodes. Workers pull tasks on demand, and a global scheduler builds training batches from sample groups collected across nodes. Faster nodes can take on more rollout tasks, allowing scheduling capacity to scale with the cluster. When training and rollout overlap, a long response can span multiple weight updates. By default, each sync aborts in-flight requests and clears the KV cache, so longer…"
+    },
+    {
+      "id": "a4143433b9b10b55",
+      "source_id": "vllm",
+      "source_name": "vLLM Blog",
+      "url": "https://vllm.ai/blog/2026-12-29-minicpm-o-5-5",
+      "title": "Full-Duplex Tool Calling with MiniCPM-o 5.5 on vLLM-Omni",
+      "summary": "Follow a tool call across three input units in MiniCPM-o 5.5, from partial arguments to client execution and a spoken reply in one vLLM-Omni Realtime session.",
+      "published_at": "2026-12-29T00:00:00Z",
+      "first_seen": "2026-12-29T21:06:18Z",
+      "label": "infra",
+      "topics": [
+        "inference"
+      ],
+      "excerpt": "Sections: How MiniCPM-o 5.5 separates speech from tool calls | From the microphone to the Thinker | How 76 embeddings occupy 84 positions | One request across three input units | How Unit C produces speech and a new tool call | Streaming speech at 24 kHz | Matching a tool call to its result | What if the result arrives after Unit C starts? MiniCPM-o 5.5 can call a tool while it listens. If a client waits for the first audio chunk before checking for tool calls, it can miss a request entirely. In a vLLM-Omni Realtime session , MiniCPM-o 5.5 makes two decisions for each second of input when tools are enabled. Should it speak? Should it call a tool? The model can do either, both or neither. One tool call can span several input units, and the model can keep listening as the application executes it. MiniCPM-o 4.5 introduced Omni-Flow , which interleaves input and output in time. A causal language model reads a short window of audio and video, generates part of a reply, then reads the next window. This lets new input change a reply in progress. In 5.5, OmniAgent-Flow divides each unit’s output into two parts called slots . The model’s language backbone, the Thinker , first fills the spoken slot with text to synthesize or a Listen decision. It then uses a non-spoken slot for reasoning and tool calls. Only the spoken text and its hidden states go to the speech synthesizer. With 16× vision downsampling, one unsliced 1280 × 720 frame and one second of audio contribute 66 visual and 10 audio embeddings. Open a WebSocket to /v1/realtime . In the initial session.update , request text…"
+    },
     {
       "id": "ebfaf5e11cd14b29",
       "source_id": "lmsys",
@@ -458,6 +505,23 @@
       "label": "drop",
       "topics": [],
       "excerpt": "Sections: Joint video and audio denoising | Expert placement and routing | All-to-all communication on eight GPUs | FlashInfer routed experts | Expert precision on B300 | Sol-Attn on RTX | Single-GPU attention latency | Video generation on eight GPUs vLLM-Omni now supports Sand.ai’s MAGI-2, a 482B-parameter diffusion transformer that generates video and stereo audio together. We ran the same ten-second café prompt on eight B300s with four different configurations of the routed experts. Switching FlashInfer’s routed experts from BF16 to NVFP4 cut peak GPU memory by 84.01 GiB . Generation time barely moved, from 113.36 to 111.58 seconds. We timed each configuration once, so we wouldn’t count on a repeatable 1.78-second speedup. Sand.ai’s café prompt, 1280×720 at 25 fps, 16 steps, seed 42. All four runs used the same encoded prompt, development weights and dense attention. The MAGI-2 prompt guide places camera movement, action and sound on a common timeline. This prompt specifies two cues. These times come from the prompt. The Cup contact and Dialogue buttons start playback just before each cue. Architecture · Routing · Precision · Sol-Attn · Offload · Latency · Quick start For the café shot, 250 frames at 720p correspond to a latent grid with 63 temporal slices of 45 × 80 positions, or 226,800 video tokens . The corresponding audio takes 431 tokens . MAGI-2 packs both streams into one sequence along with the text and any reference inputs. The 40-layer transformer updates both streams at each of 16 denoising steps. Audio and video use different noise schedules, but attention…"
+    },
+    {
+      "id": "148a50ec16e56703",
+      "source_id": "vllm",
+      "source_name": "vLLM Blog",
+      "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
+      "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
+      "summary": "How vLLM-Router optimizes throughput and latency for multi-turn agent inference by balancing cluster load and reusing cached work across turns. AgentX results on NVIDIA H20-3e and Ascend 910C.",
+      "published_at": "2026-12-28T00:00:00Z",
+      "first_seen": "2026-12-29T21:06:18Z",
+      "label": "infra",
+      "topics": [
+        "inference",
+        "agents",
+        "systems"
+      ],
+      "excerpt": "Sections: 1. Scheduling challenges for multi-turn agents | 1. Repeated tokenization of long prefixes | 2. Tool calls and competition between sessions | 3. Prefix reuse versus replica load | 4. Switching replicas can interrupt KV reuse | 2. How vLLM-Router schedules multi-turn agents across a cluster | 1. Worker integration and request preparation | 2. Agent-Aware admission control Optimizing throughput and latency for multi-turn agent inference by balancing cluster load and reusing cached prefixes across turns. With a 95% prefix cache hit rate, why would a request still spend nearly 20 seconds in a queue? We replayed AgentX Full on 16 NVIDIA H20-3e GPUs with 128 concurrent sessions and colocated prefill and decode. The prefix cache hit rate was about 95% with both vLLM-Router 0.1.15 and our experimental build. With 0.1.15, requests spent an average of 19.58 seconds in the engine queue. With the experimental build, we estimate 14.14 seconds of queueing across the gateway and engine combined . Clients received the first token 5.58 seconds sooner on average (15.65 vs. 21.23 seconds). Mean end-to-end latency fell 1.71% (70.68 to 69.47 seconds), while output throughput was effectively unchanged (+0.14%). A coding session in AgentX typically spans many model calls. After the first turn, the agent uses the model's output to look up code or run tests, appends the tool results to the context, and calls the model again. Consecutive turns share much of their input, so later requests usually return to the same replica to reuse its key-value (KV) cache. That first placement shapes the…"
     },
     {
       "id": "8a618ac113722e4e",
@@ -7399,22 +7463,6 @@
       "excerpt": "Sections: Native PyTorch on Google TPUs | TorchTrainer on TPUs | vLLM-TorchTPU with Ray Serve | Extending the PARK stack to TPUs Earlier this year at Ray Summit 2026, we covered how the PARK stack (PyTorch, AI models, Ray, and Kubernetes) is emerging as an industry standard for production AI. Ray has long been the ubiquitous distributed runtime for PyTorch workloads on GPUs. Today Anyscale and Google Cloud are announcing native Ray support for PyTorch on Google TPUs, the foundational supercomputing infrastructure powering Gemini and large-scale AI workloads on Google Cloud. Building on Google's TorchTPU project and KubeRay on Google Kubernetes Engine (GKE), this integration brings a native, single-device-per-worker PyTorch experience to Cloud TPUs. Platform and ML teams running on GKE can now schedule, scale, and operate distributed PyTorch training, vLLM inference, and reinforcement learning (RL) workloads across GPUs and TPUs on a single Kubernetes control plane. Historically, running TPU workloads on Ray required adapting to a Single-Program, Multiple Data (SPMD) execution model designed primarily for JAX, where a single Ray worker process per host VM managed all of the machine's attached TPU chips. TorchTPU , introduced last year as Google's native PyTorch backend for Tensor Processing Units,brings an eager-first, native TPU integration and a torch.distributed extension for running distributed workloads on TPUs. Following TorchTPU, we’ve evolved Ray to run one worker per TPU chip, matching the single-device-per-worker model that PyTorch developers are used to on GPUs…"
     },
     {
-      "id": "3cf52a51721bf932",
-      "source_id": "vllm",
-      "source_name": "vLLM Blog",
-      "url": "https://vllm.ai/blog/2026-10-20-vllm-torchtpu",
-      "title": "Introducing vLLM TorchTPU",
-      "summary": "vllm-torchtpu is a new vLLM backend for Google Cloud TPUs built on TorchTPU, with Pallas kernels, multi-host parallelism, KV cache offloading, and disaggregated serving.",
-      "published_at": "2026-10-20T00:00:00Z",
-      "first_seen": "2026-11-15T07:01:16Z",
-      "label": "infra",
-      "topics": [
-        "hardware",
-        "inference"
-      ],
-      "excerpt": "Sections: How It Works | Kernels | Scaling Out | Models, Features, and What's Next | TPU Capacity for Contributors | Try It Out Today we're releasing vLLM TorchTPU ( vllm-torchtpu ), a new backend for running vLLM on Google Cloud TPUs. It's built on Google's TorchTPU stack and runs the model definitions that already live in vLLM, so most models that work in vLLM today can be served on TPU without changes to the model code. This work comes out of the engineering partnership between Inferact and Google we announced last month. Our goals for the project are to: vllm-torchtpu is an out-of-tree vLLM platform plugin. Once installed, vLLM picks it up automatically through the vllm.platform_plugins entry point. Models run through vLLM's standard model runner and are compiled with torch.compile(backend=\"tpu\") , which lowers to XLA. Each TPU device gets its own worker process, the same way vLLM runs on GPUs, and communication between devices goes through torch.distributed . This means the scheduler, workers, KV cache manager, and API server are all unmodified upstream vLLM. The TPU-specific work sits underneath them, mostly in a set of JAX/Pallas kernels that are registered as custom ops and called from inside the compiled graph. This requires Python 3.12 on a Cloud TPU VM, and installs a matching vLLM, torch , torch_tpu , and libtpu alongside the plugin. The installation guide also covers uv , source builds, and Docker . The first startup compiles TPU graphs for the configured shapes, which can take a few minutes. Set VLLM_XLA_CACHE_PATH to reuse compiled artifacts across restarts…"
-    },
-    {
       "id": "7512e45faa9ef37d",
       "source_id": "modal",
       "source_name": "Modal Blog",
@@ -7582,22 +7630,6 @@
       "excerpt": "Sections: Cost, ease of use, and performance are one decision, not three | Track cost per unit of work, not cost per hour | Why reliability drives cost more than people expect | How to evaluate an AI cloud partner | What actually improves performance | Bottom line | Frequently asked questions | How much does AI infrastructure cost? The quoted hourly rate is only part of what AI infrastructure costs. A three-provider study put the three-year gap at 36% against the hyperscaler, split between compute and the team needed to run it, plus four questions to ask before signing. For many teams, AI infrastructure has become a significant line item that deserves the same scrutiny we apply to any other major spend decision. The instinct is to focus on the headline number, the rate a vendor quotes per hour of compute, but that figure is only part of the story. The true cost comes down to three things moving together: the price you're quoted, how much staff time it takes to get the system running and keep it running, and how much useful work you actually get out of it. An independent study sponsored by Crusoe Cloud \"The True Engineering Cost of Open Model Training: A TCO and ROI Analysis of GPU Infrastructure\" conducted by Surf Report tested this across three providers, and the results make the case plainly: the provider with the lowest quoted price was not the one that delivered the lowest total cost. This is the logic behind AI tokenomics: the practice of tracking cost and efficiency at the token level rather than the invoice line. Four metrics provide a more comprehensive look at the…"
     },
     {
-      "id": "962795d4a6797d60",
-      "source_id": "vllm",
-      "source_name": "vLLM Blog",
-      "url": "https://vllm.ai/blog/2026-10-19-elastic-ep-near-zero-downtime",
-      "title": "Achieving near-zero-downtime scaling in Elastic Expert Parallelism",
-      "summary": "How asynchronous preparation and NIXL EP enabled near-zero-downtime Elastic EP scaling in vLLM.",
-      "published_at": "2026-10-19T00:00:00Z",
-      "first_seen": "2026-11-15T07:01:16Z",
-      "label": "infra",
-      "topics": [
-        "inference",
-        "hardware"
-      ],
-      "excerpt": "Sections: Overlapping topology preparation with serving | Expand EP communication in place | Preserve CUDA graphs on existing workers | Prepare joining workers independently | Performance on DeepSeek V4 Pro | Scale-up and scale-down timings | Maintaining the SLO while adding GPUs | Try Elastic EP Traditionally, changing the number of GPUs in a vLLM service required adding or removing entire model replicas or restarting the engine with a different GPU count. As models grow larger, each replica needs more GPUs, so scaling by replica adds or removes GPUs in increasingly large increments. Restarting vLLM to scale DeepSeek V4 Pro from 16 to 20 GB200 GPUs stopped serving for 197 seconds (see the performance section for details), leaving those expensive GPUs allocated without generating tokens. In our first Elastic EP post , we showed how vLLM could add or remove GPUs from a running DEP deployment (data-parallel attention with expert-parallel MoE) without restarting it. While we avoided a restart, serving still stopped throughout reconfiguration as we initialized new workers, prepared the expanded communication groups, loaded model weights, and repeated kernel warmup and CUDA graph capture. In our DeepSeek V4 Pro benchmark, this pause lasted 100 seconds when scaling from 16 to 20 GPUs and 56 seconds when scaling back to 16 GPUs (full details in the performance section ). In this post, we describe how asynchronous preparation and NIXL EP enabled Elastic EP reconfiguration with near-zero downtime. In the same benchmark, we reduced downtime to 0.82 seconds when scaling from 16 to 20…"
-    },
-    {
       "id": "e60f4b374473a9fa",
       "source_id": "modal",
       "source_name": "Modal Blog",
@@ -7707,22 +7739,6 @@
         "training"
       ],
       "excerpt": "Sections: The problem | The setup: a frozen pi0.5 and a twin of its own rig | The architecture: one policy service, three twins, one notebook | Results: the policy reads the jaw tips | From finding to fold: what changed in the twin | The payoff: a multi-day study as one Ray program | What this means for your own policy | Run it on Anyscale Closed-loop evaluation of a robot foundation model on Ray is a solved pattern. It incorporates one policy service, simulators as Ray tasks, and a hundred rollouts from one script. We wrote it up in Scale Robot Policy Evaluation with Ray . This post is about what you can learn once evaluation is that cheap. We take a frozen real-data vision-language-action (VLA) policy, LeRobot's pi0.5 laundry-folding checkpoint, and run it inside a physics twin of the robot it was trained on. Then we use the twin as an instrument. We perform fast, controlled experiments that change one thing between runs and measure how the frozen policy's decisions change. That answers two questions at once. What does the fine-tuned policy actually attend to? And what does a simulator, or a data-collection or synthetic-data pipeline, have to get right for the policy to keep working? The mechanics are simple here for demonstration, but effective. We take an observation the policy saw in the twin, replace one of its three images with a real frame from the same phase of the task, keep everything else identical, and count what the policy plans. That located the policy's lift-or-release decision in a few hundred pixels at the jaw tips of its wrist cameras. It told us what…"
-    },
-    {
-      "id": "4d37523c2051ffdd",
-      "source_id": "vllm",
-      "source_name": "vLLM Blog",
-      "url": "https://vllm.ai/blog/2026-10-16-reflection-beam",
-      "title": "Serving Reflection Beam on vLLM from Day 0",
-      "summary": "vLLM supports Reflection's Beam-1.0 (501B total, 23B active) from day 0, with agent-driven optimization that cut decode latency 2.71× and DFlash2 speculative decoding with adaptive verification.",
-      "published_at": "2026-10-16T00:00:00Z",
-      "first_seen": "2026-11-15T07:01:16Z",
-      "label": "infra",
-      "topics": [
-        "inference",
-        "hardware"
-      ],
-      "excerpt": "Sections: Model architecture | Attention | MoE and residual stream | Agent-driven optimization | The fused graph | Attention DP + MegaMoE | DFlash2 speculative decoding | AgentX benchmark TL;DR: Reflection's Beam is a 501B-parameter MoE with 23B active parameters per token. vLLM supports it from day 0 and optimizes it on NVIDIA Blackwell: To try it, use our Docker image vllm/vllm-openai:reflection-beam : Beam is a 52-layer MoE decoder with hidden size 5120. The MoE routing follows DeepSeek-V3. The main differences are in the attention layers and in how the residual stream is normalized. Figure 1: Beam's layer stack and one sparse decoder layer. Gold marks the parts that differ from a standard pre-norm MoE. Open it full-screen . Our initial version of implementation was an unoptimized, almost pure PyTorch version of the model. We then optimized it autonomously with coding agents: they profiled the model, wrote the kernels, and benchmarked each change. On TP8, the seven changes below brought batch-1 decode from 8.95 ms to 3.30 ms per step, and an 8 × 2K prefill from 328 ms to 176 ms. Figure 2: TP8 model-forward latency on GB200 after each change, for batch-1 decode and an 8 × 2,048-token prefill at ~100K context. The two panels use different scales. Show the table for exact values, or open it full-screen . After these changes, one MoE layer runs as 13 kernels in batch-1 decode on TP8. Figure 3: Kernels in launch order for one MoE layer, from a rank-0 trace of batch-1 TP8 decode. Gold kernels were written, fused, or extended for Beam. Each kernel lists the operations it…"
     },
     {
       "id": "0b51696300284111",
