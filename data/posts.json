@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T21:06:18Z",
-  "last_new_count": 22,
+  "generated_at": "2026-12-30T20:36:56Z",
+  "last_new_count": 24,
   "sources": [
     {
       "id": "vllm",
@@ -11,9 +11,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 3,
+      "new_count": 1,
       "total_count": 50,
-      "last_checked": "2026-12-29T21:06:18Z"
+      "last_checked": "2026-12-30T20:36:56Z"
     },
     {
       "id": "lmsys",
@@ -26,7 +26,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-29T21:06:18Z"
+      "last_checked": "2026-12-30T20:36:56Z"
     },
     {
       "id": "modal",
@@ -39,7 +39,7 @@
       "fetched_count": 50,
       "new_count": 9,
       "total_count": 50,
-      "last_checked": "2026-12-29T21:06:18Z"
+      "last_checked": "2026-12-30T20:36:56Z"
     },
     {
       "id": "baseten",
@@ -50,9 +50,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 12,
-      "new_count": 0,
-      "total_count": 32,
-      "last_checked": "2026-12-29T21:06:18Z"
+      "new_count": 1,
+      "total_count": 33,
+      "last_checked": "2026-12-30T20:36:56Z"
     },
     {
       "id": "fireworks",
@@ -63,9 +63,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 15,
-      "new_count": 0,
-      "total_count": 32,
-      "last_checked": "2026-12-29T21:06:18Z"
+      "new_count": 1,
+      "total_count": 33,
+      "last_checked": "2026-12-30T20:36:56Z"
     },
     {
       "id": "together",
@@ -78,7 +78,7 @@
       "fetched_count": 50,
       "new_count": 8,
       "total_count": 50,
-      "last_checked": "2026-12-29T21:06:18Z"
+      "last_checked": "2026-12-30T20:36:56Z"
     },
     {
       "id": "anyscale",
@@ -91,7 +91,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-29T21:06:18Z"
+      "last_checked": "2026-12-30T20:36:56Z"
     },
     {
       "id": "skypilot",
@@ -104,7 +104,7 @@
       "fetched_count": 12,
       "new_count": 0,
       "total_count": 13,
-      "last_checked": "2026-12-29T21:06:18Z"
+      "last_checked": "2026-12-30T20:36:56Z"
     },
     {
       "id": "crusoe",
@@ -117,7 +117,7 @@
       "fetched_count": 12,
       "new_count": 0,
       "total_count": 23,
-      "last_checked": "2026-12-29T21:06:18Z"
+      "last_checked": "2026-12-30T20:36:56Z"
     },
     {
       "id": "pytorch",
@@ -129,8 +129,8 @@
       "error": null,
       "fetched_count": 10,
       "new_count": 1,
-      "total_count": 31,
-      "last_checked": "2026-12-29T21:06:18Z"
+      "total_count": 32,
+      "last_checked": "2026-12-30T20:36:56Z"
     },
     {
       "id": "nvidia",
@@ -143,7 +143,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-29T21:06:18Z"
+      "last_checked": "2026-12-30T20:36:56Z"
     },
     {
       "id": "modular",
@@ -154,9 +154,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 0,
+      "new_count": 1,
       "total_count": 50,
-      "last_checked": "2026-12-29T21:06:18Z"
+      "last_checked": "2026-12-30T20:36:56Z"
     },
     {
       "id": "timdettmers",
@@ -169,7 +169,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 10,
-      "last_checked": "2026-12-29T21:06:18Z"
+      "last_checked": "2026-12-30T20:36:56Z"
     },
     {
       "id": "thinkingmachines-blog",
@@ -182,7 +182,7 @@
       "fetched_count": 9,
       "new_count": 0,
       "total_count": 9,
-      "last_checked": "2026-12-29T21:06:18Z"
+      "last_checked": "2026-12-30T20:36:56Z"
     },
     {
       "id": "humansand",
@@ -195,7 +195,7 @@
       "fetched_count": 3,
       "new_count": 0,
       "total_count": 3,
-      "last_checked": "2026-12-29T21:06:18Z"
+      "last_checked": "2026-12-30T20:36:56Z"
     },
     {
       "id": "anthropic-eng",
@@ -208,7 +208,7 @@
       "fetched_count": 24,
       "new_count": 0,
       "total_count": 25,
-      "last_checked": "2026-12-29T21:06:18Z"
+      "last_checked": "2026-12-30T20:36:56Z"
     },
     {
       "id": "lilianweng",
@@ -221,7 +221,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-29T21:06:18Z"
+      "last_checked": "2026-12-30T20:36:56Z"
     },
     {
       "id": "aleksagordic",
@@ -234,7 +234,7 @@
       "fetched_count": 15,
       "new_count": 0,
       "total_count": 15,
-      "last_checked": "2026-12-29T21:06:18Z"
+      "last_checked": "2026-12-30T20:36:56Z"
     },
     {
       "id": "semianalysis",
@@ -247,7 +247,7 @@
       "fetched_count": 20,
       "new_count": 0,
       "total_count": 30,
-      "last_checked": "2026-12-29T21:06:18Z"
+      "last_checked": "2026-12-30T20:36:56Z"
     },
     {
       "id": "cloudflare",
@@ -260,7 +260,7 @@
       "fetched_count": 20,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-29T21:06:18Z"
+      "last_checked": "2026-12-30T20:36:56Z"
     },
     {
       "id": "netpreme",
@@ -273,7 +273,7 @@
       "fetched_count": 8,
       "new_count": 0,
       "total_count": 8,
-      "last_checked": "2026-12-29T21:06:18Z"
+      "last_checked": "2026-12-30T20:36:56Z"
     },
     {
       "id": "periodic",
@@ -286,7 +286,7 @@
       "fetched_count": 4,
       "new_count": 0,
       "total_count": 4,
-      "last_checked": "2026-12-29T21:06:18Z"
+      "last_checked": "2026-12-30T20:36:56Z"
     },
     {
       "id": "flashinfer",
@@ -299,7 +299,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 11,
-      "last_checked": "2026-12-29T21:06:18Z"
+      "last_checked": "2026-12-30T20:36:56Z"
     },
     {
       "id": "primeintellect",
@@ -312,7 +312,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-29T21:06:18Z"
+      "last_checked": "2026-12-30T20:36:56Z"
     },
     {
       "id": "openai-eng",
@@ -325,7 +325,7 @@
       "fetched_count": 26,
       "new_count": 0,
       "total_count": 26,
-      "last_checked": "2026-12-29T21:06:18Z"
+      "last_checked": "2026-12-30T20:36:56Z"
     },
     {
       "id": "gimlet",
@@ -338,7 +338,7 @@
       "fetched_count": 19,
       "new_count": 0,
       "total_count": 19,
-      "last_checked": "2026-12-29T21:06:18Z"
+      "last_checked": "2026-12-30T20:36:56Z"
     },
     {
       "id": "cerebras",
@@ -351,7 +351,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-29T21:06:18Z"
+      "last_checked": "2026-12-30T20:36:56Z"
     },
     {
       "id": "turbopuffer",
@@ -364,7 +364,7 @@
       "fetched_count": 18,
       "new_count": 0,
       "total_count": 18,
-      "last_checked": "2026-12-29T21:06:18Z"
+      "last_checked": "2026-12-30T20:36:56Z"
     },
     {
       "id": "friendli",
@@ -377,7 +377,7 @@
       "fetched_count": 13,
       "new_count": 0,
       "total_count": 17,
-      "last_checked": "2026-12-29T21:06:18Z"
+      "last_checked": "2026-12-30T20:36:56Z"
     },
     {
       "id": "fal",
@@ -390,7 +390,7 @@
       "fetched_count": 15,
       "new_count": 0,
       "total_count": 15,
-      "last_checked": "2026-12-29T21:06:18Z"
+      "last_checked": "2026-12-30T20:36:56Z"
     },
     {
       "id": "nebius",
@@ -401,9 +401,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 12,
-      "new_count": 0,
-      "total_count": 30,
-      "last_checked": "2026-12-29T21:06:18Z"
+      "new_count": 1,
+      "total_count": 31,
+      "last_checked": "2026-12-30T20:36:56Z"
     },
     {
       "id": "lambda",
@@ -416,7 +416,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 18,
-      "last_checked": "2026-12-29T21:06:18Z"
+      "last_checked": "2026-12-30T20:36:56Z"
     },
     {
       "id": "e2b",
@@ -429,10 +429,112 @@
       "fetched_count": 50,
       "new_count": 1,
       "total_count": 50,
-      "last_checked": "2026-12-29T21:06:18Z"
+      "last_checked": "2026-12-30T20:36:56Z"
     }
   ],
   "posts": [
+    {
+      "id": "6d409c74289ce275",
+      "source_id": "baseten",
+      "source_name": "Baseten Blog",
+      "url": "https://www.baseten.co/blog/introducing-baseten-trusted-access/",
+      "title": "Introducing Baseten Trusted Access",
+      "summary": "Baseten Trusted Access gives verified security teams advanced AI capabilities for cyber defense, starting with preference-tuned open-weight models.",
+      "published_at": "2026-12-30T18:05:32Z",
+      "first_seen": "2026-12-30T20:36:56Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: Baseten Trusted Access | Preference-tuned models for cyber defense | Monitoring for misuse with Goodfire | How to get access Baseten Trusted Access gives verified security teams advanced AI capabilities for cyber defense, starting with preference-tuned open-weight models. Baseten Trusted Access gives verified security teams access to advanced AI capabilities for cyber defense. Our first release includes preference-tuned open-weight models designed to reduce unnecessary refusals on legitimate security work. In partnership with Goodfire, we’re bringing activation monitoring to every model to detect potential misuse in real time. AI has raised the stakes for security teams. Software now ships faster than any team can review by hand. Meanwhile, attackers are using AI to find vulnerabilities at scale. When defenders try to do the same with their own code and systems, models often refuse to help, and providers sometimes revoke access altogether. We built Baseten on the belief that open weights give organizations greater control over the intelligence they rely on. Few teams have more at stake than those responsible for security. Today, we’re introducing Baseten Trusted Access to give security teams more control over the models they use and help close the gap between attackers and defenders. Trusted Access gives verified security teams advanced capabilities for cyber defense. Our first release includes preference-tuned open-weight models designed to reduce refusals on legitimate security work. Open-weight models give defenders the transparency, choice, and control they…"
+    },
+    {
+      "id": "a18f0ed11a7df216",
+      "source_id": "pytorch",
+      "source_name": "PyTorch Blog",
+      "url": "https://pytorch.org/blog/faster-muse-spark-open-decoding-on-amd-mi350x-with-tlx-kernels/",
+      "title": "Faster Muse Spark Open decoding on AMD MI350X with TLX kernels",
+      "summary": "TL;DR TLX kernels improve time per output token (TPOT) of Muse Spark Open (MXFP4) on 8x AMD MI350X (TP8/EP8) by 19–61% at batch size 1–64 compared with stock SGLang 1.0.0... The post Faster Muse Spark Open decoding on AMD MI350X with TLX kernels appeared first on PyTorch .",
+      "published_at": "2026-12-30T17:00:07Z",
+      "first_seen": "2026-12-30T20:36:56Z",
+      "label": "infra",
+      "topics": [
+        "inference",
+        "hardware"
+      ],
+      "excerpt": "Sections: TL;DR | Results | Accuracy | The Model: Muse Spark Open | Kernel Performance | Kernel Optimization | Small-Kernel Fusions: Fewer 4–6 µs Launches | MoE: Tensor-Parallel Experts in One Launch TLX kernels improve time per output token (TPOT) of Muse Spark Open (MXFP4) on 8x AMD MI350X (TP8/EP8) by 19–61% at batch size 1–64 compared with stock SGLang 1.0.0 (median of 3 runs): 61% lower at batch size 1, 19% lower at 64. [1] Muse Spark Open is Meta’s open-weights, mixture-of-experts (MoE) model containing 816B parameters with about 42B active per token. We start from stock SGLang 1.0.0 with adopted public recipe flags of the public SGLang ROCm recipe (TP8/EP8), serving AMD’s MXFP4 checkpoint amd/Muse-Spark-Open-816B-A42B-Quark-MXFP4 , and replace most of its GPU kernels with kernels written in TLX , Meta’s hardware-native extension to Triton. The rest of the serving stack is unchanged. Figure 1. Output throughput per GPU against speed per request (1 / TPOT), SGLang 1.0.0 and TLX: each point is one batch size, 64 at the left and 1 at the right. Up and to the right is better. The TLX kernels compute the same math as the AITER, FlyDSL, PyTorch, and SGLang Triton kernels they replace. Which ones run depends on the batch size: Table 1. Median TPOT and output throughput per GPU at each batch size (end to end, median of three runs). S GLang random prompts, ~8K input / 1K output tokens. Every paired TLX − SGLang difference in Table 2 has a 95% bootstrap interval that includes zero; for GPQA Diamond, where TLX scores 1.4 points higher, zero is the interval’s lower end. Most TLX…"
+    },
+    {
+      "id": "5d9fc8d65f81df35",
+      "source_id": "modular",
+      "source_name": "Modular Blog",
+      "url": "https://www.modular.com/blog/modular-community-grant-program-floki-an-http-client-in-mojo",
+      "title": "Modular Community Grant Program: Floki, an HTTP Client in Mojo",
+      "summary": "Is it the ability to express exact control over data? Or perhaps writing or consuming an intuitively designed API?",
+      "published_at": "2026-12-30T00:00:00Z",
+      "first_seen": "2026-12-30T20:36:56Z",
+      "label": "infra",
+      "topics": [
+        "systems"
+      ],
+      "excerpt": "Sections: Where this project came from | Floki: A human-friendly web request client | HTTP Methods | Request bodies: JSON, forms, and more | Working with responses | How it works | Establishing the foundation via C FFI | Tying it together This post was written by Mikhail Tavarez, a member of the Mojo community whose project, Floki, was sponsored by the Modular Community Grant Program . We love hiring from our community, and Mikhail has since joined us as a Mojo Developer Relations Engineer. The views and implementation details below come from his work on the project as a community contributor. Is it the ability to express exact control over data? Or perhaps writing or consuming an intuitively designed API? I’ll try to answer those questions as I walk you through my experience building an HTTP client for Mojo. Back in 2024, I was looking to pick up another language, preferably a systems programming language to expand my toolbelt, as Python has its limitations. After a few months dabbling with Rust, Go, and Gleam, I started hearing about Mojo. It claimed to provide exactly what I was looking for: systems-level control with Pythonic syntax and Python interoperability. The first thing I do when trying out a new language is send some web requests and play around with the responses. I'm already familiar with the requests Python library, so let's try it out using Mojo’s interoperability with Python: Okay, not bad, but what about doing this in pure Mojo? Surely there must be a library for this already (he says about a brand new programming language). As you can probably guess…"
+    },
+    {
+      "id": "a32904d385a62d74",
+      "source_id": "vllm",
+      "source_name": "vLLM Blog",
+      "url": "https://vllm.ai/blog/2026-12-30-vllm-omni-torchtpu",
+      "title": "Introducing the Cloud TPU Backend for vLLM-Omni: Image and Video Generation",
+      "summary": "The Cloud TPU backend for vLLM-Omni serves FLUX, Qwen-Image, Wan, and LTX-2 on TPU v7x with Pallas attention, sequence and CFG parallelism, and opt-in compilation for FLUX, Qwen-Image, and Wan.",
+      "published_at": "2026-12-30T00:00:00Z",
+      "first_seen": "2026-12-30T20:36:56Z",
+      "label": "infra",
+      "topics": [
+        "inference",
+        "hardware"
+      ],
+      "excerpt": "Sections: Supported Models | Getting Started | Install | Serve a Model | Send a Request | How It Works | Kernels and Compilation | Parallelism Today we're introducing the Cloud TPU backend for vLLM-Omni , shipped as the vllm-omni-torchtpu 0.34.0 package. vLLM-Omni extends vLLM to omni-modality models across text, image, video, and audio, and this backend brings that serving stack to Cloud TPU. It builds on vllm-torchtpu , introduced in our October 2026 launch post , and aims to match vLLM-Omni's model coverage on TPU. This first release lays the foundation for TPU support on vLLM-Omni. vLLM-Omni's pipelines and schedulers now run unmodified on TPU v7x (Ironwood) without changes to the model code, with diffusion stage support for four key model families: FLUX, Qwen-Image, Wan, and LTX-2. Inference acceleration is driven by Pallas attention kernels, opt-in compilation, and parallel execution scalable up to 8 TPU v7x devices on a single host. You can install it with pip or pull the release image from Docker Hub. This release validates image and video models from four families on TPU v7x. The Supported Models & Features page lists every validated checkpoint with its validation details. The plugin requires Python 3.12 on Cloud TPU v7x. Install vllm-torchtpu and vllm-omni-torchtpu at the same version. Both patch vLLM at runtime, so they must be built for the same vLLM release. The PyTorch CPU index keeps CUDA wheels off your TPU host. You can also pull the release image from Docker Hub : The installation guide covers pip and plugin settings. This command serves Wan2.2…"
+    },
+    {
+      "id": "3ab4629ad2e36ffe",
+      "source_id": "nebius",
+      "source_name": "Nebius",
+      "url": "https://nebius.com/blog/posts/spot-price-interruptions",
+      "title": "How to prepare AI workloads for spot price interruptions",
+      "summary": "Learn how to prepare your AI workloads to take advantage of spot pricing without being negatively impacted by interruptions. This post shares a 4-part checklist: split the work into small pieces, save progress outside the VM, make restarts automatic, and use the warning. It also covers what Nebius offers for each step and when to choose reserved capacity clusters instead.",
+      "published_at": "2026-12-30T00:00:00Z",
+      "first_seen": "2026-12-30T20:36:56Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: What happens when the spot price goes above your maximum price | How to make AI workloads interruption tolerant | 1. Split the work into small batches | 2. Save your progress outside the VM | 3. Easily restart the job when the price drops | 4. Use the 60-second warning signal | How does Nebius handle spot price interruptions? | Beyond spot pricing: other types of interruptions You run a GPU workload on preemptible compute , as a VM or a Serverless AI job, with a maximum price. Then the spot price goes above that limit, and your workload stops. Whether this costs you a few minutes or the whole run depends on how your workload is built. In this article, we show the techniques that let a job continue from where it stopped, what Nebius offers to support them, and what to use when you need to handle other types of interruptions. On Nebius, most users run GPU workloads with spot pricing on VMs, in Managed Service for Kubernetes or as Serverless AI jobs . The spot price follows available capacity and demand, and it can change as often as every 15 minutes. To control what you pay, you set a maximum price. Your workload runs while the spot price stays below it. Prices can move fast. For example, we have seen the spot price for a GPU rise from $0.79 to $2.15 per GPU-hour in about three hours. If your maximum price was $1.50, your workload would have stopped during that rise. The stop itself is expected: it’s the deal you accept in exchange for a lower price. What you can control is how much work it costs you. Let’s take a common AI workload as an example. You need to…"
+    },
+    {
+      "id": "c4b749dd0b72a013",
+      "source_id": "modal",
+      "source_name": "Modal Blog",
+      "url": "https://modal.com/blog/agent-ready-audit-logs-detecting-suspicious-activity-on-modal",
+      "title": "Agent-Ready Audit Logs: Detecting Suspicious Activity on Modal",
+      "summary": "How we made audit logs easy for agents to work with, and how to analyze your Modal workspace for potentially suspicious activity.",
+      "published_at": "2026-12-30T00:00:00Z",
+      "first_seen": "2026-12-30T20:36:56Z",
+      "label": "infra",
+      "topics": [
+        "agents",
+        "systems"
+      ],
+      "excerpt": "Sections: Simplifying agent access to audit logs | SDK and CLI | Filtering | Expressive Query Syntax | What do suspicious patterns look like on Modal? | Unknown IPs are the driving signal | Contain at reconnaissance of listing Volumes and Secrets | Full containment before deployment When we partner with customers to define what suspicious behavior may look like in their workspace, we start by establishing a baseline. And we’ve realized that baseline is different every time. For some customers, deploying thousands of Sandboxes and Volumes at once is just another Tuesday. For others, a single call to list Secrets would be extraordinarily rare. Add in the sheer volume of requests, and no single set of rules will work for everyone. Which is why AI has become so critical in the detection pipeline. An agent can continuously compare a user’s behavior against its baseline and decide whether a change calls for a notification, containment, or nothing at all. Many companies, including Modal, now use AI this way to trace access and flag unusual patterns. In this post, we’ll walk through how our recent updates make audit logs easy for agents to work with. We’ll also share the signals that, in our experience, are worth starting with to help define your baseline and spot patterns of suspicious activity in your Modal workspace. Before December 1st, there were two ways you could interact with your audit logs. You could view and download them in your workspace console, or you could set up a stream to write audit logs to either Datadog or an OpenTelemetry (OTel) endpoint. Both are, of…"
+    },
+    {
+      "id": "8edad51dd755b9a5",
+      "source_id": "fireworks",
+      "source_name": "Fireworks AI",
+      "url": "https://fireworks.ai/blog/kimi-k3-2-flash-fireworks/",
+      "title": "Kimi K3.2 Flash on Fireworks: Moonshot AI’s first Flash model for professional work",
+      "summary": "Moonshot AI’s Kimi K3.2 Flash is live on Fireworks. It ranks first of 29 on Harvey’s LAB: Contracts and is on the cost frontier for 4 of 9 benchmarks we ran.",
+      "published_at": "2026-12-30T00:00:00Z",
+      "first_seen": "2026-12-30T20:36:56Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: Kimi K3.2 Flash ranks first on contracts and second on banking | Validated against Moonshot AI’s reference scores | Start building today Kimi K3.2 Flash, Moonshot AI’s first Flash model , is now available on Fireworks serverless. It can read text and screenshots together in a 1M-token context window and call tools. Moonshot built it for document processing, real-time assistants and browser use. It also pairs with Kimi K3.1 Pro on coding tasks, with Flash exploring the codebase and running tests while Pro plans and reviews changes. Kimi K3.2 Flash is on the score-cost Pareto frontier for four of the nine Specialized Intelligence Index benchmarks we ran. On those boards, no model scores higher for less. The clearest case is Harvey’s LAB: Contracts, where it finished first, just ahead of Gemini 4 Carbon at less than a quarter of the cost per attempt ($1.02 vs. $4.68). On Sierra’s τ³-Banking, Flash came within 0.9 points of Kimi K3.1 Pro at about a fifth of the cost per trial ($0.20 vs. $0.95). It also outscored Kimi K3 on eight of the nine benchmarks, cost less on all nine and cost less than a fifth as much on six. On the Standard tier, Kimi K3.2 Flash costs $0.30 per million uncached input tokens, $0.006 per million cached input tokens and $1.20 per million output tokens. Priority is also available. We used Harvey’s evaluation harness for LAB: Contracts and averaged two judges’ scores across 50 tasks with three attempts each. We ran Redline Bench and τ³-Banking at maximum reasoning effort and priced the tokens each run used at Fireworks Standard rates. Kimi K3.1…"
+    },
     {
       "id": "8226824eac57f0ec",
       "source_id": "pytorch",
@@ -7370,19 +7472,6 @@
       "excerpt": "Sections: Background | General-Purpose Architecture | A Unified Quantization Representation | Tuning and JIT Compilation for Each Workload | Shared CUDA Components Across Formats and Architectures | Performance Tuning Based on Device Parameters | Results | Broad Device Support Ant Group and the vLLM community are open-sourcing Humming, a general-purpose, high-performance kernel library for quantized inference. Humming offers the following features: As models and inference workloads grow, memory capacity, memory bandwidth, and compute costs increasingly constrain deployment. This is especially apparent in MoE models: each token activates only a subset of experts, but the full set of weights still needs to be stored. DeepSeek-V3, for example, has 671 billion parameters, with 37 billion activated per token. Quantization lowers the precision of weights and activations to reduce memory usage and data movement, and can also improve compute efficiency. Quantization requirements vary across models and GPU generations. Common configurations include WNA16, W8A8, W4A8, and W4A4, where W and A specify weight and activation bit widths, and N denotes a variable weight bit width. Even at the same precision, schemes such as INT4 and NVFP4 differ in numeric format and scaling. Scaling granularity, scale representation, group size, and symmetric or asymmetric quantization further expand the configuration space. These storage and compute savings only translate into lower latency and higher throughput with efficient kernels. Prefill, decode, and varying MoE expert loads place different…"
     },
     {
-      "id": "17df05176d894256",
-      "source_id": "vllm",
-      "source_name": "vLLM Blog",
-      "url": "https://vllm.ai/blog/2026-10-21-flint",
-      "title": "Day-0 Support for Flint on vLLM",
-      "summary": "vLLM supports both Flint checkpoints (40B total, 2.5B active) from day 0, decoding a single request at about 500 tokens/s on one GPU.",
-      "published_at": "2026-10-21T00:00:00Z",
-      "first_seen": "2026-11-15T07:01:16Z",
-      "label": "drop",
-      "topics": [],
-      "excerpt": "Sections: Quick start | Model architecture | Optimizations | Usage notes vLLM supports Recursive's Flint from day 0 . Both its NVFP4 and BF16 checkpoints run on a single GPU, and a single request decodes at about 500 tokens/s on one GB200, even with 100K tokens of context. Flint is a 40B-parameter MoE that activates only about 2.5B parameters per token, with sliding-window attention in most layers and a 262K-token context. It ships as two separate checkpoints: NVFP4 (quantization-aware trained) and BF16. The day-0 Docker image vllm/vllm-openai:flint (x86_64 and arm64, CUDA 13.0) has Flint support built in: Flint support is being merged into vLLM ( #62938 ). With a vLLM build that includes it, serve the same way: Flint is a 49-layer pre-norm MoE with hidden size 2048. What sets it apart is how little of it looks at the whole context. Figure 1: Flint's layer stack and its two sublayers. Gold marks what differs from a standard pre-norm MoE. Open it full-screen . The NVFP4 checkpoint is a GGUF file whose blocks are NVIDIA's NVFP4 format in a different byte order. vLLM repacks it losslessly at load time and runs it weight-only (W4A16), with BF16 activations and KV cache, as Recursive's reference implementation does. Every Flint kernel follows the reference's rounding points, and accuracy matches it on GSM8K, GPQA-Diamond, long-context MRCR and a tool-calling suite. Our first implementation, built from vLLM's stock layers, was slow at small batch sizes: a decode step ran 1,096 kernels, many of them tuned for much larger batches. We replaced them with Flint-specific kernels one…"
-    },
-    {
       "id": "8037b2994667ee7e",
       "source_id": "cerebras",
       "source_name": "Cerebras",
@@ -9544,19 +9633,6 @@
       "label": "drop",
       "topics": [],
       "excerpt": "Sections: In search of a cloud built for AI workloads | A 100-terabyte data pipeline with no orchestrator | Enabling rapid cutting edge research | Inference that scales with demand | The cloud that gets out of the way Botika builds agentic e-commerce teams that automate visual production for global fashion brands. Powered by custom models researched and trained in-house, Botika handles the entire pipeline - from 4K image generation to real-time personalization at scale. Behind that product is a full-stack AI operation: proprietary foundation models with tens of billions of parameters, a data pipeline processing a 100-terabyte image dataset, and roughly 15 models serving production inference. All of it runs on Modal. Dagan and his co-founder started building in generative AI in 2018, years before the tooling existed to support it. So they built the tooling themselves: node autoscaling, cold start mitigation, Docker image optimization, GPU fleet management. In 2023, Dagan went looking for something better. He evaluated the major GPU cloud options and found them either too rigid or too custom. Then he spotted Modal on an AI infrastructure landscape chart, the one name he didn't recognize, and asked for beta access. Now, Botika runs an end-to-end operation on Modal, from their data pipeline to production inference. Botika's data pipeline turns raw fashion imagery into training data: generating features, filtering, tagging, clustering, and aggregating across dozens of steps. It runs about a dozen different AI models, from open-source VLMs doing zero-shot tagging to classifiers…"
-    },
-    {
-      "id": "4f36a747f32bfbac",
-      "source_id": "modal",
-      "source_name": "Modal Blog",
-      "url": "https://modal.com/blog/modal-europe-expansion",
-      "title": "Modal is expanding in Europe with our new London office",
-      "summary": "We’re very excited to announce that Modal is opening a London office. It’s our second in Europe, and the beginning of a much larger investment in the region. Europe has incredible talent, amazing startups, and tons of potential for us.",
-      "published_at": "2026-09-02T00:00:00Z",
-      "first_seen": "2026-11-15T07:22:28Z",
-      "label": "drop",
-      "topics": [],
-      "excerpt": "Sections: We have actually been in Europe for a while! | We're getting even more Europe-pilled today | The most ambitious teams run on Modal | We'd love to meet other Europeans! We’re very excited to announce that Modal is opening a London office. It’s our second in Europe, and the beginning of a much larger investment in the region. Europe has incredible talent, amazing startups, and tons of potential for us. Modal has actually been transatlantic for a long time. I grew up in Stockholm, Sweden, went to school there, started my career at Spotify, and moved to the US relatively late in life. At Spotify, I built the recommendation system, used by hundreds of millions of users every day. I also saw Spotify growing from an obscure startup in Stockholm to a massive global public company. Since the very early days of Modal, we had engineers in Stockholm. Over the years, the team has snowballed to almost 20 people. They build some very core foundational parts of Modal, including our custom file system and big parts of the Sandboxes product. We’re now expanding to London as well! Hugh Killingbeck-Jones has joined us as VP EMEA to build out our GTM teams in London, covering startups and enterprises. We think London is the AI capital of Europe, and over time this office will grow to include engineering and other functions too. We’ve seen the new generation of European AI companies take on the hardest problems in their industries across robotics, biotech, health, legal, fintech and build for a global market from the outset. There are so many incredibly ambitious companies, and we…"
     },
     {
       "id": "18f031730df125ba",
@@ -12679,22 +12755,6 @@
       "label": "drop",
       "topics": [],
       "excerpt": "Sections: Why BentoML and Modular Make Sense Together | What This Enables | What's Next | About BentoML | About Modular Our goal is simple: make it dramatically easier to serve high-performance inference in production - fast, portable, and without hardware lock-in. This acquisition accelerates our end-to-end platform vision. By unifying hardware-aware optimization with production deployment, teams can take models from development to reliable, scalable serving with fewer moving parts. After months of collaborating on customer deployments, we’re thrilled to officially become one team. When we started Modular, our vision was clear: unify the AI software stack from the bottom up. We built Mojo to give developers performance without complexity. We built MAX to optimize AI models across hardware. Now, with BentoML, we’re completing that stack with proven managed service infrastructure . BentoML has built exactly what production AI teams need. More than 10,000 organizations , including 50+ Fortune 500 companies , use BentoML to deploy models at scale. Simply put, BentoML is where production AI teams live : Modular and BentoML share the same DNA: open source foundations and a commitment to making AI infrastructure accessible. We’re not just aligned on technology; we’re aligned on values. Together, we’re building a single workflow that spans optimization, serving, and operation, so teams can ship faster with fewer moving parts. As part of that mission, we are super charging our cloud team, if incredible at-scale AI inference gets you excited, come join us! Together, we’re bringing…"
-    },
-    {
-      "id": "5d3e84c791d47e32",
-      "source_id": "modular",
-      "source_name": "Modular Blog",
-      "url": "https://www.modular.com/blog/the-five-eras-of-kvcache",
-      "title": "The Five Eras of KVCache",
-      "summary": "vLLM, SGLang, TensorRT-LLM, and MAX Serve are all built on top of increasingly sophisticated KV cache management. This blog explores the evolution and role of the KV cache in these inference engines",
-      "published_at": "2026-02-05T00:00:00Z",
-      "first_seen": "2026-11-15T07:22:28Z",
-      "label": "infra",
-      "topics": [
-        "inference",
-        "hardware"
-      ],
-      "excerpt": "Sections: Introduction | Era 0: Pre-GenAI (<2017) | Era 1: Continuous KV Cache (2017) | Era 2: PagedAttention (2023) | Era 3: Heterogenous KV Caches (2024) | Era 4: Distributed KV Cache (2025+) | Era 5: Unified Hybrid KV Caches (2025+) Key–Value Cache (KV cache/KVCache) is a foundational building block of modern LLM serving systems. It stores past attention states so the model can generate new tokens efficiently without excessive re-computation. There are two phases to LLM inference: Prefill and Decode . In the Prefill phase, the attention states are computed for each token in the input prompt. In the subsequent Decode phase, new tokens are generated one by one in an autoregressive fashion by attending on the Key-Value associated with previous tokens. vLLM, SGLang, TensorRT-LLM, and MAX Serve are all built on top of increasingly sophisticated KV cache management. This blog explores the evolution and role of the KV cache in these inference engines Before transformers took over, deep learning was dominated by stateless, feed-forward architectures like ResNet, YOLO, VGG, and Inception. These models did not require persistent state across inference steps, so the concept of a KVCache simply didn’t exist even in inference frameworks like ONNX or TensorRT. The original transformer (2017) established the architecture that would eventually dominate ML. This design was a departure from prior models, requiring a KVCache to efficiently keep track of the state associated with each request. Nevertheless, the major step-change in intelligence enabled by transformers more than justified…"
     },
     {
       "id": "83178387811908cb",
