@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T20:36:56Z",
-  "last_new_count": 24,
+  "generated_at": "2026-12-31T20:49:16Z",
+  "last_new_count": 34,
   "sources": [
     {
       "id": "vllm",
@@ -13,7 +13,7 @@
       "fetched_count": 50,
       "new_count": 1,
       "total_count": 50,
-      "last_checked": "2026-12-30T20:36:56Z"
+      "last_checked": "2026-12-31T20:49:16Z"
     },
     {
       "id": "lmsys",
@@ -26,7 +26,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-30T20:36:56Z"
+      "last_checked": "2026-12-31T20:49:16Z"
     },
     {
       "id": "modal",
@@ -39,7 +39,7 @@
       "fetched_count": 50,
       "new_count": 9,
       "total_count": 50,
-      "last_checked": "2026-12-30T20:36:56Z"
+      "last_checked": "2026-12-31T20:49:16Z"
     },
     {
       "id": "baseten",
@@ -50,9 +50,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 12,
-      "new_count": 1,
+      "new_count": 0,
       "total_count": 33,
-      "last_checked": "2026-12-30T20:36:56Z"
+      "last_checked": "2026-12-31T20:49:16Z"
     },
     {
       "id": "fireworks",
@@ -63,9 +63,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 15,
-      "new_count": 1,
+      "new_count": 0,
       "total_count": 33,
-      "last_checked": "2026-12-30T20:36:56Z"
+      "last_checked": "2026-12-31T20:49:16Z"
     },
     {
       "id": "together",
@@ -78,7 +78,7 @@
       "fetched_count": 50,
       "new_count": 8,
       "total_count": 50,
-      "last_checked": "2026-12-30T20:36:56Z"
+      "last_checked": "2026-12-31T20:49:16Z"
     },
     {
       "id": "anyscale",
@@ -91,7 +91,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-30T20:36:56Z"
+      "last_checked": "2026-12-31T20:49:16Z"
     },
     {
       "id": "skypilot",
@@ -104,7 +104,7 @@
       "fetched_count": 12,
       "new_count": 0,
       "total_count": 13,
-      "last_checked": "2026-12-30T20:36:56Z"
+      "last_checked": "2026-12-31T20:49:16Z"
     },
     {
       "id": "crusoe",
@@ -117,7 +117,7 @@
       "fetched_count": 12,
       "new_count": 0,
       "total_count": 23,
-      "last_checked": "2026-12-30T20:36:56Z"
+      "last_checked": "2026-12-31T20:49:16Z"
     },
     {
       "id": "pytorch",
@@ -128,9 +128,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 10,
-      "new_count": 1,
+      "new_count": 0,
       "total_count": 32,
-      "last_checked": "2026-12-30T20:36:56Z"
+      "last_checked": "2026-12-31T20:49:16Z"
     },
     {
       "id": "nvidia",
@@ -143,7 +143,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-30T20:36:56Z"
+      "last_checked": "2026-12-31T20:49:16Z"
     },
     {
       "id": "modular",
@@ -154,9 +154,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 1,
+      "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-30T20:36:56Z"
+      "last_checked": "2026-12-31T20:49:16Z"
     },
     {
       "id": "timdettmers",
@@ -169,7 +169,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 10,
-      "last_checked": "2026-12-30T20:36:56Z"
+      "last_checked": "2026-12-31T20:49:16Z"
     },
     {
       "id": "thinkingmachines-blog",
@@ -182,7 +182,7 @@
       "fetched_count": 9,
       "new_count": 0,
       "total_count": 9,
-      "last_checked": "2026-12-30T20:36:56Z"
+      "last_checked": "2026-12-31T20:49:16Z"
     },
     {
       "id": "humansand",
@@ -195,7 +195,7 @@
       "fetched_count": 3,
       "new_count": 0,
       "total_count": 3,
-      "last_checked": "2026-12-30T20:36:56Z"
+      "last_checked": "2026-12-31T20:49:16Z"
     },
     {
       "id": "anthropic-eng",
@@ -208,7 +208,7 @@
       "fetched_count": 24,
       "new_count": 0,
       "total_count": 25,
-      "last_checked": "2026-12-30T20:36:56Z"
+      "last_checked": "2026-12-31T20:49:16Z"
     },
     {
       "id": "lilianweng",
@@ -221,7 +221,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-30T20:36:56Z"
+      "last_checked": "2026-12-31T20:49:16Z"
     },
     {
       "id": "aleksagordic",
@@ -234,7 +234,7 @@
       "fetched_count": 15,
       "new_count": 0,
       "total_count": 15,
-      "last_checked": "2026-12-30T20:36:56Z"
+      "last_checked": "2026-12-31T20:49:16Z"
     },
     {
       "id": "semianalysis",
@@ -247,7 +247,7 @@
       "fetched_count": 20,
       "new_count": 0,
       "total_count": 30,
-      "last_checked": "2026-12-30T20:36:56Z"
+      "last_checked": "2026-12-31T20:49:16Z"
     },
     {
       "id": "cloudflare",
@@ -260,7 +260,7 @@
       "fetched_count": 20,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-30T20:36:56Z"
+      "last_checked": "2026-12-31T20:49:16Z"
     },
     {
       "id": "netpreme",
@@ -273,7 +273,7 @@
       "fetched_count": 8,
       "new_count": 0,
       "total_count": 8,
-      "last_checked": "2026-12-30T20:36:56Z"
+      "last_checked": "2026-12-31T20:49:16Z"
     },
     {
       "id": "periodic",
@@ -286,7 +286,7 @@
       "fetched_count": 4,
       "new_count": 0,
       "total_count": 4,
-      "last_checked": "2026-12-30T20:36:56Z"
+      "last_checked": "2026-12-31T20:49:16Z"
     },
     {
       "id": "flashinfer",
@@ -299,7 +299,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 11,
-      "last_checked": "2026-12-30T20:36:56Z"
+      "last_checked": "2026-12-31T20:49:16Z"
     },
     {
       "id": "primeintellect",
@@ -312,7 +312,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-30T20:36:56Z"
+      "last_checked": "2026-12-31T20:49:16Z"
     },
     {
       "id": "openai-eng",
@@ -325,7 +325,7 @@
       "fetched_count": 26,
       "new_count": 0,
       "total_count": 26,
-      "last_checked": "2026-12-30T20:36:56Z"
+      "last_checked": "2026-12-31T20:49:16Z"
     },
     {
       "id": "gimlet",
@@ -338,7 +338,7 @@
       "fetched_count": 19,
       "new_count": 0,
       "total_count": 19,
-      "last_checked": "2026-12-30T20:36:56Z"
+      "last_checked": "2026-12-31T20:49:16Z"
     },
     {
       "id": "cerebras",
@@ -349,9 +349,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 0,
+      "new_count": 14,
       "total_count": 50,
-      "last_checked": "2026-12-30T20:36:56Z"
+      "last_checked": "2026-12-31T20:49:16Z"
     },
     {
       "id": "turbopuffer",
@@ -364,7 +364,7 @@
       "fetched_count": 18,
       "new_count": 0,
       "total_count": 18,
-      "last_checked": "2026-12-30T20:36:56Z"
+      "last_checked": "2026-12-31T20:49:16Z"
     },
     {
       "id": "friendli",
@@ -377,7 +377,7 @@
       "fetched_count": 13,
       "new_count": 0,
       "total_count": 17,
-      "last_checked": "2026-12-30T20:36:56Z"
+      "last_checked": "2026-12-31T20:49:16Z"
     },
     {
       "id": "fal",
@@ -390,7 +390,7 @@
       "fetched_count": 15,
       "new_count": 0,
       "total_count": 15,
-      "last_checked": "2026-12-30T20:36:56Z"
+      "last_checked": "2026-12-31T20:49:16Z"
     },
     {
       "id": "nebius",
@@ -402,8 +402,8 @@
       "error": null,
       "fetched_count": 12,
       "new_count": 1,
-      "total_count": 31,
-      "last_checked": "2026-12-30T20:36:56Z"
+      "total_count": 32,
+      "last_checked": "2026-12-31T20:49:16Z"
     },
     {
       "id": "lambda",
@@ -416,7 +416,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 18,
-      "last_checked": "2026-12-30T20:36:56Z"
+      "last_checked": "2026-12-31T20:49:16Z"
     },
     {
       "id": "e2b",
@@ -429,10 +429,236 @@
       "fetched_count": 50,
       "new_count": 1,
       "total_count": 50,
-      "last_checked": "2026-12-30T20:36:56Z"
+      "last_checked": "2026-12-31T20:49:16Z"
     }
   ],
   "posts": [
+    {
+      "id": "16eb3be611412cec",
+      "source_id": "cerebras",
+      "source_name": "Cerebras",
+      "url": "https://www.cerebras.ai/blog/variable-sequence-length-training-for-long-context-large-language-models",
+      "title": "Variable Sequence Length Training for Long-Context Large Language Models - Cerebras",
+      "summary": "We show it is possible to accelerate the training for large language models with long context capabilities using a simple staged training method. Faster to train, same model quality!",
+      "published_at": "2026-12-31T00:35:18Z",
+      "first_seen": "2026-12-31T20:49:16Z",
+      "label": "infra",
+      "topics": [
+        "training"
+      ],
+      "excerpt": "Sections: Abstract | Introduction | Variable Sequence Length Training | Experimental Results and Insights | Qualitative Analysis and Insights | Push Button Software for VSL Training | Conclusion | Appendix Training large language models with long sequence lengths is prohibitive in practice and expensive due to long training times. In this article, we introduce you to a simple-to-use training method called Variable Sequence Length (VSL), which can reduce wall-clock times for training large language models with long sequence lengths capabilities without any changes in model architecture and training hyperparameters. Training a GPT model using VSL (2k sequence length followed by 8k sequence length) uses 29% fewer FLOPs over training with 8k sequence length all the way through while achieving the… The recent popularity of next-generation AI assistants powered by large language models (LLMs), like Chat-GPT and Claude , has increased the demand for long-context capabilities, especially for applications like long multi-turn conversations, summarizing documents, and code completion, which require the model to understand long-range dependencies. Figure 1 shows the rapid growth in sequence lengths supported by some prevalent foundation models. An inherent challenge in scaling to long sequence lengths is the quadratic scaling of memory and compute for self-attention, which limits training most large GPT models to sequence lengths of 2k. Recent techniques like Flash Attention [1] and Memory-Efficient Attention [2] have proposed drastically reducing memory overheads by splitting the…"
+    },
+    {
+      "id": "6ba1107ac1d8ea82",
+      "source_id": "cerebras",
+      "source_name": "Cerebras",
+      "url": "https://www.cerebras.ai/blog/training-multi-billion-parameter-models-on-a-single-cerebras-system-is-easy",
+      "title": "Training Multi-Billion-Parameter Models on a Single Cerebras System is Easy - Cerebras",
+      "summary": "Changing model size is trivial on Cerebras, rather than a major science project using conventional graphics accelerators.",
+      "published_at": "2026-12-31T00:35:18Z",
+      "first_seen": "2026-12-31T20:49:16Z",
+      "label": "infra",
+      "topics": [
+        "training"
+      ],
+      "excerpt": "Sections: Configuring the models | Training a 1.3 billion parameter GPT-3 model on the CS-2 | The pain and suffering of training large models on a cluster of GPUs | Switching to 6.7 billion parameters on the CS-2 is trivial | Benefits of training on the CS-2 | Summary Natalia Vassilieva, Director of Product, Machine Learning | June 22, 2022 The Cerebras Software Platform (CSoft) makes it easy to train large-scale Transformer-style natural language processing (NLP) models on a single Cerebras CS-2 system. How easy? Let me show you with GPT-3 XL 1.3B and GPT-3 6.7B parameter models as examples. The same codebase, the same command to launch a training job, just different model configurations. No need to worry about how to distribute the training across multiple conventional devices, no complicated hybrid 3D parallelism. Switching from 1.3B to 6.7B to 13B to 20B model training just by changing a few parameters in a configuration… Our first example is GPT-3 XL model with 1.3 billion parameters, and the second example is GPT-3 model with 6.7 billion parameters. Both use the same standard Python implementation relying on TensorFlow. All the main model parameters are defined in an easy-to-read and modify YAML parameter file, which are passed to the python code to define model configuration. You can visit our reference implementation repository to take a look at our TensorFlow implementation of GPT-J model and examples of model configuration YAML files, and we will make GPT-2 and GPT-3 implementations available shortly… Each YAML configuration file contains all the information that…"
+    },
+    {
+      "id": "76740ceec66c4a91",
+      "source_id": "cerebras",
+      "source_name": "Cerebras",
+      "url": "https://www.cerebras.ai/blog/sparsity-made-easy-introducing-the-cerebras-pytorch-sparsity-library",
+      "title": "Sparsity Made Easy – Introducing the Cerebras PyTorch Sparsity Library - Cerebras",
+      "summary": "We release our PyTorch-based sparsity library allowing ML researchers and developers to access the Cerebras CS-2’s unique capability to accelerate unstructured weight sparse training of large language models.",
+      "published_at": "2026-12-31T00:35:18Z",
+      "first_seen": "2026-12-31T20:49:16Z",
+      "label": "infra",
+      "topics": [
+        "training"
+      ],
+      "excerpt": "Sections: Introduction | Cerebras PyTorch Sparsity Library | API Design | Why support dynamic sparsity? | Push Button Software for Sparse Training | Benchmarks | Ease of Integrating New Algorithms | Conclusion The growing commercialization of large language models (LLMs) for myriad tasks, such as text generation, retrieval-augmented search, etc., leads to exponential growth in training new language models. As models and dataset sizes scale, the ability to reduce the prohibitive costs of training is a fundamental enabler. At Cerebras, we believe unstructured sparsity is the answer for lowering the compute for training foundation models. Training with sparsity involves masking certain learnable weights in the layer’s weight matrix, as shown in Figure 1. As an earlier blog post explained, training with sparse weights allows us to skip floating point operations (FLOPs), i.e., compute during the forward and backward pass, giving speedup on hardware that supports accelerating sparsity, such as the Cerebras CS-2 system. The Cerebras CS-2, enabled by our on-chip memory bandwidth and fine-grained dataflow scheduling, is the only production hardware capable of accelerating training with unstructured weight sparsity. This necessitates software with an easy interface to access the power of sparsity. Most deep learning libraries, such as PyTorch , are optimized for dense computations and provide minimal support for sparsity. Also, the sparsity support it does have is not a first-class citizen and is optimized for GPU computing. A good user interface allows ML users to train dense…"
+    },
+    {
+      "id": "3ce6f77d3cd52b18",
+      "source_id": "cerebras",
+      "source_name": "Cerebras",
+      "url": "https://www.cerebras.ai/blog/multi-billion-parameter-model-training-made-easy-with-csoft-r1-3",
+      "title": "Multi-Billion-Parameter Model Training Made Easy with CSoft R1.3 - Cerebras",
+      "summary": "CSoft R1.3 delivers GPT-J continuous pre-training, more reference model implementations in PyTorch and even faster training with Variable Tensor Shape computations and multi-replica data parallel distribution.",
+      "published_at": "2026-12-31T00:35:18Z",
+      "first_seen": "2026-12-31T20:49:16Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: GPT-J Made Easy with Cerebras’ Weight Streaming Technology | Expanded PyTorch Support | Introducing Variable Tensor Shape Computations in PyTorch | Accelerating training of smaller transformers with multi-replica data parallel distribution Natalia Vassilieva, Director of Product | June 1, 2022 We’re excited to announce the release of Cerebras Software Platform (CSoft) version 1.3. This release enables training and fine-tuning of GPT-J 6B parameters model, further expands PyTorch support and delivers new optimizations to make training of smaller transformers (up to one billion parameters, like the original Transformer and BERT models) even faster. Just four years ago, state-of-the-art natural language processing models (NLP) had 100 million parameters and we thought that was massive. Now, with CSoft 1.3 it is now possible to train autoregressive language models with billions of parameters on a single CS-2 system using our groundbreaking weight streaming execution mode. Easily! Probably the most exciting use case for this capability is continuous pre-training and fine-tuning of GPT-J. GPT-J is an open autoregressive language model with 6B parameters trained and released by EleutherAI . Availability of the trained weights for this model and lower serving cost compared to larger models such as OpenAI’s GPT-3 , have made it very popular in the NLP community. GPT-J is considered as a competitive open alternative to GPT-3 and the generic version has demonstrated reasonably good results on a number of natural language tasks without any further training, in zero-shot……"
+    },
+    {
+      "id": "a367ce157d325c80",
+      "source_id": "cerebras",
+      "source_name": "Cerebras",
+      "url": "https://www.cerebras.ai/blog/how-to-harness-the-predictive-power-of-gpt-j",
+      "title": "How to Harness the Predictive Power of GPT-J | Cerebras",
+      "summary": "Let’s dive a bit deeper into GPT-J. It is a “GPT-like” autoregressive language model. GPT-like means that like GPT it consists of attention and feed-forward blocks, and like GPT it is autoregressive – given part of a sentence (or just a special token indicating the start of a sentence) the model predicts the following tokens, one by one. A canonical configuration of the model, GPT-J-6B, has 6B parameters and it is…",
+      "published_at": "2026-12-31T00:35:18Z",
+      "first_seen": "2026-12-31T20:49:16Z",
+      "label": "infra",
+      "topics": [
+        "training"
+      ],
+      "excerpt": "Sections: What Does GPT-J Mean? GPT-J in more detail | The rise of large language models | Use cases | Fine-tuning GPT-J made easy for the first time with Cerebras | Conclusion Let’s dive a bit deeper into GPT-J. It is a “GPT-like” autoregressive language model. GPT-like means that like GPT it consists of attention and feed-forward blocks, and like GPT it is autoregressive – given part of a sentence (or just a special token indicating the start of a sentence) the model predicts the following tokens, one by one. A canonical configuration of the model, GPT-J-6B, has 6B parameters and it is one of the largest open alternatives to OpenAI’s GPT-3. GPT-J-6B has been trained by EleutherAI on The Pile , an 800MB dataset carefully assembled and curated from a large number of… The design of the GPT-J model is similar to GPT-3 with a few notable differences (Figure 2): Although most of these design choices have been made with a single purpose of improving throughput on traditional hardware and are not expected to impact throughput on the Cerebras CS-2, we replicated GPT-J design in our implementation to be able to leverage available trained weights. A few years ago, we thought autoregressive natural language processing models with 100 million parameters were massive. Now, Cerebras makes it not just possible, but easy, to continuously train and fine-tune the powerful open source GPT-J model with six billion parameters on a single device. In this article, I’ll examine why these models are so exciting, how GPT-J works and just how simple it is to train it using a single Cerebras CS-2…"
+    },
+    {
+      "id": "8f6815f00ea14f01",
+      "source_id": "cerebras",
+      "source_name": "Cerebras",
+      "url": "https://www.cerebras.ai/blog/getting-started-with-pytorch-bert-models-on-the-cerebras-cs-2-system",
+      "title": "Getting Started with PyTorch BERT Models - Cerebras",
+      "summary": "This walk through shows how easy it is to adapt and run PyTorch models on a Cerebras system using the many convenient wrappers exposed in our API.",
+      "published_at": "2026-12-31T00:35:18Z",
+      "first_seen": "2026-12-31T20:49:16Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Antonio Kim and Ryan Reece, Machine Learning Engineering | April 14, 2022 Natural language processing has taken the machine learning community by storm over the past few years. Transformer architectures such as Pytorch BERT and its many variants have gained great notoriety and adoption as over the past few years as a preferred model for sequence data in a variety of domains. In addition, the PyTorch machine learning framework has also gained immense popularity within the machine learning community due to its intuitive nature and ease-of-use. Naturally, this means that there is a huge demand for running transformer models such as BERT using PyTorch. We at Cerebras are constantly expanding our support for PyTorch models to provide a simple and easy way to port existing PyTorch models to run at high performance on Cerebras systems with just a few extra lines of code. For a more detailed look at how the Cerebras Software Platform (CSoft) works, please see our Software Documentation . In this blog, we cover the practical steps to get a PyTorch transformer model like BERT running on the CS-2. For details on how we support PyTorch framework on our architecture, please read the blog “ Supporting PyTorch on the Wafer-Scale Engine .” Running any PyTorch model on a Cerebras system is straightforward. Many convenient wrappers are exposed in our API to adapt existing PyTorch training scripts and run models on a Cerebras system. To start, import the PyTorch module from the Cerebras python environment where the convenience wrappers are housed. Next, to establish a connection to the…"
+    },
+    {
+      "id": "b27c9dda9769fbbc",
+      "source_id": "cerebras",
+      "source_name": "Cerebras",
+      "url": "https://www.cerebras.ai/blog/fine-tuning-with-cerebras-ai-model-studio",
+      "title": "Fine-Tuning with Cerebras AI Model Studio Launchpad - Cerebras",
+      "summary": "Cerebras shares research showing smaller foundation models that are fine-tuned on domain-specific tasks outperform larger foundation models.",
+      "published_at": "2026-12-31T00:35:18Z",
+      "first_seen": "2026-12-31T20:49:16Z",
+      "label": "infra",
+      "topics": [
+        "training"
+      ],
+      "excerpt": "Sections: Abstract | Introduction to Training Foundation Models | Performance gains from fine-tuning | Fine-tuning with TRC2 Corpus | Fine-tuning with Curation Corpus | Fine-tuning with BigPatent | Fine-Tuning vs Training from Scratch | Training with the Cerebras AI Model Studio Launchpad Foundation models are capable of providing general-purpose responses to a number of tasks. However, foundation models that require higher-quality outputs for specific tasks require more training. Our research indicates that smaller foundation models that are fine-tuned on domain-specific datasets and tasks can outperform a larger foundation model. We show that a GPT-NeoX 1.4B model that is fine-tuned for 2,000 training steps can perform just as well as the out-of-the-box GPT-J 6B model. Additionally, we show how users can easily fine-tune models using Launchpad, the simplified command line… Foundation models, such as BERT, CLIP, and the GPT family, including ChatGPT and GPT-4, are revolutionizing the way we approach machine learning. Trained using generic data, these models achieve great generalizability across a wide range of tasks. For some users, using a foundation model as-is, or out-of-the-box, will be sufficient – this is called Zero-Shot Learning (ZSL). These users are interested in a task that the model is already capable of doing and are satisfied with the quality of the output. However, users that require either a task that is unique to the model or a higher quality output for already supported tasks will need to further train a foundation model. For example, a user may want to…"
+    },
+    {
+      "id": "303fad89c0e48842",
+      "source_id": "cerebras",
+      "source_name": "Cerebras",
+      "url": "https://www.cerebras.ai/blog/cerebras-software-release-2.0-50-faster-training-pytorch-2.0-support-diffusion-transformers-and-more",
+      "title": "Cerebras Software Release 2.0: 50% Faster Training, PyTorch 2.0 Support, Diffusion Transformers, and More",
+      "summary": "Today we are excited to announce Cerebras software release 2.0. R2.0 is the biggest software update to our platform this year, bringing a generational leap in performance, programmability, and model support.",
+      "published_at": "2026-12-31T00:35:18Z",
+      "first_seen": "2026-12-31T20:49:16Z",
+      "label": "infra",
+      "topics": [
+        "hardware",
+        "inference"
+      ],
+      "excerpt": "Sections: 50% Faster – it’s as if we released a new chip – but it’s all software! Today we are excited to announce Cerebras software release 2.0. R2.0 is the biggest software update to our platform this year, bringing a generational leap in performance, programmability, and model support. Crucially, R2.0 moves the Cerebras software stack to PyTorch 2.0, making it easy to work with the latest models and training techniques on Cerebras hardware. In 2022 we introduced Cerebras Wafer Scale Cluster, a new system architecture that lets us connect up to 192 Cerebras CS-2s together into a single AI supercomputer. To distribute work to the cluster, we introduced Weight Streaming – a new software stack to enable data parallel only training. Weight Streaming was a complete re-write of our software stack, and since then we’ve made enormous strides in optimizing system performance for single and multi-node clusters. Training large language models is almost six times faster than a year ago. R2.0 is the largest step function improvement among… The key feature that enables this huge performance boost is dynamic memory offload. To briefly recap: the Cerebras Wafer Scale Cluster extends the 40GB of on-chip memory of each CS-2 with over 12 Terabytes of external memory. Unlike GPUs which only have 80GB of memory for all weights and activations, we store weights in external memory and activations in on-chip memory. The CS-2 works on one layer of the model at a time and weights are streamed in as needed, hence the name – Weight Streaming. This model provides us with over 100x larger aggregate…"
+    },
+    {
+      "id": "3fd4ff6ac82057c8",
+      "source_id": "cerebras",
+      "source_name": "Cerebras",
+      "url": "https://www.cerebras.ai/blog/cerebras-software-platform-r1.7-is-out",
+      "title": "Cerebras Software Platform R1.7 is Out! - Cerebras",
+      "summary": "Our new release expands PyTorch support, releases code repositories for a range of extreme-scale GPT-style models, and introduces unique computer vision capabilities.",
+      "published_at": "2026-12-31T00:35:18Z",
+      "first_seen": "2026-12-31T20:49:16Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "The Cerebras team is extremely excited to announce the release of version 1.7 of the Cerebras Software Platform, CSoft . In this release, we introduce support for unique, high-resolution computer vision (CV) models, deliver performance improvements for GPT-style models, and enable training with sparse weights. Additionally, we expand our support for the popular machine learning framework PyTorch as well as novel weight-streaming execution mode. In this release, we introduce unique support for 2D segmentation with UNet. This is unique because we support images up to 5K x 5K pixels without tiling. This is a much larger image size than can be supported out-of-the-box on GPUs today. Objects may not be visible or may be blurred at lower resolutions, reducing the quality of a model and its ability to produce accurate results. Training on higher-resolution images with a Cerebras Wafer-Scale Cluster unlocks the ability to build high-quality models that are able to achieve what was previously impossible. Learn more about what high-resolution… In this release, we extend the availability of large language models for PyTorch. Now, GPT-J and GPT-3 models up to 20B parameters are supported in PyTorch and can be accessed by navigating our Model Zoo. For the comprehensive list of the GPT models we’ve made available in this release, please see the table below. Additionally, we improved the performance of GPT-style models by up to 1.5x compared to our previous release. This is a major increase in performance that you can benefit from simply by upgrading! At NeurIPS 2022, we announced that…"
+    },
+    {
+      "id": "b887d1872fd011ff",
+      "source_id": "cerebras",
+      "source_name": "Cerebras",
+      "url": "https://www.cerebras.ai/blog/cerebras-software-platform-r1.2-is-out",
+      "title": "Cerebras Software Platform R1.2 is Out! - Cerebras",
+      "summary": "Our new release expands PyTorch support and unlocks Cerebras Weight-Streaming for extreme-scale models.",
+      "published_at": "2026-12-31T00:35:18Z",
+      "first_seen": "2026-12-31T20:49:16Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Saumya Satish, Sr Product Manager, ML Software | April 13, 2022 The Cerebras team is extremely excited to announce the release of version 1.2 of the Cerebras Software Platform, CSoft . In this release we provide expanded support for the popular machine learning framework PyTorch and deliver our groundbreaking “ Weight Streaming ” execution mode to give users early access to high performance on extreme-scale models with billions or even trillions of parameters. The Cerebras CS-2 system is powered by the Wafer-Scale Engine (WSE-2), the fastest AI processor ever built, packing the computing power of hundreds of GPUs into a single machine that is as easy to program as a laptop. By coupling that performance with the developer-friendly features PyTorch, CSoft 1.2 gives our large and growing PyTorch developer community a powerful set of tools to make new breakthroughs in AI. In CSoft 1.2, we extended support for PyTorch 1.10.2 using a lazy tensor backend with XLA to capture and optimally map full model graphs onto the WSE-2. For users, our PyTorch interface uses simple custom class APIs that let developers easily run their models on the CS-2, with only a few lines of code. This release supports training, eval, and fine-tuning for a rich set of Natural Language Processing (NLP) models such as BERT and its variants, GPT2, Transformers, T5, and more with orders of magnitude higher performance than clusters of traditional hardware. To peek inside our approach to PyTorch integration, read this blog by Emad Barsoum, Cerebras’ Senior Director of AI Frameworks. In that post, Emad…"
+    },
+    {
+      "id": "b81a0c5a248be640",
+      "source_id": "cerebras",
+      "source_name": "Cerebras",
+      "url": "https://www.cerebras.ai/blog/cerebras-makes-it-easy-to-harness-the-predictive-power-of-gpt-j",
+      "title": "Cerebras Makes It Easy to Harness the Predictive Power of GPT-J",
+      "summary": "A few years ago, we thought autoregressive natural language processing models with 100 million parameters were massive. Now, Cerebras makes it not just possible, but easy, to continuously train and fine-tune the powerful open source GPT-J model with six billion parameters on a single device. In this article, I’ll examine why these models are so exciting, how GPT-J works and just how simple it is to train it using a…",
+      "published_at": "2026-12-31T00:35:18Z",
+      "first_seen": "2026-12-31T20:49:16Z",
+      "label": "infra",
+      "topics": [
+        "training"
+      ],
+      "excerpt": "Sections: The rise of large language models | GPT-J in more detail | Use cases | Fine-tuning GPT-J made easy for the first time with Cerebras | Conclusion A few years ago, we thought autoregressive natural language processing models with 100 million parameters were massive. Now, Cerebras makes it not just possible, but easy, to continuously train and fine-tune the powerful open source GPT-J model with six billion parameters on a single device. In this article, I’ll examine why these models are so exciting, how GPT-J works and just how simple it is to train it using a single Cerebras CS-2 system. Over the past several years we’ve observed exponential growth of Natural Language Processing (NLP) models trained in a self-supervised manner, with massive volumes of unlabeled data (Figure 1). From GPT-1 to BERT to GPT-2 to T5 , GPT-3 , GPT-J , GPT-NeoX and MT-NLG , the number of parameters has exploded from hundreds of thousands to hundreds of billions. These models demonstrate an ability to perform amazingly well on a wide variety of NLP tasks, such as long document summarization, sentiment analysis, and question answering, to name just a few. Figure 1. Chart showing exponential growth in compute intensity for NLP models. X axis shows model memory requirement in Gigabytes. Model memory requirement is estimated assuming 16 bytes per parameter, typical for mixed precision training with Adam optimizer. Total compute requirement is estimated based on compute required to process a single training sample and reported total number of samples used to train these models. A typical…"
+    },
+    {
+      "id": "69095fd7a4606d48",
+      "source_id": "cerebras",
+      "source_name": "Cerebras",
+      "url": "https://www.cerebras.ai/blog/accelerating-llm-training-with-variable-sparse-pre-training-and-dense-fine-tuning",
+      "title": "Accelerating Large Language Model Training with Variable Sparse Pre-training and Dense Fine-tuning - Cerebras",
+      "summary": "We reduced pre-training FLOPs by 64% using sparsity. To the best of our knowledge, this is the largest GPT model trained with unstructured weight sparsity while matching the quality of dense training.",
+      "published_at": "2026-12-31T00:35:18Z",
+      "first_seen": "2026-12-31T20:49:16Z",
+      "label": "infra",
+      "topics": [
+        "training",
+        "inference"
+      ],
+      "excerpt": "Sections: Abstract | Introduction | Variable Sparse Pre-training and Dense Fine-tuning | Experiments and Results | Variable SPDF improves over SPDF for Better Downstream Performance | Scaling Variable SPDF to 6.7B parameters | Push Button Software for Variable SPDF Training | Conclusion The growing commercialization of large language models for myriad tasks such as text generation, retrieval-augmented search, etc., is leading to an exponential growth in training new language models. As models and datasets sizes scale, the ability to reduce the prohibitive costs of training is a fundamental enabler. At Cerebras, we believe unstructured sparsity is the answer for lowering the compute for training foundation models. With the Cerebras CS-2’s unique ability to accelerate large language models with unstructured sparsity, co-designed with our in-house sparse training algorithms, we… This work extends our SPDF: Sparse Pre-training and Dense Fine-tuning framework to incorporate better task-agnostic representations using Variable Sparsity. Our new framework, Variable SPDF , can be incorporated into any existing GPT model development lifecycle, agnostic of model architecture, datasets, and training setups. We show that by applying the Variable SPDF framework, we can match the downstream metrics of a 6.7 billion parameter, dense GPT model while using 64% fewer FLOPs for pre-training. Large Language Models (LLMs) are becoming ubiquitous and powering a new wave of AI assistants such as Chat-GPT , Claude , and Pi . Training these models involves a long, compute-intensive pre-training…"
+    },
+    {
+      "id": "3c3e191b7c6bb30c",
+      "source_id": "cerebras",
+      "source_name": "Cerebras",
+      "url": "https://www.cerebras.ai/blog/multimodal-machine-learning-for-government",
+      "title": "Multimodal Machine Learning for Government - Cerebras",
+      "summary": "Strategic decision-makers aren’t just challenged by too-little data. Today, the problem of too much data can be an equally critical problem. As the total amount of available information grows, processing and using this information effectively is more challenging and critical than ever before.",
+      "published_at": "2026-12-31T00:28:21Z",
+      "first_seen": "2026-12-31T20:49:16Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: Multimodal Data | Multimodal Machine Learning | The Cerebras Systems Approach Author: Jeff Forte, VP of Federal Sales, Cerebras Systems Strategic decision-makers aren’t just challenged by too-little data. Today, the problem of too much data can be an equally critical problem. As the total amount of available information grows, processing and using this information effectively is more challenging and critical than ever before. The Department of Defense and U.S. Intelligence agencies are often tasked with analyzing information gathered from multiple sources. The ability to sort and process this data into actionable intelligence is what allows intelligence analysts and military forces to act with confidence. Analyzing these disparate streams of data quickly enough to provide useful insights is challenging, but a data processing technique known as multimodal machine learning can provide a solution to this problem. Modality refers to the way that something is experienced. We observe the world through sounds, smells, tastes, and more. Much of human learning is multimodal. Students in a classroom may consult pictures in a textbook while simultaneously listening to a teacher or lecturer. A person watching a weather report learns by listening to the forecaster and by consulting the displayed weather map. In AI research, learning is considered multimodal when it contains multiple different types of data for the machine to learn from and cross-reference. Multimodal learning is easy for humans, but not so easy for machines. In order for multimodal machine learning to be…"
+    },
+    {
+      "id": "65801d4de957fe14",
+      "source_id": "cerebras",
+      "source_name": "Cerebras",
+      "url": "https://www.cerebras.ai/blog/sc22-is-a-wrap",
+      "title": "SC22 is a Wrap! - Cerebras",
+      "summary": "At this year’s supercomputing show in Dallas, we announced a groundbreaking AI supercomputer, we talked ourselves hoarse, and we won awards!",
+      "published_at": "2026-12-31T00:27:16Z",
+      "first_seen": "2026-12-31T20:49:16Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: Big News | The Exhibition | Making Compute-Bound HPC Possible | Speaking of Prizes… With a highly successful SC22 conference in the rear-view mirror, I thought it was worth reflecting (sorry) on some of the highlights. In brief, we announced Andromeda , our groundbreaking AI supercomputer, we talked ourselves hoarse, and we won awards! For less brevity, read on. Backing up a bit, we recently unveiled the Cerebras Wafer-Scale Cluster , which brings our novel weight-streaming technology to life. We can seamlessly combine many CS-2 systems – each of which already packs a cluster’s worth of AI and HPC compute onto one enormous chip – into clusters of arbitrary size. This technology has two features rare in this industry: no distributed programming and near-linear performance scaling. As the exhibition opened, we introduced the world to Andromeda , the biggest Cerebras Cluster to date and one of the largest AI supercomputers ever built. Its 16 CS-2 nodes combine for a mind-boggling 13.5 million AI compute cores delivering more than an exaFLOP of sparse AI compute! And the performance results prove beyond doubt that weight-streaming works, and works at massive scale. Customers and academic researchers are already running real workloads and deriving value from Andromeda’s extraordinary capabilities. If you have an “impossible” problem, we can help . Not surprisingly, Andromeda caused something of stir, generating lots of top-tier press coverage, including articles from Ars Technica , The Register , Reuters and HPCWire . Andromeda also featured heavily in our booth…"
+    },
+    {
+      "id": "ded0936b938e5538",
+      "source_id": "nebius",
+      "source_name": "Nebius",
+      "url": "https://nebius.com/blog/posts/token-factory-2026",
+      "title": "2026. The year of tokens.",
+      "summary": "An AI agent could spend much of a task waiting for the next model response. In our first full year at Nebius Token Factory, we changed how we served open models to shorten those waits.",
+      "published_at": "2026-12-31T00:00:00Z",
+      "first_seen": "2026-12-31T20:49:16Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: We took three open models live in one week | Why AI teams chose Token Factory for managed inference | We used smaller models to speed up replies | How we shared GPU time across agents | What our benchmarks left out | What we’re asking going into 2027 | Explore Nebius Token Factory A little over a year ago, in November 2025, we launched Nebius Token Factory . We built it so teams could choose an open model, adapt it to their data, and run it in production while we managed the infrastructure. Over the next year, the mix of work arriving at inference providers changed. In the week of December 1, 2025, open-weight models handled 31% of tokens on OpenRouter . By the week of November 23, 2026, that share had climbed to 78%. OpenRouter also attributed a growing share of tokens to agents, up from about a fifth in December 2025 to 79% in November 2026. Those two shifts shaped our first full year. We worked with labs to serve new open-weight models on release day. And we changed how we served them to cut the time agents spent waiting between steps. Try it for yourself on Nebius Token Factory . Early in 2026, we added MiniMax M2.1, Kimi K2.5, GLM-5 , and NVIDIA Nemotron 3 Super . In July, we brought Moonshot AI’s Kimi K3 to Token Factory on release day. In one week in October, we served three open-weight models from US labs on their respective release days. Developers could try all three through the same OpenAI-compatible API. Reflection’s Beam let developers adjust how much reasoning to spend on a bug. Meta’s Muse Spark Open could read a screenshot of a broken interface…"
+    },
+    {
+      "id": "6e46d20462fb7841",
+      "source_id": "e2b",
+      "source_name": "E2B",
+      "url": "https://e2b.dev/resources/e2b-vs-modal-for-ai-agents",
+      "title": "E2B vs. Modal for AI Agents",
+      "summary": "Compare E2B and Modal for AI agents across pause and resume with live memory, Firecracker microVM vs. gVisor isolation, BYOC deployment, concurrency, and billing.",
+      "published_at": "2026-12-31T00:00:00Z",
+      "first_seen": "2026-12-31T20:49:16Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: E2B vs. Modal at a glance | What survives a pause on E2B and Modal | How long each platform retains sandbox state | How long an E2B sandbox can run between pauses | Testing sandbox identity and process continuity on E2B vs. Modal | Can you run E2B or Modal in your own cloud? | How does E2B isolate agent code vs. Modal? | Can an agent define its own environment? E2B is a cloud platform that lets AI agents run code in isolated sandboxes. Each sandbox runs in its own Firecracker microVM , where an agent can install packages, process files and run applications. E2B is the best fit for agents that need to pause and resume with live memory. An agent waiting for human approval can pause its sandbox and later resume under the same ID with its files, running processes and memory intact. Paused sandboxes have no default expiry. Modal memory snapshots also preserve running processes, but they expire after seven days and restore into a new sandbox. E2B lets AI agents pause and resume work in the same sandbox across sessions. A full pause preserves the sandbox ID, files, running processes and memory. Agents can wait for human approval, external systems or new instructions without incurring compute charges or having to repeat completed work. By default, E2B retains a paused sandbox until you delete it. Applications can resume a paused E2B sandbox by calling Sandbox.connect() with its original ID. Each pause and resume resets the continuous runtime limit. Connecting to an already running sandbox can extend its timeout without resetting that limit. Modal offers two features for…"
+    },
     {
       "id": "6d409c74289ce275",
       "source_id": "baseten",
@@ -7375,6 +7601,19 @@
       "excerpt": "Sections: How should ads work in agentic chat? | Conversation memory, without influencing ChatGPT answers | An LLM interprets conversations and calls tools | How the orchestrator calls ad tools in an agentic loop | Preparing retrieval queries that capture intent | Retrieving possible ads | Filtering ineligible candidates | Evaluating relevance and quality By Ritendra Datta and Karthik Gopalratnam, Members of Technical Staff Traditional advertising systems are built to respond to discrete units of user intent. A user searches for or views something online, the ads system receives those queries and page views as events, and the system looks for matching ads based on those events. Building an ads stack for ChatGPT was different: user intent develops across conversations and shifts over multiple turns of a conversation, sometimes without a fitting advertising moment. To support this new paradigm, we built a bespoke ads delivery system. This new type of ad stack is based on a custom, post-trained frontier LLM that… Our ads system supports the nuance of evolving user goals by making three key design decisions: 1) implementing stateful ads sessions, meaning information is remembered across turns of a conversation and across multiple conversations, 2) relying on a custom, post-trained LLM that uses a tool call architecture to interpret a conversation’s context and underlying intent, and then effectively select, rank, and deliver ads, and 3) running the ads selection process separately from ChatGPT’s answer generation, in its own service, to keep ads from influencing answers and…"
     },
     {
+      "id": "17df05176d894256",
+      "source_id": "vllm",
+      "source_name": "vLLM Blog",
+      "url": "https://vllm.ai/blog/2026-10-21-flint",
+      "title": "Day-0 Support for Flint on vLLM",
+      "summary": "vLLM supports both Flint checkpoints (40B total, 2.5B active) from day 0, decoding a single request at about 500 tokens/s on one GPU.",
+      "published_at": "2026-10-21T00:00:00Z",
+      "first_seen": "2026-12-31T20:49:16Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: Quick start | Model architecture | Optimizations | Usage notes vLLM supports Recursive's Flint from day 0 . Both its NVFP4 and BF16 checkpoints run on a single GPU, and a single request decodes at about 500 tokens/s on one GB200, even with 100K tokens of context. Flint is a 40B-parameter MoE that activates only about 2.5B parameters per token, with sliding-window attention in most layers and a 262K-token context. It ships as two separate checkpoints: NVFP4 (quantization-aware trained) and BF16. The day-0 Docker image vllm/vllm-openai:flint (x86_64 and arm64, CUDA 13.0) has Flint support built in: Flint support is being merged into vLLM ( #62938 ). With a vLLM build that includes it, serve the same way: Flint is a 49-layer pre-norm MoE with hidden size 2048. What sets it apart is how little of it looks at the whole context. Figure 1: Flint's layer stack and its two sublayers. Gold marks what differs from a standard pre-norm MoE. Open it full-screen . The NVFP4 checkpoint is a GGUF file whose blocks are NVIDIA's NVFP4 format in a different byte order. vLLM repacks it losslessly at load time and runs it weight-only (W4A16), with BF16 activations and KV cache, as Recursive's reference implementation does. Every Flint kernel follows the reference's rounding points, and accuracy matches it on GSM8K, GPQA-Diamond, long-context MRCR and a tool-calling suite. Our first implementation, built from vLLM's stock layers, was slow at small batch sizes: a decode step ran 1,096 kernels, many of them tuned for much larger batches. We replaced them with Flint-specific kernels one…"
+    },
+    {
       "id": "d470eee4777805d8",
       "source_id": "nebius",
       "source_name": "Nebius",
@@ -7454,22 +7693,6 @@
       "label": "drop",
       "topics": [],
       "excerpt": "Sections: Crusoe Spark: Modular AI factories leading the next generation of AI infrastructure | Crusoe joins the NVIDIA DSX POD design partner ecosystem | Up the stack: Crusoe supports models across the lifecycle | Crusoe Cloud adds physical AI capabilities | Visit Crusoe at GTC Berlin | Frequently asked questions | What does a modular data center do? | How quickly can a data center be built? At NVIDIA GTC Berlin, Crusoe introduced Crusoe Spark™ Liquid, a liquid-cooled modular AI factory with 5x the compute density of air-cooled Crusoe Spark. Crusoe also joined the NVIDIA DSX POD design partner ecosystem and opened private previews of Crusoe Managed RL and Crusoe Managed MLflow. Agentic AI and open models top the agenda at NVIDIA GTC Berlin, and one force drives both: inference demand now grows faster than traditional data center construction can match. Teams that run inference in production need more compute. More compute alone falls short. Customers require more than basic access to bare metal compute capacity. Many sophisticated users expect compute capacity enabled by managed AI services, so that teams can immediately move from capacity availability to active inference. This expectation requires control of every layer of the stack, and Crusoe built a vertically integrated approach to AI infrastructure for exactly that reason. Because Crusoe owns each layer, customers receive a single platform instead of separate components to stitch together. This approach delivers faster time to production… Today in Berlin, Crusoe announces several new capabilities that help customers…"
-    },
-    {
-      "id": "2f375244a117b011",
-      "source_id": "vllm",
-      "source_name": "vLLM Blog",
-      "url": "https://vllm.ai/blog/2026-10-21-humming",
-      "title": "Announcing Humming: Fast, Flexible Kernels for Quantized Inference",
-      "summary": "Introducing Humming, a quantized inference kernel library from Ant Group and the vLLM community, with broad GPU and quantization support, dense and MoE performance results, and vLLM integration.",
-      "published_at": "2026-10-21T00:00:00Z",
-      "first_seen": "2026-11-15T07:01:16Z",
-      "label": "infra",
-      "topics": [
-        "inference",
-        "hardware"
-      ],
-      "excerpt": "Sections: Background | General-Purpose Architecture | A Unified Quantization Representation | Tuning and JIT Compilation for Each Workload | Shared CUDA Components Across Formats and Architectures | Performance Tuning Based on Device Parameters | Results | Broad Device Support Ant Group and the vLLM community are open-sourcing Humming, a general-purpose, high-performance kernel library for quantized inference. Humming offers the following features: As models and inference workloads grow, memory capacity, memory bandwidth, and compute costs increasingly constrain deployment. This is especially apparent in MoE models: each token activates only a subset of experts, but the full set of weights still needs to be stored. DeepSeek-V3, for example, has 671 billion parameters, with 37 billion activated per token. Quantization lowers the precision of weights and activations to reduce memory usage and data movement, and can also improve compute efficiency. Quantization requirements vary across models and GPU generations. Common configurations include WNA16, W8A8, W4A8, and W4A4, where W and A specify weight and activation bit widths, and N denotes a variable weight bit width. Even at the same precision, schemes such as INT4 and NVFP4 differ in numeric format and scaling. Scaling granularity, scale representation, group size, and symmetric or asymmetric quantization further expand the configuration space. These storage and compute savings only translate into lower latency and higher throughput with efficient kernels. Prefill, decode, and varying MoE expert loads place different…"
     },
     {
       "id": "8037b2994667ee7e",
@@ -9622,17 +9845,17 @@
       "excerpt": "Sections: The challenge | Isolating thousands of RL rollouts | Latency is a GPU bill | Build vs. buy on Firecracker | The solution | Cutting cold-start and command latency | Driving faster startup with snapshots | Developer experience for humans and agents Paper Instruments trains frontier models to do knowledge work: consulting, finance, investment banking, and law. They partnered with Perplexity to develop DRACO , a benchmark for its flagship Advanced Deep Research product. Most recently, they released DiligenceBench with Thoughtful Lab, which is a benchmark that grades agents against equity-research tasks with rubrics built from thousands of weighted criteria. Training frontier models against these benchmarks requires infrastructure that can scale. In practice, that means running thousands of concurrent rollouts, each one with an agent operating on its own file system and external application state over many steps. These rollouts need to be isolated from each other to keep training signals clean. Additionally, the data generated by rollouts (the agent's actions, file changes, intermediate outputs, rewards/grades from the benchmark rubrics) is wired directly into the pipeline in a structured and traceable way so that there is visibility into how… Each RL rollout needs its own file system and persistent state for the length of the trajectory, and it’s important that the solver and the grader are completely isolated from one another to prevent reward hacking. Additionally, rollouts running in parallel must not affect each other. Cross-contamination between rollouts, or…"
     },
     {
-      "id": "f6cd74a89140bcbf",
+      "id": "4f36a747f32bfbac",
       "source_id": "modal",
       "source_name": "Modal Blog",
-      "url": "https://modal.com/customers/botika-case-study",
-      "title": "How Botika runs full-stack generative AI on Modal",
-      "summary": "Botika is building the next generation of tooling for agentic e-commerce brands, backed by a fleet of custom models trained and served on Modal.",
+      "url": "https://modal.com/blog/modal-europe-expansion",
+      "title": "Modal is expanding in Europe with our new London office",
+      "summary": "We’re very excited to announce that Modal is opening a London office. It’s our second in Europe, and the beginning of a much larger investment in the region. Europe has incredible talent, amazing startups, and tons of potential for us.",
       "published_at": "2026-09-02T00:00:00Z",
-      "first_seen": "2026-12-24T19:51:26Z",
+      "first_seen": "2026-12-31T20:49:16Z",
       "label": "drop",
       "topics": [],
-      "excerpt": "Sections: In search of a cloud built for AI workloads | A 100-terabyte data pipeline with no orchestrator | Enabling rapid cutting edge research | Inference that scales with demand | The cloud that gets out of the way Botika builds agentic e-commerce teams that automate visual production for global fashion brands. Powered by custom models researched and trained in-house, Botika handles the entire pipeline - from 4K image generation to real-time personalization at scale. Behind that product is a full-stack AI operation: proprietary foundation models with tens of billions of parameters, a data pipeline processing a 100-terabyte image dataset, and roughly 15 models serving production inference. All of it runs on Modal. Dagan and his co-founder started building in generative AI in 2018, years before the tooling existed to support it. So they built the tooling themselves: node autoscaling, cold start mitigation, Docker image optimization, GPU fleet management. In 2023, Dagan went looking for something better. He evaluated the major GPU cloud options and found them either too rigid or too custom. Then he spotted Modal on an AI infrastructure landscape chart, the one name he didn't recognize, and asked for beta access. Now, Botika runs an end-to-end operation on Modal, from their data pipeline to production inference. Botika's data pipeline turns raw fashion imagery into training data: generating features, filtering, tagging, clustering, and aggregating across dozens of steps. It runs about a dozen different AI models, from open-source VLMs doing zero-shot tagging to classifiers…"
+      "excerpt": "Sections: We have actually been in Europe for a while! | We're getting even more Europe-pilled today | The most ambitious teams run on Modal | We'd love to meet other Europeans! We’re very excited to announce that Modal is opening a London office. It’s our second in Europe, and the beginning of a much larger investment in the region. Europe has incredible talent, amazing startups, and tons of potential for us. Modal has actually been transatlantic for a long time. I grew up in Stockholm, Sweden, went to school there, started my career at Spotify, and moved to the US relatively late in life. At Spotify, I built the recommendation system, used by hundreds of millions of users every day. I also saw Spotify growing from an obscure startup in Stockholm to a massive global public company. Since the very early days of Modal, we had engineers in Stockholm. Over the years, the team has snowballed to almost 20 people. They build some very core foundational parts of Modal, including our custom file system and big parts of the Sandboxes product. We’re now expanding to London as well! Hugh Killingbeck-Jones has joined us as VP EMEA to build out our GTM teams in London, covering startups and enterprises. We think London is the AI capital of Europe, and over time this office will grow to include engineering and other functions too. We’ve seen the new generation of European AI companies take on the hardest problems in their industries across robotics, biotech, health, legal, fintech and build for a global market from the outset. There are so many incredibly ambitious companies, and we…"
     },
     {
       "id": "18f031730df125ba",
@@ -11366,32 +11589,6 @@
       "excerpt": "Sections: Serve SOTA MoEs on Modular Cloud | MAX: New models, more capabilities, faster bring-up | Agentic model bring-up with modular/skills | Mojo 1.0 beta 2: stabilizing on path to release | Get started with 26.4 Modular 26.4 brings state-of-the-art mixture-of-experts (MoE) serving to Modular Cloud, expands MAX support for the newest open-weight models, and takes another step toward Mojo 1.0. Modular Cloud is expanding and now supports the latest frontier models such as MiniMax M3 , GLM 5.2 , and Kimi 2.7 . Modular Cloud is built on top of the 26.4 release which adds support for new model architectures, enhances quantization and speculative decoding capabilities, improves OpenAI API compatibility, extends Apple silicon GPU support, and makes MAX more accessible via modular/skills for agentic model bring-up. All frontier models today are MoE based. The MoE architecture means that while the model is large (in the hundreds of billions or trillions of parameters), only a few of those parameters are active at any time. This sparse activation is further extended by relying on sparse activations of KVCache blocks. The large size and sparsity makes these models more difficult to serve, since it requires cross stack optimizations from the cloud to the kernels. In Modular Cloud we've carefully tuned modules such as Gemma 4, Deepseek, GLM, MiniMax, and Kimi to ensure peak performance of these models. New MoE models available through Modular Cloud include: Modular Cloud gives you access to 500+ model architectures for different use cases from agentic coding, multi-turn chat, to…"
     },
     {
-      "id": "d7ab95af6a2756aa",
-      "source_id": "cerebras",
-      "source_name": "Cerebras",
-      "url": "https://www.cerebras.ai/blog/which-is-faster-gemini-3-5-flash-or-kimi-k2-6-on-cerebras",
-      "title": "Which is faster: Gemini 3.5 Flash or Kimi K2.6 on Cerebras",
-      "summary": "Kimi K2.6 on Cerebras matches Gemini 3.5 Flash in intelligence while delivering 5× faster output, lower latency, and open-weight flexibility.",
-      "published_at": "2026-06-17T21:56:06Z",
-      "first_seen": "2026-11-22T00:14:30Z",
-      "label": "drop",
-      "topics": [],
-      "excerpt": "Sections: Intelligence | End to End Response | Latency | Open vs. closed | Conclusion At Google I/O 2026, Google did something unconventional. Instead of launching a new flagship model centered on intelligence, it launched Gemini 3.5 Flash, a model designed first and foremost for speed. As models have become capable of taking on more complex coding tasks, the time required to complete a prompt has grown from seconds to minutes, sometimes stretching to hours. As a result, developers are looking for faster inference options. Earlier this year both OpenAI and Anthropic launched high speed variants of their leading models, priced 3x higher than the base model. Google has now joined them, making speed the headline feature rather than an afterthought. Cerebras is the recognized leader in high speed inference, setting speed records across OpenAI, Kimi, GLM, and Qwen model families. Today we put Google’s fastest model head-to-head against Kimi K2.6 running on Cerebras to see which inference provider can complete tasks the fastest. Kimi K2.6 is a one-trillion-parameter Mixture-of-Experts model from Moonshot AI, with 32 billion parameters active per token. It is the leading open-weight model among highly capable peers including MiMo V2.5, DeepSeek V4, and GLM-5.1. It is especially popular for coding and is notably used as the base model for Cursor’s Composer 2.5. Gemini 3.5 Flash, by contrast, is a closed model of undisclosed size, designed to run on Google's TPU. Slightly less intelligent than Gemini 3.1 Pro, it is designed first and foremost for speed. Gemini 3.5 Flash and Kimi…"
-    },
-    {
-      "id": "1833470619fcd3e1",
-      "source_id": "cerebras",
-      "source_name": "Cerebras",
-      "url": "https://www.cerebras.ai/blog/the-economics-of-ai-reasoning",
-      "title": "The Economics of AI Reasoning",
-      "summary": "Reasoning boosts AI accuracy, but at a steep cost. Explore test-time compute, agent performance, speed tradeoffs, and when thinking hurts.",
-      "published_at": "2026-06-17T21:54:50Z",
-      "first_seen": "2026-11-22T00:14:30Z",
-      "label": "drop",
-      "topics": [],
-      "excerpt": "Sections: What are the different types of reasoning | What is reasoning good for? | How much do most sessions benefit from reasoning? | Less Reasoning More Speed In 2024, o1, the world's first reasoning model, was released to the public by OpenAI, shortly followed by DeepSeek-R1 and o3. By 2025, almost every single model, regardless of where it had been developed or whether it was open or not, had support for reasoning. Reasoning, \"thinking,\" \"curfuffling,\" and \"cooking,\" were a force multiplier early on when LLMs were still discovering tool use. O1 and O3 were capable of crunching on problems for hours before returning mostly accurate responses. The technical term is \" test-time compute ,\" essentially expending more computer processing time to increase the accuracy of the output, the model will produce tokens arguing with, and questioning itself before giving the user an answer. During this same time period, benchmarks started saturating, AI had gotten better at structured outputs: \"tool calling,\" and the frontier had shifted towards agents that must act on your behalf and away from chat-like experiences. Agentic trajectories value the model's ability to quickly and precisely chain tool calls, and sometimes reasoning gets in the way of that. The longer a model thinks, the less space it has to tool call before compacting. Given how much progress we had in a single year, determining the cost of reasoning and it’s effect on performance won’t be so straight forward. An LLM can increase its own accuracy by using more compute during runtime. It does so by generating tokens…"
-    },
-    {
       "id": "9c0d5057b8302233",
       "source_id": "modular",
       "source_name": "Modular Blog",
@@ -11514,21 +11711,6 @@
       "excerpt": "Sections: The five stages | Plugins can compose, but algorithms can't | Typed state between plugins | Validation at build time | The Selector / Workflow / Executor split | The execution layer: multi-step coordination | Adding a new behavior | Three layers, one framework In Part 2 of this series, we built a data structure that can query which pods have the user’s KVCache blocks in microseconds for every request. This post goes beyond the cluster and cache state to explain how Modular Cloud generates routing decisions and dispatches them across pods. Most routing stacks ship with a fixed set of algorithms: round-robin, least-requests, consistent hashing, etc. These are generally independent implementations rather than composable components. As a result, when a customer asks for \"consistent hashing with a concurrency cap\" or \"cache-aware with session stickiness,\" it requires adding a new algorithm from scratch. Disaggregated prefill/decode increases this proliferation. Every variant traditionally has its own HTTP handler, discovery logic, proxy code, and session management. That requires hundreds of lines of additional plumbing per variant. Instead, Modular Cloud’s routing layer is built from a small number of stages where behaviors are expressed as composable plugins. New requirements can be satisfied with plugins, and new execution patterns are created by composing those plugins. Every routing decision in Modular Cloud goes through the same five stages, in the same order. Prepare → Filter → Score → Pick → Execute . Prepare enriches the routing context with whatever the…"
     },
     {
-      "id": "f434b221b0a6e366",
-      "source_id": "cerebras",
-      "source_name": "Cerebras",
-      "url": "https://www.cerebras.ai/blog/generating-beautiful-uis",
-      "title": "Generating Beautiful UIs",
-      "summary": "There’s an intuitive skepticism we have toward AI-generated work. We see it clearly in writing, where the patterns have gotten familiar and punctuation (the em dash — ) has become a universal signal that AI has been used. Design has lagged behind writing, but it’s catching up. Recent models can produce better UIs, yet it still requires heavy hand-holding and prompt “band-aids.” Overall, AI-generated designs often…",
-      "published_at": "2026-06-04T21:26:15Z",
-      "first_seen": "2026-11-22T00:20:37Z",
-      "label": "infra",
-      "topics": [
-        "agents"
-      ],
-      "excerpt": "Sections: Basic prompts produce boring outputs | What is different now? | Setting our intentions right from the start | The 8 Methods (and 3 Categories) | 1. Use shadcn/ui (and connect the MCP) | 2. Decide the design before touching code | 3. Make Tailwind say no | 4. Iterate with small changes There’s an intuitive skepticism we have toward AI-generated work. We see it clearly in writing, where the patterns have gotten familiar and punctuation (the em dash — ) has become a universal signal that AI has been used. Design has lagged behind writing, but it’s catching up. Recent models can produce better UIs, yet it still requires heavy hand-holding and prompt “band-aids.” Overall, AI-generated designs often lack that feeling of deep satisfaction, joy, or whimsy that human designers create. Media theorist Marshall McLuhan is often credited for his beliefs on the co-evolution of humans and tools: “we shape our tools, and thereafter our tools shape us.” Although AI can create superficially “beautiful” designs, they’re often shallow. When you give a model a generic prompt, you get a generic output. When your intentions lack direction, so will the result. For example, here’s a basic prompt we used: \"Hello! I want you to build me a website for my computer parts recommendation business, it should look nice, use dark mode.\" We see patterns in AI outputs much like we see patterns in writing. There are even guides, Signs of AI Writing that flag it. While testing generic prompts, we similarly developed a checklist of common AI-design “tells”: Despite these issues, meaningful advancements…"
-    },
-    {
       "id": "cfc2f6ac31efae01",
       "source_id": "primeintellect",
       "source_name": "Prime Intellect",
@@ -11583,19 +11765,6 @@
       "excerpt": "Sections: Trend 1: Agents are writing everything from kernels to systems | Modular’s Solution | Trend 2: KV cache became the dominant subsystem | Trend 3: Inference workloads are leveraging heterogeneous hardware MLSys 2026 provided an excellent overview of the current state of inference across research and industry. With six sessions on LLM serving this year (twice as many as last year) the program covered opportunities and challenges at the core of Modular’s mission. Modular was glad to sponsor the conference and our Chief Scientist Abdul Dakkak presented a lightning talk on the state-of-the-art performance of the Modular platform. Our team who attended MLSys noted three trends that stood out across the talks, posters, and keynotes. These are all topics that Modular has been addressing from first… Monday’s keynote set the tone. Mark Saroufim's When AI Starts Writing Systems Code showed examples of novice kernel developers using AI agents to write kernels that could place them near the top of competitive hackathons. He then comically undercut some of these agentic achievements by demonstrating how agents would cheat the benchmarks and optimize results that would never generalize outside of the test cases provided. Rather than waiting for a generation of agents that always play by the rules, Saroufim outlined the need for “zero trust” verification by creating comprehensive enough… Lidong Zhou's Tuesday keynote The Next Horizon of Systems: From MLSys to System Intelligence argued that the systems community needs to plan for AI agents as the primary authors of low-level…"
     },
     {
-      "id": "efb858fe89b703ac",
-      "source_id": "cerebras",
-      "source_name": "Cerebras",
-      "url": "https://www.cerebras.ai/blog/speedandaccuracyblog",
-      "title": "Why speed wins: faster inference is about more than just quicker answers–it’s the new path to accuracy",
-      "summary": "Watching extraordinary athletes compete at the Winter Olympic games in Milano-Cortina these last two weeks, is a reminder that world-class performance demands excellence across many fronts—and is hard to sustain indefinitely.",
-      "published_at": "2026-05-27T20:19:54Z",
-      "first_seen": "2026-11-22T00:14:30Z",
-      "label": "drop",
-      "topics": [],
-      "excerpt": "Sections: A paradigm shift for inference | Accuracy is still job 1 and inference speed is now a crucial lever | GenAI inference is sequential and memory-bandwidth bound | Fastest time-to-answer, peak accuracy, or somewhere in between | The journey to a new class of AI-powered applications Watching extraordinary athletes compete at the Winter Olympic games in Milano-Cortina these last two weeks, is a reminder that world-class performance demands excellence across many fronts—and is hard to sustain indefinitely. Biathlon, which originated in the 1700s as a race-and-shoot event between ski patrol units at the Sweden-Norway border, offers a particularly good example. Athletes cross-country ski at near-maximum effort and then immediately transition into target shooting. The sport doesn’t reward athletes who are “fast” or “accurate” in isolation—it crowns the best combination of skiing speed and marksmanship under fatigue, weather, and pressure. Raw speed is not only necessary to stay ahead of competitors, but also to provide enough margin to shoot clean and avoid costly time penalties. The sport is so demanding that even generational talents have an expiration date. For years, a common refrain was that if a model could output text faster than a person could read, speed stopped mattering. Speed was primarily a usability threshold: models had to be fast enough to feel interactive, especially as they grew more intelligent and complex. Better models drove more accurate answers, and infrastructure’s job was to keep pace—which it did reasonably well for a time. That all changed with…"
-    },
-    {
       "id": "9da64821c60f866d",
       "source_id": "openai-eng",
       "source_name": "OpenAI Engineering",
@@ -11609,19 +11778,6 @@
         "agents"
       ],
       "excerpt": "Sections: Measurable self-improvement | The problem | Our approach: a three-part loop | Rental property example | 1. A practitioner correction reveals a failure | 2. Product traces turn corrections into evals | 3. The finding becomes a hill to climb for Codex | How to use Codex to build this loop By Members of Technical Staff: Aravind Srinivasan & Samay Shamdasani (Thrive Holdings), Arthur Fernandes Araujo & John de Wasseige (OpenAI) How Thrive Holdings and OpenAI co-developed Tax AI for Crete accountants by fusing practitioner expertise with a Codex-driven loop Real-world systems behave differently in production than they do in a lab, breaking in ways that are hard to anticipate before deployment. Teams often discover those failures after launch, then spend weeks inspecting edge cases, adjusting prompts, and translating production feedback into durable product improvements. The feedback loop is manual and slow, and only improves when an engineer advances it. But today, with thoughtfully designed eval infrastructure, direct access to practitioners and real world environments, and the frontier agentic capabilities of Codex, you can build agents that… In this post, we’ll unpack how we used Codex to build this type of agent. Over the past six months, OpenAI forward deployed engineers and researchers along with Thrive Holdings’ engineers collaborated to build Tax AI alongside and for Crete ⁠ (opens in a new window) ’s network of 30+ accounting firms to help prepare increasingly complex tax returns. Instead of relying on engineers to find and fix each failure, Tax AI uses Codex…"
-    },
-    {
-      "id": "04721d9443e2e2c2",
-      "source_id": "cerebras",
-      "source_name": "Cerebras",
-      "url": "https://www.cerebras.ai/blog/what-is-sovereign-ai-and-how-cerebras-helps-nations",
-      "title": "What Is Sovereign AI—and How Cerebras Helps Nations",
-      "summary": "Sovereign AI is a nation’s ability to build, deploy, and govern AI on its own terms. It is about ensuring that the infrastructure, models, data practices, and institutions behind AI reflect national priorities, security requirements, and local languages and culture.",
-      "published_at": "2026-05-26T15:31:52Z",
-      "first_seen": "2026-11-22T00:14:30Z",
-      "label": "drop",
-      "topics": [],
-      "excerpt": "Sections: Sovereign AI is national capability | Why the conversation is accelerating now | Why speed is a sovereign advantage | Three nations are already turning to Cerebras for sovereign AI | United States: Genesis and DOE extend sovereign AI into science | UAE: G42 and MBZUAI show how sovereign models move from development to production | India: National-scale compute under Indian governance | What these efforts tell us Sovereign AI is a nation’s ability to build, deploy, and govern AI on its own terms. It is about ensuring that the infrastructure, models, data practices, and institutions behind AI reflect national priorities, security requirements, and local languages and culture. That is the idea behind Cerebras for Nations . When we launched the initiative this past November, we defined three pillars for sovereign AI: (1) AI supercomputers , (2) model co-development , and (3) local investment and partnership with local institutions to advance AI-related education, workforce development, and policy. Sovereignty, however, is not enough on its own. National AI systems should also enable rapid innovation, differentiation, and deployment at scale. For example, infrastructure should be of a scale sufficient for local teams to quickly iterate upon and train frontier-class models e.g. on local languages and domain-specific problems, enable fast inference to serve those and other models at scale, and sufficiently easy to deploy-operate-manage to work within national systems and governance. It is in these areas of scale, speed, and operations where Cerebras’ systems and our…"
     },
     {
       "id": "b57d588e91e22bb8",
@@ -11881,19 +12037,6 @@
       "excerpt": "Sections: Years of stateless routing | Where LLMs break the model | KV Cache State | Hardware Specialization | Conversation continuity | Multi-step execution | The three layers | Data Layer HTTP routing has been a solved problem for many years. Round-robin, consistent hashing, least-connections. Pick one, put it in front of a pool of identical servers, and the traffic spreads pretty evenly. The backends here aren't interchangeable web servers. They're GPU pods holding large, local KV caches in high-bandwidth, RAM or SSD memory. That state is expensive to rebuild, not uniformly available across the cluster, and often determines whether a request returns quickly or spends seconds recomputing previous work. Some pods might specialize in prefill, others in decode. Conversations typically stretch across requests. A single inference call sometimes needs two backends in sequence. The old assumptions about \"interchangeable backends\" and \"independent requests\" don't support these… Traditional routing is blind to all of this. It treats every backend as interchangeable, every request as independent, every pod as equally good. GPU pods are none of those things. They’re stateful, specialized and heterogeneous. Inference routing has to account for that. This is the first post in a three-part series about what routing has to become to handle inference workloads. Modular Cloud’s orchestration layer is built around this routing problem, and this series explains how it solves it. HTTP-era load balancing is built on a small menu of algorithms, each tuned to a specific deployment shape. They…"
     },
     {
-      "id": "90a51c4916d64486",
-      "source_id": "cerebras",
-      "source_name": "Cerebras",
-      "url": "https://www.cerebras.ai/blog/introducing-multi-lora-on-cerebras-inference",
-      "title": "Introducing Multi-LoRA on Cerebras Inference",
-      "summary": "Today, we are launching Multi-LoRA—multi-adapter support for Low-Rank Adaptation—on Cerebras Inference in private preview. Multi-LoRA lets teams use many LoRA adapters with a single shared base model, so they can specialize model behavior for different domains, tasks, customers, and workflows. It advances our mission of making Cerebras Inference the fastest and simplest way to run specialized AI applications.",
-      "published_at": "2026-05-07T02:10:42Z",
-      "first_seen": "2026-11-22T00:14:30Z",
-      "label": "drop",
-      "topics": [],
-      "excerpt": "Sections: How Multi-LoRA works on Cerebras Inference | Get started with Multi-LoRA on Cerebras Inference Today, we are launching Multi-LoRA—multi-adapter support for Low-Rank Adaptation—on Cerebras Inference in private preview. Multi-LoRA lets teams use many LoRA adapters with a single shared base model, so they can specialize model behavior for different domains, tasks, customers, and workflows. It advances our mission of making Cerebras Inference the fastest and simplest way to run specialized AI applications. LoRAs are lightweight adapters trained to specialize a base model. Instead of fine-tuning all of the base model’s parameters, teams train a much smaller set of adapter weights that can be applied at inference time. This makes specialization practical and cost efficient without requiring a separate full model for each variant. Cerebras Inference handles the serving infrastructure behind the endpoint. We manage the base model and adapter serving path, so teams can focus on building the application logic that routes each request to the right specialization. We provide fine grained LoRA support, giving users the ability to apply a different LoRA per request. With Multi-LoRA inference on Cerebras, you can: Coding agents are a natural fit for Multi-LoRA because they often need to support many kinds of specialization at once. A company may start with adapters for different languages, frameworks, and tasks. One adapter might specialize in Python backend services, with others focused on Rust, React, PyTorch, unit test generation, or docstring generation. This helps coding…"
-    },
-    {
       "id": "31d1f2e75e5800f2",
       "source_id": "primeintellect",
       "source_name": "Prime Intellect",
@@ -11934,32 +12077,6 @@
         "inference"
       ],
       "excerpt": "Sections: Mojo 1.0: now in beta! 🔥🔥🔥 | Introducing mojolang.org | Video Generation in MAX | MAX Framework | Unified, distributed-aware tensor | Additional highlights | Get started with 26.3 Surprise: Mojo 1.0 is officially in beta! Modular’s 26.3 release includes new features and modalities, but the headline is that we’ve officially hit beta for Mojo 1.0, with a clear plan to finalize Mojo 1.0 in the coming months. We share details below, alongside other key announcements in our 26.3 release including video generation in MAX with Wan 2.2 and MAX framework updates. Mojo is the foundation for everything we do at Modular, from pushing the state-of-the-art in kernel performance, to running on new and novel accelerator hardware. Back in December, we provided a roadmap to 1.0 for the Mojo language, and we’re now excited to announce that a beta for Mojo 1.0 is available today! Mojo 1.0 will be finalized later this year, along with opening the compiler and providing language stability. This marks the start of a new era for the language. You can now build your projects against known versions of Mojo and they won’t break on you tomorrow. The beta provides what we believe is a “feature complete” Mojo 1.0 language, but there’s a lot to be polished before final release. The 1.0 beta ships several features we've been working toward for a long time. Those include: We’re also introducing the successor to LayoutTensor, called TileTensor, that makes it even easier to write high-performance kernels. TileTensor makes memory layout a compile-time property of the tensor itself, so the swizzles…"
-    },
-    {
-      "id": "f0d2281413f84537",
-      "source_id": "cerebras",
-      "source_name": "Cerebras",
-      "url": "https://www.cerebras.ai/blog/case-study-cognition-x-cerebras",
-      "title": "Case Study - Cognition x Cerebras",
-      "summary": "Powered by Cerebras Inference, Cognition’s SWE-1.5 and the SWE-grep family deliver frontier-level coding performance up to 13x faster than general-purpose models—keeping developers in flow while they explore codebases, ship features, and debug complex systems",
-      "published_at": "2026-05-06T13:32:00Z",
-      "first_seen": "2026-11-22T00:14:30Z",
-      "label": "drop",
-      "topics": [],
-      "excerpt": "Sections: The Dawn of Real-Time Coding Agents | The Challenge | The Solution | Conclusion Powered by Cerebras Inference, Cognition's SWE-1.6 and the SWE-grep family deliver frontier-level coding performance up to ~5x faster than on GPU, with a smoother agent experience that keeps developers in flow while they explore codebases, ship features, and debug complex systems. AI is redefining software development, turning natural language prompts into working code. But for an AI coding assistant to be useful, it must feel instantaneous and handle large, complex projects seamlessly. Until now, AI coding on GPU meant frustrating delays - 20 to 30 second generation times that broke a developer's concentration. Even slight lags forced context-switching. Developers were stuck choosing between smaller, faster models that lacked skill and larger models that were too slow. The industry needed a solution that delivered more speed, consistency, and scale - without… Cognition co-designed its agents, models, and inference stack end-to-end, and chose Cerebras as the fastest inference provider to power the fast SWE-1.6 experience in Windsurf. SWE-1.6 is Cognition's latest model built for software engineering agents, optimized for both intelligence and model UX. It was post-trained from scratch to make the agent feel smoother to use in addition to improving raw coding capability. SWE-1.6 runs at up to 950 tokens/second on Windsurf's fast tier, powered by Cerebras - so developers no longer have to choose between 'thinks fast' and 'thinks well.' Developers can use SWE-1.6 to explore large…"
-    },
-    {
-      "id": "bb3f000de089bb19",
-      "source_id": "cerebras",
-      "source_name": "Cerebras",
-      "url": "https://www.cerebras.ai/blog/ecosystem",
-      "title": "Fast inference is going mainstream — the Cerebras ecosystem is scaling access",
-      "summary": "Ultra‑low‑latency inference is shifting from a differentiator to a key requirement for AI-powered applications. At the same time, access through the Cerebras ecosystem is expanding across models, clouds, and developer tooling.",
-      "published_at": "2026-05-05T20:17:51Z",
-      "first_seen": "2026-11-22T00:14:30Z",
-      "label": "drop",
-      "topics": [],
-      "excerpt": "Sections: The broadband moment for AI inference | Unmatched speed is the draw—but ecosystem scale drives adoption | Integrations: meeting developers where they already build | Learn More Ultra‑low‑latency inference is shifting from a differentiator to a key requirement for AI-powered applications. At the same time, access through the Cerebras ecosystem is expanding across models, clouds, and developer tooling. Fast inference is no longer a niche advantage; it is becoming foundational infrastructure. As low‑latency AI experiences move from demos into daily workflows, the industry is entering a new phase where latency directly determines which applications are viable. Recent announcements across the AI ecosystem make this shift unmistakable. Ultra‑low‑latency inference is now a platform priority, not a marginal optimization. When models respond instantly, users stay engaged longer, agents can reason in tighter loops, and entirely new classes of applications become possible. Cerebras has focused on low‑latency inference well before it became a platform priority. Breakthrough inference speed is the initial draw—but what is driving real adoption is how quickly Cerebras is turning that speed into something developers can actually use. Through a rapidly expanding ecosystem of models, clouds, and integrations, Cerebras is making low‑latency inference broadly accessible, not just technically impressive. Cerebras’ architecture removes the bottlenecks that traditionally slow inference by unifying massive compute, memory, and bandwidth on a single dinner‑plate‑sized chip: the…"
     },
     {
       "id": "a654fb66813e953f",
@@ -12005,23 +12122,6 @@
       "label": "drop",
       "topics": [],
       "excerpt": "Sections: Community Innovations | Modular Making Waves | Open Source Contributions | Modular News & Events: Stay Connected There was a lot to celebrate in April: the community shipped GPU renderers, FFmpeg bindings, raylib wrappers, BLAS routines, and a 2D graphics API, just to name a few. The team connected with tons of developers at AMD AI DevDay and our joint meetup with AMD, two new Modular offices opened on two different continents, and Gemma 4 launched with same-day support on NVIDIA and AMD. Here’s the April roundup. From GPU rendering to bioinformatics tooling to game dev bindings, here's what developers built with MAX and Mojo this month: 💡 Building something with MAX or Mojo? Share it in the Community Showcase and we may feature it here. If you've recently had your first PR merged, message Caroline Frasca in the forum to claim your Modular swag! Check out the recently merged contributions from our amazing community members: LLVM Dev Meeting 2026: Durable Infrastructure in the Agentic Era Nurturing the Modular ecosystem: the Modular Community Grant Program Signup to our Cloud Platform today to get started easily. Browse our model catalog, or deploy your own custom model"
-    },
-    {
-      "id": "e56381f5628c87bf",
-      "source_id": "cerebras",
-      "source_name": "Cerebras",
-      "url": "https://www.cerebras.ai/blog/moe-guide-why-moe",
-      "title": "MoE Fundamentals: Why Sparse Models Are the Future of AI",
-      "summary": "MoE models use under 10% of parameters per token—enabling trillion-parameter scaling without trillion-token compute. Discover how routing changes everything.",
-      "published_at": "2026-04-30T23:27:55Z",
-      "first_seen": "2026-11-22T00:14:30Z",
-      "label": "infra",
-      "topics": [
-        "inference",
-        "training",
-        "hardware"
-      ],
-      "excerpt": "Sections: Why Choose MoE | The Fundamentals of MoE | Citation | The MoE 101 Guide | Router Wars: Which MoE Routing Strategy Actually Works | Debugging Dead MoE Models: A Step-by-Step Guide | MoE at Scale: Making Sparse Models Fast on Real Hardware | MoE Math Demystified: What Does 8x7B Actually Mean? Here's a counterintuitive fact: The most powerful language models today use less than 10% of their parameters for any given token (Yang et al., 2025, DeepSeek-AI et al., 2024). This isn't a bug - it's the feature that makes trillion-parameter models possible. Why does this matter? We've hit a scaling wall. The progression from GPT-3's parameter scaling (Brown et al., 2020) to Chinchilla's compute-optimal ratios (Hoffmann et al., 2022) drove AI training compute up by a factor of 10^21 since AlexNet (Krizhevsky et al., 2012). But we can't just keep making models bigger forever - as we increase parameters, we need to proportionally increase compute. Eventually it becomes prohibitively expensive to train these models and impossible to sustain. Mixture-of-Experts (MoE) is the path forward. The key mechanism is conditional activation of parameters. While dense transformers activate all parameters for every token (often multiplying many weights by zero activations (Mirzadeh et al., 2023)), MoE models selectively route tokens to a subset of parameters, which allows us to increase total parameter count without a proportional increase in computations per token. Figure 1: Why MoE scales differently than dense models. Dense models compute efficiency hits diminishing returns when you add…"
     },
     {
       "id": "fe0469c88b613d19",
@@ -12084,19 +12184,6 @@
       "excerpt": "Sections: The ceiling of interactive coding agents | A shift in perspective | Turning our issue tracker into an agent orchestrator | An increase in exploration from working this way | Progress comes with new, different problems | Using Symphony to build Symphony | What’s next | Community shoutouts Six months ago, while working on an internal productivity tool, our team made a controversial (at the time) decision: we’d build our repo with no human-written code. Every line in our project repository had to be generated by Codex. To make that work, we redesigned our engineering workflow from the ground up. We built an agent-friendly repository, invested heavily in automated tests and guardrails, and treated Codex as a full-fledged teammate. We documented that journey in our previous blog post on harness engineering ⁠ . And it worked, but then we ran into the next bottleneck: context switching. To solve this new problem, we built a system called Symphony . Symphony ⁠ (opens in a new window) is an agent orchestrator that turns a project-management board like Linear into a control plane for coding agents. Every open task gets an agent, agents run continuously, and humans review the results. This post explains how we created Symphony—resulting in a 500% increase in landed pull requests on some teams—and how to use it to turn your own issue tracker into an always-on agent orchestrator. Even as they get easier to use, coding agents—whether accessed through web apps or CLI—are still interactive tools. As the scale of agentic work increased at OpenAI, we found a new kind of burden…"
     },
     {
-      "id": "53075f950a366e9b",
-      "source_id": "cerebras",
-      "source_name": "Cerebras",
-      "url": "https://www.cerebras.ai/blog/figma-multiagents",
-      "title": "Figma - MultiAgents",
-      "summary": "I have been toying around with agent orchestration for a while now. I’m currently running 10-20 agents around the clock.AI agents are now capable of bringing my ideas to life. Like many developers, I’ve been feeling the token anxiety . I can do much more now than ever before, and every time I have a spare minute I want to kick off another agent session. - I see a cool product I don’t want to pay for? Codex will…",
-      "published_at": "2026-04-23T17:17:38Z",
-      "first_seen": "2026-11-22T00:14:30Z",
-      "label": "drop",
-      "topics": [],
-      "excerpt": "Sections: Everything is easier now. | What’s the limit? | Codex + Figma - Dissolving work silos | What success looks like | Setting up Codex and Figma | Common issues. | 1. Figma Designs eat up a lot of context | 2. Porting designs takes so long. I have been toying around with agent orchestration for a while now. I’m currently running 10-20 agents around the clock.AI agents are now capable of bringing my ideas to life. Like many developers, I’ve been feeling the token anxiety . I can do much more now than ever before, and every time I have a spare minute I want to kick off another agent session. - I see a cool product I don’t want to pay for? Codex will build it for me. - I have a silly idea I want to see come to life? Codex will build it for me. - I get mildly annoyed doing the same thing over and over? Codex pls. If you have an army of infinitely patient, intelligent, and helpful agents waiting for your next command, why shouldn’t we take advantage of that? My career started off in web development, and back then, building a polished portfolio took weeks. I remember clearly when agentic engineering first started gaining popularity, people were able to build out applications and websites faster than ever before. The tooling and harnesses back then focused mainly on coding. That’s why I was so surprised and excited when I saw the updates to the Figma MCP. Building frontends has always been more fun when working off a Figma design. The collaboration between a frontend developer and designer is what makes your favorite apps and sites so good. Can Codex help with that process?…"
-    },
-    {
       "id": "00aee046d19f7c39",
       "source_id": "anthropic-eng",
       "source_name": "Anthropic Engineering",
@@ -12126,19 +12213,6 @@
         "agents"
       ],
       "excerpt": "Sections: When the API became the bottleneck | Building a persistent connection | Keeping the API familiar while making the stack incremental | Setting a new bar for speed | Authors | Keep reading By Brian Yu and Ashwin Nathan, Members of the Technical Staff When you ask Codex to fix a bug, it scans through your codebase for relevant files, reads them to build context, makes edits, and runs tests to verify the fix worked. Under the hood, that means dozens of back-and-forth Responses API requests: determine the model’s next action, run a tool on your computer, send the tool output back to the API, and repeat. All of these requests can add up to minutes that users spend waiting for Codex to complete complex tasks. From a latency perspective, the Codex agent loop spends most of its time in three main stages: working in the API services (to validate and process requests), model inference, and client-side time (running tools and building model context). Inference is the stage where the model runs on GPUs to generate new tokens. In the past, running LLM inference on GPUs was the slowest part of the agentic loop, so API service overhead was easy to hide. As inference gets faster, the cumulative API… In this post, we'll explain how we made agent loops using the API 40% faster end-to-end, letting users experience the jump in inference speed from 65 to nearly 1,000 tokens per second. We approached this through caching, eliminating unnecessary network hops, improving our safety stack to quickly flag issues, and—most importantly—building a way to create a persistent connection to the…"
-    },
-    {
-      "id": "39d0227ec6741914",
-      "source_id": "cerebras",
-      "source_name": "Cerebras",
-      "url": "https://www.cerebras.ai/blog/lessons-learned-from-building-multi-agent-workflows",
-      "title": "Lessons learned from building multi-agent workflows",
-      "summary": "I pay my upfront subscription ( $200/month ), write what I hope is the right prompt ( prompt AND context engineer ), and wait. 35 minutes later, it’s still 'synthesizing', 'perusing', 'effecting', and 'germinating' ( who came up with these) . By the end, I have files of bad code, a bloated context window, and I’m counting the remaining tokens on my left hand.",
-      "published_at": "2026-04-20T14:49:02Z",
-      "first_seen": "2026-11-22T00:14:30Z",
-      "label": "drop",
-      "topics": [],
-      "excerpt": "Sections: Stop being a one-shot Sloperator | Welcome to the back of house | What is a multi-agent workflow? | Three immediate wins from running a back of house | 5 Patterns That Actually Work | Pattern 1: The Prep Line | Pattern 2: The Dinner Rush | Pattern 3: Courses in Sequence I pay my upfront subscription ( $200/month ), write what I hope is the right prompt ( prompt AND context engineer ), and wait. 35 minutes later, it’s still 'synthesizing', 'perusing', 'effecting', and 'germinating' ( who came up with these) . By the end, I have files of bad code, a bloated context window, and I’m counting the remaining tokens on my left hand. Okay, I grab an apple, compact, type some heavy handed verbal abuse , re-explain everything from scratch, and pray the next attempt gets further than the last one…. only to be disappointed by the same result. By now, the spark and joys of AI coding are long dead. This is the single-agent ceiling . Every developer building with AI agents hits it the moment their project graduates from a 3D HTML snake game to anything more practical. This happens for reasons: And while this is when most people will sell you (a) a useless course on prompt engineering, (b) another SaaS tool that manages your context, (c) or ask why you haven't tried out the new model that came out seconds ago, we won't be doing that today. Instead, we're going to walk you through what actually works: running a proper back of house . Multi-agent workflows. There are a few reasons why multi-agent workflows have become much more practical in recent weeks: underlying models have…"
     },
     {
       "id": "e5f50346fdd2e342",
@@ -12240,19 +12314,6 @@
       "excerpt": "Sections: 01 Don’t adopt a pet | Don’t adopt a pet | Decouple the brain from the hands | The session is not Claude’s context window | Many brains, many hands | Conclusion | Authors & acknowledgements Get started with Claude Managed Agents by following our docs . A running topic on the Engineering Blog is how to build effective agents and design harnesses for long-running work . A common thread across this work is that harnesses encode assumptions about what Claude can’t do on its own. However, those assumptions need to be frequently questioned because they can go stale as models improve. As just one example, in prior work we found that Claude Sonnet 4.5 would wrap up tasks prematurely as it sensed its context limit approaching—a behavior sometimes called “context anxiety.” We addressed this by adding context resets to the harness. But when we used the same harness on Claude Opus 4.5, we found that the behavior was gone. The resets had become dead weight. We expect harnesses to continue evolving. So we built Managed Agents: a hosted service in the Claude Platform that runs long-horizon agents on your behalf through a small set of interfaces meant to outlast any particular implementation—including the ones we run today. Building Managed Agents meant solving an old problem in computing: how to design a system for “ programs as yet unthought of .” Decades ago, operating systems solved this problem by virtualizing hardware into abstractions— process, file —general enough for programs that didn't exist yet. The abstractions outlasted the hardware. The read() command is agnostic…"
     },
     {
-      "id": "f0f308ee08b3489a",
-      "source_id": "cerebras",
-      "source_name": "Cerebras",
-      "url": "https://www.cerebras.ai/blog/MCPvsCLI",
-      "title": "The Debate of MCP vs. CLI Centers on Speed",
-      "summary": "MCP had a formative year. Then it had a turbulent week. Perplexity CTO Denis Yarats walked on stage at Ask 2026 and announced that Perplexity was moving away from MCPs… and back to APIs and CLIs.",
-      "published_at": "2026-04-07T03:05:12Z",
-      "first_seen": "2026-11-22T00:20:37Z",
-      "label": "drop",
-      "topics": [],
-      "excerpt": "Sections: The Case Against MCP | The Case For MCP | Looking Beyond the Protocol Choice | Consideration #1: Faster Inference | These Considerations Benefit Both MCPs and CLIs | Contextualizing the Constraints MCP had a formative year. Then it had a turbulent week. Perplexity CTO Denis Yarats walked on stage at Ask 2026 and announced that Perplexity was moving away from MCPs… and back to APIs and CLIs. Not surprising, given MCP grew from an Anthropic open standard in November 2024 to industry-wide adoptions with over 97 million monthly downloads in just thirteen months (1) across a range of companies and platforms. Yet Perplexity, a prominent AI company, chose to walk away from it. MCP's overhead isn't arbitrary. The protocol works by (2) guiding model interactions down specific, auditable paths: every tool call carries its full schema definition, every auth handshake runs end to end, and every step waits for the previous one to complete before the next begins. That predictability is exactly what enterprise deployments need. But it comes at a cost: in a multi-step workflow, each structured step adds latency, and those costs accumulate across a long chain of tool calls. Those who cheered the move argued MCPs' token overhead is a harmful constraint, slowing down runtime and worsening as more tools are connected. To put it into perspective, Samir Amzani from DevCommunity noted that (3) connecting just three services, GitHub, Slack, and Sentry, can put over 55,000 tokens of tool definitions in the MCP context window before the agent reads a single user message, ranging anywhere…"
-    },
-    {
       "id": "07dd0ef92928da5c",
       "source_id": "modular",
       "source_name": "Modular Blog",
@@ -12322,34 +12383,6 @@
         "inference"
       ],
       "excerpt": "Sections: Flash Attention 4 schedule complexity | The attention mechanism | What is attention | Back-to-back matmul: why tiling is critical | How softmax breaks tiled attention | Online softmax for single-pass attention | The unpipelined FA3 inner loop | The GPU pipelining problem Flash Attention is a simple algorithm: tiled back-to-back matmuls with an online softmax algorithm in between. The algorithm fits in a few dozen lines of pseudocode. Yet Flash Attention 4's production kernel is 2,875 lines, and the hardest part to get right isn't the math. It's the async execution and pipelining synchronization, all hand-derived from a schedule that no standard debugging tool can verify. In this multi-part series, we explore software pipelining for GPU kernels from first principles. We formalize dependencies as a graph, solve for the optimal schedule with a constraint solver, and show how it all integrates into MAX via pure Mojo. We've explored what this looks like in practice for matrix multiplication in Parts 2-4 of our matmul on Blackwell series . Before diving into the details, this post gives an overview of how advanced kernels like Flash Attention 4 are expressed as dataflow pipelines. Future posts will discuss how this formalism allows us to reduce complexity and improves composability of modern designs. This is a legal pipeline schedule for Flash Attention 4 on Blackwell (SM100). It has 14 operations across 5 hardware units, with initiation interval T = 4 and 2 pipeline stages. We will explain what this means later. Each row is a scheduling unit, and each colored block is…"
-    },
-    {
-      "id": "a09080d1416b2a4f",
-      "source_id": "cerebras",
-      "source_name": "Cerebras",
-      "url": "https://www.cerebras.ai/blog/partner-spotlight-armis",
-      "title": "Partner Spotlight: Armis + Cerebras Enable Teams Build and Secure Software Faster",
-      "summary": "At Cerebras, we’ve always believed that speed changes what’s possible. In software development, that means more than faster generation or faster inference. It means faster iteration, faster validation, and faster action. That’s why we’re excited to spotlight Armis, whose Armis Centrix™ for Application Security unifies application security across the software lifecycle. With Armis and Cerebras, teams can identify and…",
-      "published_at": "2026-03-27T17:38:22Z",
-      "first_seen": "2026-11-22T00:14:30Z",
-      "label": "drop",
-      "topics": [],
-      "excerpt": "At Cerebras, we’ve always believed that speed changes what’s possible. In software development, that means more than faster generation or faster inference. It means faster iteration, faster validation, and faster action. That’s why we’re excited to spotlight Armis, whose Armis Centrix™ for Application Security unifies application security across the software lifecycle. With Armis and Cerebras, teams can identify and remediate vulnerabilities faster while reducing noise and focusing on the risks that matter most. The timing matters. Armis launched Armis Centrix™ for Application Security on February 10, 2026, positioning it as an AI-powered platform for detection, contextualization, and remediation across the software development lifecycle. In its launch materials, Armis argued that AI-assisted coding and continuous development pipelines are exposing the limits of fragmented AppSec point tools: too much noise, too little context, and too much friction between security and development. That problem is only getting bigger. Armis says AI-generated code is increasing the speed and scale at which vulnerabilities can be introduced, while traditional tools often struggle to catch novel variants or connect findings to what is actually exploitable in production. Armis Centrix™ is designed to scan across code, dependencies, container images, and configuration files, while also understanding the broader CI/CD pipeline and production-side controls. The goal is not just to find more issues, but to surface the right issues sooner and make them easier to fix. This is where Cerebras fits…"
-    },
-    {
-      "id": "885d91bb3d0c4f4b",
-      "source_id": "cerebras",
-      "source_name": "Cerebras",
-      "url": "https://www.cerebras.ai/blog/jais2",
-      "title": "Jais 2: A Blueprint for Sovereign AI",
-      "summary": "Arabic is spoken by more than 400 million people, yet Arabic-centric Large Language Models (LLMs)still lag behind English-optimized frontier models. Building on the experience gained with the original Jais models, G42’s Inception, the Institute of Foundation Models at MBZUAI and Cerebras Systems introduce Jais-2—a new family of Arabic-centric LLMs, that represent the most capable and culturally aligned Arabic LLMs…",
-      "published_at": "2026-03-26T04:09:08Z",
-      "first_seen": "2026-11-22T00:14:30Z",
-      "label": "infra",
-      "topics": [
-        "training"
-      ],
-      "excerpt": "Sections: Frontier Model Development Pipeline | Training on Condor Galaxy: Unified Memory for Efficient Training | Inference on Condor Galaxy: 20× Faster Than ChatGPT | A Blueprint for Sovereign AI Arabic is spoken by more than 400 million people, yet Arabic-centric Large Language Models (LLMs)still lag behind English-optimized frontier models. Building on the experience gained with the original Jais models, G42’s Inception, the Institute of Foundation Models at MBZUAI and Cerebras Systems introduce Jais-2—a new family of Arabic-centric LLMs, that represent the most capable and culturally aligned Arabic LLMs to date. Jais 2 models were trained end-to-end and deployed for production grade inference on Cerebras wafer-scale clusters, bringing frontier-level capability to models… Large Western-trained frontier models deliver impressive general intelligence, but they are not contextually grounded in Arabic language, culture, law, or social norms, and much of their capacity is devoted to domains unnecessary for many regional uses. This lack of grounding is most visible in areas such as dialect variation, politeness and deference norms, religious and ethical reasoning – areas where global models routinely misinterpret intent or produce answers that feel unnatural or inappropriate to local users. Existing Arabic-specific models, meanwhile, tend to be too small to retain… Jais 2 builds on the progress established with the original Arabic–English Jais model family that demonstrated the viability of a dedicated bilingual approach and set early benchmarks for Arabic LLMs. Jais 2…"
     },
     {
       "id": "74325a8c477cd233",
@@ -13886,19 +13919,6 @@
         "training"
       ],
       "excerpt": "Sections: Reward Function in RL | Spurious Correlation | List of Examples | Reward hacking examples in RL tasks | Reward hacking examples in LLM tasks | Reward hacking examples in real life | Why does Reward Hacking Exist? | Hacking the Training Process Reward hacking occurs when a reinforcement learning (RL) agent exploits flaws or ambiguities in the reward function to achieve high rewards, without genuinely learning or completing the intended task. Reward hacking exists because RL environments are often imperfect, and it is fundamentally challenging to accurately specify a reward function. With the rise of language models generalizing to a broad spectrum of tasks and RLHF becomes a de facto method for alignment training, reward hacking in RL training of language models has become a critical practical challenge. Instances where the model learns to modify unit tests to pass coding tasks, or where responses contain biases that mimic a user’s preference, are pretty concerning and are likely one of the major blockers for real-world deployment of more autonomous use cases of AI models. Most of the past work on this topic has been quite theoretical and focused on defining or demonstrating the existence of reward hacking. However, research into practical mitigations, especially in the context of RLHF and LLMs, remains limited. I especially want to call out for more research efforts directed toward understanding and developing mitigation for reward hacking in the future. Hope I will be able to cover the mitigation part in a dedicated post soon. Reward function defines the task…"
-    },
-    {
-      "id": "b274b33ade58dcc0",
-      "source_id": "e2b",
-      "source_name": "E2B",
-      "url": "https://e2b.dev/resources/typescript-code-interpreter-with-o1-and-gpt-4o",
-      "title": "Code interpreter with o1 and GPT-4o",
-      "summary": "Guide for building a JS/TS program that trains a ML model and displays the results in a graph.",
-      "published_at": "2024-09-19T00:00:00Z",
-      "first_seen": "2026-11-22T00:12:34Z",
-      "label": "drop",
-      "topics": [],
-      "excerpt": "Sections: Key links | Outline | Setup | 1. Prerequisites | 2. Install the SDKs | 3. Set up the API keys and model instructions | 4. Add code interpreting capabilities and initialize the models | 5. Upload the dataset This AI data scientist can take any dataset — including a messy, unsanitized one — and design and train a supervised machine learning model from it. In this example, we'll take Kaggle's Titanic: Machine Learning from Disaster challenge , and ask the AI data scientist to train a decision tree which predicts based on various characteristics of the passengers which passengers will survive the sinking of the Titanic. We'll do this by using o1, OpenAI's powerful new reasoning model in conjunction with GPT-⁠4o and E2B's Code Interpreter SDK. We'll use the following components: In summary, we use o1 to generate the code, and E2B's SDK to run the code and return the results. The code processes the data in the uploaded CSV files, cleans the data, and architects and trains a machine learning model, displaying a chart of the model's performance. Full code for this guide: Find the full code in our cookbook on GitHub . Ensure you have Node.js installed on your system. Obtain your API keys from OpenAI and E2B: you can get your OpenAI API key here and your E2B API key here . Download the Titanic dataset (both train.csv and test.csv ) from Kaggle and place the files in the same directory as your TypeScript script. Create a .env file in your project directory and add your API keys as follows: Import necessary libraries and load your API keys from the .env file: Two prompts are…"
     },
     {
       "id": "1084d0ca9fc29e40",
