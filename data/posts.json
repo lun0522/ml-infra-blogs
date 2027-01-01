@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T20:49:16Z",
-  "last_new_count": 34,
+  "generated_at": "2027-01-01T21:12:32Z",
+  "last_new_count": 19,
   "sources": [
     {
       "id": "vllm",
@@ -11,9 +11,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 1,
+      "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-31T20:49:16Z"
+      "last_checked": "2027-01-01T21:12:32Z"
     },
     {
       "id": "lmsys",
@@ -26,7 +26,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-31T20:49:16Z"
+      "last_checked": "2027-01-01T21:12:32Z"
     },
     {
       "id": "modal",
@@ -39,7 +39,7 @@
       "fetched_count": 50,
       "new_count": 9,
       "total_count": 50,
-      "last_checked": "2026-12-31T20:49:16Z"
+      "last_checked": "2027-01-01T21:12:32Z"
     },
     {
       "id": "baseten",
@@ -52,7 +52,7 @@
       "fetched_count": 12,
       "new_count": 0,
       "total_count": 33,
-      "last_checked": "2026-12-31T20:49:16Z"
+      "last_checked": "2027-01-01T21:12:32Z"
     },
     {
       "id": "fireworks",
@@ -65,7 +65,7 @@
       "fetched_count": 15,
       "new_count": 0,
       "total_count": 33,
-      "last_checked": "2026-12-31T20:49:16Z"
+      "last_checked": "2027-01-01T21:12:32Z"
     },
     {
       "id": "together",
@@ -78,7 +78,7 @@
       "fetched_count": 50,
       "new_count": 8,
       "total_count": 50,
-      "last_checked": "2026-12-31T20:49:16Z"
+      "last_checked": "2027-01-01T21:12:32Z"
     },
     {
       "id": "anyscale",
@@ -91,7 +91,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-31T20:49:16Z"
+      "last_checked": "2027-01-01T21:12:32Z"
     },
     {
       "id": "skypilot",
@@ -104,7 +104,7 @@
       "fetched_count": 12,
       "new_count": 0,
       "total_count": 13,
-      "last_checked": "2026-12-31T20:49:16Z"
+      "last_checked": "2027-01-01T21:12:32Z"
     },
     {
       "id": "crusoe",
@@ -117,7 +117,7 @@
       "fetched_count": 12,
       "new_count": 0,
       "total_count": 23,
-      "last_checked": "2026-12-31T20:49:16Z"
+      "last_checked": "2027-01-01T21:12:32Z"
     },
     {
       "id": "pytorch",
@@ -130,7 +130,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 32,
-      "last_checked": "2026-12-31T20:49:16Z"
+      "last_checked": "2027-01-01T21:12:32Z"
     },
     {
       "id": "nvidia",
@@ -143,7 +143,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-31T20:49:16Z"
+      "last_checked": "2027-01-01T21:12:32Z"
     },
     {
       "id": "modular",
@@ -156,7 +156,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-31T20:49:16Z"
+      "last_checked": "2027-01-01T21:12:32Z"
     },
     {
       "id": "timdettmers",
@@ -169,7 +169,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 10,
-      "last_checked": "2026-12-31T20:49:16Z"
+      "last_checked": "2027-01-01T21:12:32Z"
     },
     {
       "id": "thinkingmachines-blog",
@@ -182,7 +182,7 @@
       "fetched_count": 9,
       "new_count": 0,
       "total_count": 9,
-      "last_checked": "2026-12-31T20:49:16Z"
+      "last_checked": "2027-01-01T21:12:32Z"
     },
     {
       "id": "humansand",
@@ -195,7 +195,7 @@
       "fetched_count": 3,
       "new_count": 0,
       "total_count": 3,
-      "last_checked": "2026-12-31T20:49:16Z"
+      "last_checked": "2027-01-01T21:12:32Z"
     },
     {
       "id": "anthropic-eng",
@@ -208,7 +208,7 @@
       "fetched_count": 24,
       "new_count": 0,
       "total_count": 25,
-      "last_checked": "2026-12-31T20:49:16Z"
+      "last_checked": "2027-01-01T21:12:32Z"
     },
     {
       "id": "lilianweng",
@@ -221,7 +221,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-31T20:49:16Z"
+      "last_checked": "2027-01-01T21:12:32Z"
     },
     {
       "id": "aleksagordic",
@@ -234,7 +234,7 @@
       "fetched_count": 15,
       "new_count": 0,
       "total_count": 15,
-      "last_checked": "2026-12-31T20:49:16Z"
+      "last_checked": "2027-01-01T21:12:32Z"
     },
     {
       "id": "semianalysis",
@@ -247,7 +247,7 @@
       "fetched_count": 20,
       "new_count": 0,
       "total_count": 30,
-      "last_checked": "2026-12-31T20:49:16Z"
+      "last_checked": "2027-01-01T21:12:32Z"
     },
     {
       "id": "cloudflare",
@@ -260,7 +260,7 @@
       "fetched_count": 20,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-31T20:49:16Z"
+      "last_checked": "2027-01-01T21:12:32Z"
     },
     {
       "id": "netpreme",
@@ -273,7 +273,7 @@
       "fetched_count": 8,
       "new_count": 0,
       "total_count": 8,
-      "last_checked": "2026-12-31T20:49:16Z"
+      "last_checked": "2027-01-01T21:12:32Z"
     },
     {
       "id": "periodic",
@@ -286,7 +286,7 @@
       "fetched_count": 4,
       "new_count": 0,
       "total_count": 4,
-      "last_checked": "2026-12-31T20:49:16Z"
+      "last_checked": "2027-01-01T21:12:32Z"
     },
     {
       "id": "flashinfer",
@@ -299,7 +299,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 11,
-      "last_checked": "2026-12-31T20:49:16Z"
+      "last_checked": "2027-01-01T21:12:32Z"
     },
     {
       "id": "primeintellect",
@@ -312,7 +312,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2026-12-31T20:49:16Z"
+      "last_checked": "2027-01-01T21:12:32Z"
     },
     {
       "id": "openai-eng",
@@ -325,7 +325,7 @@
       "fetched_count": 26,
       "new_count": 0,
       "total_count": 26,
-      "last_checked": "2026-12-31T20:49:16Z"
+      "last_checked": "2027-01-01T21:12:32Z"
     },
     {
       "id": "gimlet",
@@ -338,7 +338,7 @@
       "fetched_count": 19,
       "new_count": 0,
       "total_count": 19,
-      "last_checked": "2026-12-31T20:49:16Z"
+      "last_checked": "2027-01-01T21:12:32Z"
     },
     {
       "id": "cerebras",
@@ -349,9 +349,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 14,
+      "new_count": 1,
       "total_count": 50,
-      "last_checked": "2026-12-31T20:49:16Z"
+      "last_checked": "2027-01-01T21:12:32Z"
     },
     {
       "id": "turbopuffer",
@@ -364,7 +364,7 @@
       "fetched_count": 18,
       "new_count": 0,
       "total_count": 18,
-      "last_checked": "2026-12-31T20:49:16Z"
+      "last_checked": "2027-01-01T21:12:32Z"
     },
     {
       "id": "friendli",
@@ -377,7 +377,7 @@
       "fetched_count": 13,
       "new_count": 0,
       "total_count": 17,
-      "last_checked": "2026-12-31T20:49:16Z"
+      "last_checked": "2027-01-01T21:12:32Z"
     },
     {
       "id": "fal",
@@ -390,7 +390,7 @@
       "fetched_count": 15,
       "new_count": 0,
       "total_count": 15,
-      "last_checked": "2026-12-31T20:49:16Z"
+      "last_checked": "2027-01-01T21:12:32Z"
     },
     {
       "id": "nebius",
@@ -401,9 +401,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 12,
-      "new_count": 1,
+      "new_count": 0,
       "total_count": 32,
-      "last_checked": "2026-12-31T20:49:16Z"
+      "last_checked": "2027-01-01T21:12:32Z"
     },
     {
       "id": "lambda",
@@ -416,7 +416,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 18,
-      "last_checked": "2026-12-31T20:49:16Z"
+      "last_checked": "2027-01-01T21:12:32Z"
     },
     {
       "id": "e2b",
@@ -429,7 +429,7 @@
       "fetched_count": 50,
       "new_count": 1,
       "total_count": 50,
-      "last_checked": "2026-12-31T20:49:16Z"
+      "last_checked": "2027-01-01T21:12:32Z"
     }
   ],
   "posts": [
@@ -1398,6 +1398,19 @@
       "label": "drop",
       "topics": [],
       "excerpt": "Sections: The SemiAnalysis China Datacenter Model | Ulanqab: first choice for colocation operators and hyperscalers | Horinger: finance first, now hyperscalers’ second availability zone For those unfamiliar with Inner Mongolia, it is China’s northern frontier, a long arc of grassland stretching ~2,400km along the border. Its resemblance to West Texas explains why each has become its country’s main destination for large AI campuses. Grid. Western Inner Mongolia, including both datacenter hubs, runs on the Mengxi grid, China’s only provincial grid outside State Grid and Southern Grid. Like ERCOT, it operates its own power market and sets its own prices and connection rules. Energy. Inner Mongolia produces about a quarter of China’s coal. The region is also rich in wind and solar, holding ~57% of China’s usable wind resources and ~21% of its solar. By the end of 2025, Inner Mongolia had about 300GW of total installed capacity, about 1.6x ERCOT’s. Wind and solar made up over 55% of it. This is more energy than the region can use. In 2025, the region generated about 860TWh of electricity, used 60% and sent 40% to other provinces. With abundant power, datacenters in Inner Mongolia pay about $0.055/kWh all-in, roughly half the price in China’s Tier-1 cities. Most of the gap comes from the wholesale power price, about 2/3 of the total, as a result of cheaper local coal and a higher share of wind and solar. Grid fees are also lower, as heavy industry shares the grid’s costs. Only the system balancing fee is higher, because the grid has more wind and solar to manage. Distance…"
+    },
+    {
+      "id": "04721d9443e2e2c2",
+      "source_id": "cerebras",
+      "source_name": "Cerebras",
+      "url": "https://www.cerebras.ai/blog/what-is-sovereign-ai-and-how-cerebras-helps-nations",
+      "title": "What Is Sovereign AI—and How Cerebras Helps Nations",
+      "summary": "Sovereign AI is a nation’s ability to build, deploy, and govern AI on its own terms. It is about ensuring that the infrastructure, models, data practices, and institutions behind AI reflect national priorities, security requirements, and local languages and culture.",
+      "published_at": "2026-12-18T23:49:39Z",
+      "first_seen": "2027-01-01T21:12:32Z",
+      "label": "drop",
+      "topics": [],
+      "excerpt": "Sections: Sovereign AI is national capability | Why the conversation is accelerating now | Why speed is a sovereign advantage | Three nations are already turning to Cerebras for sovereign AI | United States: Genesis and DOE extend sovereign AI into science | UAE: G42 and MBZUAI show how sovereign models move from development to production | India: National-scale compute under Indian governance | What these efforts tell us Sovereign AI is a nation’s ability to build, deploy, and govern AI on its own terms. It is about ensuring that the infrastructure, models, data practices, and institutions behind AI reflect national priorities, security requirements, and local languages and culture. That is the idea behind Cerebras for Nations . When we launched the initiative this past November, we defined three pillars for sovereign AI: (1) AI supercomputers , (2) model co-development , and (3) local investment and partnership with local institutions to advance AI-related education, workforce development, and policy. Sovereignty, however, is not enough on its own. National AI systems should also enable rapid innovation, differentiation, and deployment at scale. For example, infrastructure should be of a scale sufficient for local teams to quickly iterate upon and train frontier-class models e.g. on local languages and domain-specific problems, enable fast inference to serve those and other models at scale, and sufficiently easy to deploy-operate-manage to work within national systems and governance. It is in these areas of scale, speed, and operations where Cerebras’ systems and our…"
     },
     {
       "id": "dee52541956eb835",
@@ -9845,17 +9858,17 @@
       "excerpt": "Sections: The challenge | Isolating thousands of RL rollouts | Latency is a GPU bill | Build vs. buy on Firecracker | The solution | Cutting cold-start and command latency | Driving faster startup with snapshots | Developer experience for humans and agents Paper Instruments trains frontier models to do knowledge work: consulting, finance, investment banking, and law. They partnered with Perplexity to develop DRACO , a benchmark for its flagship Advanced Deep Research product. Most recently, they released DiligenceBench with Thoughtful Lab, which is a benchmark that grades agents against equity-research tasks with rubrics built from thousands of weighted criteria. Training frontier models against these benchmarks requires infrastructure that can scale. In practice, that means running thousands of concurrent rollouts, each one with an agent operating on its own file system and external application state over many steps. These rollouts need to be isolated from each other to keep training signals clean. Additionally, the data generated by rollouts (the agent's actions, file changes, intermediate outputs, rewards/grades from the benchmark rubrics) is wired directly into the pipeline in a structured and traceable way so that there is visibility into how… Each RL rollout needs its own file system and persistent state for the length of the trajectory, and it’s important that the solver and the grader are completely isolated from one another to prevent reward hacking. Additionally, rollouts running in parallel must not affect each other. Cross-contamination between rollouts, or…"
     },
     {
-      "id": "4f36a747f32bfbac",
+      "id": "f6cd74a89140bcbf",
       "source_id": "modal",
       "source_name": "Modal Blog",
-      "url": "https://modal.com/blog/modal-europe-expansion",
-      "title": "Modal is expanding in Europe with our new London office",
-      "summary": "We’re very excited to announce that Modal is opening a London office. It’s our second in Europe, and the beginning of a much larger investment in the region. Europe has incredible talent, amazing startups, and tons of potential for us.",
+      "url": "https://modal.com/customers/botika-case-study",
+      "title": "How Botika runs full-stack generative AI on Modal",
+      "summary": "Botika is building the next generation of tooling for agentic e-commerce brands, backed by a fleet of custom models trained and served on Modal.",
       "published_at": "2026-09-02T00:00:00Z",
-      "first_seen": "2026-12-31T20:49:16Z",
+      "first_seen": "2027-01-01T21:12:32Z",
       "label": "drop",
       "topics": [],
-      "excerpt": "Sections: We have actually been in Europe for a while! | We're getting even more Europe-pilled today | The most ambitious teams run on Modal | We'd love to meet other Europeans! We’re very excited to announce that Modal is opening a London office. It’s our second in Europe, and the beginning of a much larger investment in the region. Europe has incredible talent, amazing startups, and tons of potential for us. Modal has actually been transatlantic for a long time. I grew up in Stockholm, Sweden, went to school there, started my career at Spotify, and moved to the US relatively late in life. At Spotify, I built the recommendation system, used by hundreds of millions of users every day. I also saw Spotify growing from an obscure startup in Stockholm to a massive global public company. Since the very early days of Modal, we had engineers in Stockholm. Over the years, the team has snowballed to almost 20 people. They build some very core foundational parts of Modal, including our custom file system and big parts of the Sandboxes product. We’re now expanding to London as well! Hugh Killingbeck-Jones has joined us as VP EMEA to build out our GTM teams in London, covering startups and enterprises. We think London is the AI capital of Europe, and over time this office will grow to include engineering and other functions too. We’ve seen the new generation of European AI companies take on the hardest problems in their industries across robotics, biotech, health, legal, fintech and build for a global market from the outset. There are so many incredibly ambitious companies, and we…"
+      "excerpt": "Sections: In search of a cloud built for AI workloads | A 100-terabyte data pipeline with no orchestrator | Enabling rapid cutting edge research | Inference that scales with demand | The cloud that gets out of the way Botika builds agentic e-commerce teams that automate visual production for global fashion brands. Powered by custom models researched and trained in-house, Botika handles the entire pipeline - from 4K image generation to real-time personalization at scale. Behind that product is a full-stack AI operation: proprietary foundation models with tens of billions of parameters, a data pipeline processing a 100-terabyte image dataset, and roughly 15 models serving production inference. All of it runs on Modal. Dagan and his co-founder started building in generative AI in 2018, years before the tooling existed to support it. So they built the tooling themselves: node autoscaling, cold start mitigation, Docker image optimization, GPU fleet management. In 2023, Dagan went looking for something better. He evaluated the major GPU cloud options and found them either too rigid or too custom. Then he spotted Modal on an AI infrastructure landscape chart, the one name he didn't recognize, and asked for beta access. Now, Botika runs an end-to-end operation on Modal, from their data pipeline to production inference. Botika's data pipeline turns raw fashion imagery into training data: generating features, filtering, tagging, clustering, and aggregating across dozens of steps. It runs about a dozen different AI models, from open-source VLMs doing zero-shot tagging to classifiers…"
     },
     {
       "id": "18f031730df125ba",
@@ -11502,19 +11515,6 @@
       "label": "drop",
       "topics": [],
       "excerpt": "Gimlet Labs is now a member of MLCommons , the nonprofit engineering consortium that builds the industry-standard, fully open benchmarks for measuring AI system performance, including MLPerf . In March, as part of the Reasoning LLM task force, the Gimlet team collaborated with experts from NVIDIA, AMD, and other organizations to help build new MLPerf Inference benchmarks for GPT-OSS-120B and to update DeepSeek-R1 for highly interactive scenarios. So far, dozens of companies have shared their measurements in the fully open forum and process provided by MLCommons, including NVIDIA, AMD, Intel, Google, and Microsoft. When competitors share results on reproducible benchmarks built by a neutral arbiter, the field can more accurately measure and drive progress. We're going to expand on this work next, this time focused on establishing new benchmarks for agentic inference. Agents - from coding agents to voice agents - are seeing explosive demand that today's infrastructure can't fully support. To meet this need as an industry, we need to innovate across the entire stack, from the workload itself to the software layer, all the way down to the physical hardware and networking configurations. Gimlet was built to meet this demand , as a multi-silicon neocloud that disaggregates inference workloads across hardware from different vendors, generations, and architectures. To do this, we need common frameworks and benchmarks to assess different implementations against the same standard. MLCommons, as a nonprofit consortium, is uniquely positioned to serve as a neutral arbiter, working…"
-    },
-    {
-      "id": "fb5e88051a9e0879",
-      "source_id": "cerebras",
-      "source_name": "Cerebras",
-      "url": "https://www.cerebras.ai/blog/never-loop-without-verifiers",
-      "title": "Never Loop Without Verifiers",
-      "summary": "Discover why AI loops require verification to avoid spiraling. See how Cerebras runs Gemma 4 at 1,500 tokens/sec for fast, autonomous visual loops.",
-      "published_at": "2026-06-24T22:24:18Z",
-      "first_seen": "2026-11-22T00:14:30Z",
-      "label": "drop",
-      "topics": [],
-      "excerpt": "Sections: History | So why now? | Proof Is the Whole Game | Where Good Loops Go Broke | Conclusion Loops are the least surprising thing to happen all year. They are obvious, they have existed for years, and the underlying trick is not new. AutoGPT, BabyAGI, Ralph loops, auto-research scripts, and every janky bash loop with a retry condition were already pointing at the same shape. In March 2023, AutoGPT took a goal, decomposed it into subtasks, and looped until it decided it was done. It became one of the fastest-growing repos in GitHub history, then almost immediately turned into a cautionary tale about autonomy without verification. Early loops wandered, hallucinated, repeated itself, and occasionally set your OpenAI bill on fire. BabyAGI followed weeks later and hit the same wall: long-running agents compound small errors, lose the plot, and confuse motion for progress. Ralph loops revived the idea with more discipline by bringing tests, builds, and external checks into the loop. In that sense, Codex’s/goal and Claude Code’s/loop are not magical new primitives, but are old loops wrapped in a better interface, pointed at better verification. So why are loops becoming popular now? For years, the AI was a brain with no body: it could plan, retry, and narrate, but it could not reliably see what happened after it acted. Then several things landed close enough together to make a classic engineer sit up and mutter, with real spiritual fatigue, “it’s so over for me.” But fine, yes, what is a loop? A loop is a repeated cycle where an agent autonomously takes actions until it…"
     },
     {
       "id": "90437c28b8fffeb3",
