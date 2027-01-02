@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T21:12:32Z",
-  "last_new_count": 19,
+  "generated_at": "2027-01-02T19:15:58Z",
+  "last_new_count": 18,
   "sources": [
     {
       "id": "vllm",
@@ -13,7 +13,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2027-01-01T21:12:32Z"
+      "last_checked": "2027-01-02T19:15:58Z"
     },
     {
       "id": "lmsys",
@@ -26,7 +26,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2027-01-01T21:12:32Z"
+      "last_checked": "2027-01-02T19:15:58Z"
     },
     {
       "id": "modal",
@@ -39,7 +39,7 @@
       "fetched_count": 50,
       "new_count": 9,
       "total_count": 50,
-      "last_checked": "2027-01-01T21:12:32Z"
+      "last_checked": "2027-01-02T19:15:58Z"
     },
     {
       "id": "baseten",
@@ -52,7 +52,7 @@
       "fetched_count": 12,
       "new_count": 0,
       "total_count": 33,
-      "last_checked": "2027-01-01T21:12:32Z"
+      "last_checked": "2027-01-02T19:15:58Z"
     },
     {
       "id": "fireworks",
@@ -65,7 +65,7 @@
       "fetched_count": 15,
       "new_count": 0,
       "total_count": 33,
-      "last_checked": "2027-01-01T21:12:32Z"
+      "last_checked": "2027-01-02T19:15:58Z"
     },
     {
       "id": "together",
@@ -78,7 +78,7 @@
       "fetched_count": 50,
       "new_count": 8,
       "total_count": 50,
-      "last_checked": "2027-01-01T21:12:32Z"
+      "last_checked": "2027-01-02T19:15:58Z"
     },
     {
       "id": "anyscale",
@@ -91,7 +91,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2027-01-01T21:12:32Z"
+      "last_checked": "2027-01-02T19:15:58Z"
     },
     {
       "id": "skypilot",
@@ -104,7 +104,7 @@
       "fetched_count": 12,
       "new_count": 0,
       "total_count": 13,
-      "last_checked": "2027-01-01T21:12:32Z"
+      "last_checked": "2027-01-02T19:15:58Z"
     },
     {
       "id": "crusoe",
@@ -117,7 +117,7 @@
       "fetched_count": 12,
       "new_count": 0,
       "total_count": 23,
-      "last_checked": "2027-01-01T21:12:32Z"
+      "last_checked": "2027-01-02T19:15:58Z"
     },
     {
       "id": "pytorch",
@@ -130,7 +130,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 32,
-      "last_checked": "2027-01-01T21:12:32Z"
+      "last_checked": "2027-01-02T19:15:58Z"
     },
     {
       "id": "nvidia",
@@ -143,7 +143,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2027-01-01T21:12:32Z"
+      "last_checked": "2027-01-02T19:15:58Z"
     },
     {
       "id": "modular",
@@ -156,7 +156,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2027-01-01T21:12:32Z"
+      "last_checked": "2027-01-02T19:15:58Z"
     },
     {
       "id": "timdettmers",
@@ -169,7 +169,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 10,
-      "last_checked": "2027-01-01T21:12:32Z"
+      "last_checked": "2027-01-02T19:15:58Z"
     },
     {
       "id": "thinkingmachines-blog",
@@ -182,7 +182,7 @@
       "fetched_count": 9,
       "new_count": 0,
       "total_count": 9,
-      "last_checked": "2027-01-01T21:12:32Z"
+      "last_checked": "2027-01-02T19:15:58Z"
     },
     {
       "id": "humansand",
@@ -195,7 +195,7 @@
       "fetched_count": 3,
       "new_count": 0,
       "total_count": 3,
-      "last_checked": "2027-01-01T21:12:32Z"
+      "last_checked": "2027-01-02T19:15:58Z"
     },
     {
       "id": "anthropic-eng",
@@ -208,7 +208,7 @@
       "fetched_count": 24,
       "new_count": 0,
       "total_count": 25,
-      "last_checked": "2027-01-01T21:12:32Z"
+      "last_checked": "2027-01-02T19:15:58Z"
     },
     {
       "id": "lilianweng",
@@ -221,7 +221,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2027-01-01T21:12:32Z"
+      "last_checked": "2027-01-02T19:15:58Z"
     },
     {
       "id": "aleksagordic",
@@ -234,7 +234,7 @@
       "fetched_count": 15,
       "new_count": 0,
       "total_count": 15,
-      "last_checked": "2027-01-01T21:12:32Z"
+      "last_checked": "2027-01-02T19:15:58Z"
     },
     {
       "id": "semianalysis",
@@ -247,7 +247,7 @@
       "fetched_count": 20,
       "new_count": 0,
       "total_count": 30,
-      "last_checked": "2027-01-01T21:12:32Z"
+      "last_checked": "2027-01-02T19:15:58Z"
     },
     {
       "id": "cloudflare",
@@ -260,7 +260,7 @@
       "fetched_count": 20,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2027-01-01T21:12:32Z"
+      "last_checked": "2027-01-02T19:15:58Z"
     },
     {
       "id": "netpreme",
@@ -273,7 +273,7 @@
       "fetched_count": 8,
       "new_count": 0,
       "total_count": 8,
-      "last_checked": "2027-01-01T21:12:32Z"
+      "last_checked": "2027-01-02T19:15:58Z"
     },
     {
       "id": "periodic",
@@ -286,7 +286,7 @@
       "fetched_count": 4,
       "new_count": 0,
       "total_count": 4,
-      "last_checked": "2027-01-01T21:12:32Z"
+      "last_checked": "2027-01-02T19:15:58Z"
     },
     {
       "id": "flashinfer",
@@ -299,7 +299,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 11,
-      "last_checked": "2027-01-01T21:12:32Z"
+      "last_checked": "2027-01-02T19:15:58Z"
     },
     {
       "id": "primeintellect",
@@ -312,7 +312,7 @@
       "fetched_count": 50,
       "new_count": 0,
       "total_count": 50,
-      "last_checked": "2027-01-01T21:12:32Z"
+      "last_checked": "2027-01-02T19:15:58Z"
     },
     {
       "id": "openai-eng",
@@ -325,7 +325,7 @@
       "fetched_count": 26,
       "new_count": 0,
       "total_count": 26,
-      "last_checked": "2027-01-01T21:12:32Z"
+      "last_checked": "2027-01-02T19:15:58Z"
     },
     {
       "id": "gimlet",
@@ -338,7 +338,7 @@
       "fetched_count": 19,
       "new_count": 0,
       "total_count": 19,
-      "last_checked": "2027-01-01T21:12:32Z"
+      "last_checked": "2027-01-02T19:15:58Z"
     },
     {
       "id": "cerebras",
@@ -349,9 +349,9 @@
       "status": "ok",
       "error": null,
       "fetched_count": 50,
-      "new_count": 1,
+      "new_count": 0,
       "total_count": 50,
-      "last_checked": "2027-01-01T21:12:32Z"
+      "last_checked": "2027-01-02T19:15:58Z"
     },
     {
       "id": "turbopuffer",
@@ -364,7 +364,7 @@
       "fetched_count": 18,
       "new_count": 0,
       "total_count": 18,
-      "last_checked": "2027-01-01T21:12:32Z"
+      "last_checked": "2027-01-02T19:15:58Z"
     },
     {
       "id": "friendli",
@@ -377,7 +377,7 @@
       "fetched_count": 13,
       "new_count": 0,
       "total_count": 17,
-      "last_checked": "2027-01-01T21:12:32Z"
+      "last_checked": "2027-01-02T19:15:58Z"
     },
     {
       "id": "fal",
@@ -390,7 +390,7 @@
       "fetched_count": 15,
       "new_count": 0,
       "total_count": 15,
-      "last_checked": "2027-01-01T21:12:32Z"
+      "last_checked": "2027-01-02T19:15:58Z"
     },
     {
       "id": "nebius",
@@ -403,7 +403,7 @@
       "fetched_count": 12,
       "new_count": 0,
       "total_count": 32,
-      "last_checked": "2027-01-01T21:12:32Z"
+      "last_checked": "2027-01-02T19:15:58Z"
     },
     {
       "id": "lambda",
@@ -416,7 +416,7 @@
       "fetched_count": 10,
       "new_count": 0,
       "total_count": 18,
-      "last_checked": "2027-01-01T21:12:32Z"
+      "last_checked": "2027-01-02T19:15:58Z"
     },
     {
       "id": "e2b",
@@ -429,7 +429,7 @@
       "fetched_count": 50,
       "new_count": 1,
       "total_count": 50,
-      "last_checked": "2027-01-01T21:12:32Z"
+      "last_checked": "2027-01-02T19:15:58Z"
     }
   ],
   "posts": [
@@ -9858,17 +9858,17 @@
       "excerpt": "Sections: The challenge | Isolating thousands of RL rollouts | Latency is a GPU bill | Build vs. buy on Firecracker | The solution | Cutting cold-start and command latency | Driving faster startup with snapshots | Developer experience for humans and agents Paper Instruments trains frontier models to do knowledge work: consulting, finance, investment banking, and law. They partnered with Perplexity to develop DRACO , a benchmark for its flagship Advanced Deep Research product. Most recently, they released DiligenceBench with Thoughtful Lab, which is a benchmark that grades agents against equity-research tasks with rubrics built from thousands of weighted criteria. Training frontier models against these benchmarks requires infrastructure that can scale. In practice, that means running thousands of concurrent rollouts, each one with an agent operating on its own file system and external application state over many steps. These rollouts need to be isolated from each other to keep training signals clean. Additionally, the data generated by rollouts (the agent's actions, file changes, intermediate outputs, rewards/grades from the benchmark rubrics) is wired directly into the pipeline in a structured and traceable way so that there is visibility into how… Each RL rollout needs its own file system and persistent state for the length of the trajectory, and it’s important that the solver and the grader are completely isolated from one another to prevent reward hacking. Additionally, rollouts running in parallel must not affect each other. Cross-contamination between rollouts, or…"
     },
     {
-      "id": "f6cd74a89140bcbf",
+      "id": "4f36a747f32bfbac",
       "source_id": "modal",
       "source_name": "Modal Blog",
-      "url": "https://modal.com/customers/botika-case-study",
-      "title": "How Botika runs full-stack generative AI on Modal",
-      "summary": "Botika is building the next generation of tooling for agentic e-commerce brands, backed by a fleet of custom models trained and served on Modal.",
+      "url": "https://modal.com/blog/modal-europe-expansion",
+      "title": "Modal is expanding in Europe with our new London office",
+      "summary": "We’re very excited to announce that Modal is opening a London office. It’s our second in Europe, and the beginning of a much larger investment in the region. Europe has incredible talent, amazing startups, and tons of potential for us.",
       "published_at": "2026-09-02T00:00:00Z",
-      "first_seen": "2027-01-01T21:12:32Z",
+      "first_seen": "2027-01-02T19:15:58Z",
       "label": "drop",
       "topics": [],
-      "excerpt": "Sections: In search of a cloud built for AI workloads | A 100-terabyte data pipeline with no orchestrator | Enabling rapid cutting edge research | Inference that scales with demand | The cloud that gets out of the way Botika builds agentic e-commerce teams that automate visual production for global fashion brands. Powered by custom models researched and trained in-house, Botika handles the entire pipeline - from 4K image generation to real-time personalization at scale. Behind that product is a full-stack AI operation: proprietary foundation models with tens of billions of parameters, a data pipeline processing a 100-terabyte image dataset, and roughly 15 models serving production inference. All of it runs on Modal. Dagan and his co-founder started building in generative AI in 2018, years before the tooling existed to support it. So they built the tooling themselves: node autoscaling, cold start mitigation, Docker image optimization, GPU fleet management. In 2023, Dagan went looking for something better. He evaluated the major GPU cloud options and found them either too rigid or too custom. Then he spotted Modal on an AI infrastructure landscape chart, the one name he didn't recognize, and asked for beta access. Now, Botika runs an end-to-end operation on Modal, from their data pipeline to production inference. Botika's data pipeline turns raw fashion imagery into training data: generating features, filtering, tagging, clustering, and aggregating across dozens of steps. It runs about a dozen different AI models, from open-source VLMs doing zero-shot tagging to classifiers…"
+      "excerpt": "Sections: We have actually been in Europe for a while! | We're getting even more Europe-pilled today | The most ambitious teams run on Modal | We'd love to meet other Europeans! We’re very excited to announce that Modal is opening a London office. It’s our second in Europe, and the beginning of a much larger investment in the region. Europe has incredible talent, amazing startups, and tons of potential for us. Modal has actually been transatlantic for a long time. I grew up in Stockholm, Sweden, went to school there, started my career at Spotify, and moved to the US relatively late in life. At Spotify, I built the recommendation system, used by hundreds of millions of users every day. I also saw Spotify growing from an obscure startup in Stockholm to a massive global public company. Since the very early days of Modal, we had engineers in Stockholm. Over the years, the team has snowballed to almost 20 people. They build some very core foundational parts of Modal, including our custom file system and big parts of the Sandboxes product. We’re now expanding to London as well! Hugh Killingbeck-Jones has joined us as VP EMEA to build out our GTM teams in London, covering startups and enterprises. We think London is the AI capital of Europe, and over time this office will grow to include engineering and other functions too. We’ve seen the new generation of European AI companies take on the hardest problems in their industries across robotics, biotech, health, legal, fintech and build for a global market from the outset. There are so many incredibly ambitious companies, and we…"
     },
     {
       "id": "18f031730df125ba",
